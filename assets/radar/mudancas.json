@@ -494,5 +494,21 @@
   "oportunidade": "IEEE QCE Travel Grant",
   "tipo": "Novo programa",
   "descricao": "Incluído o auxílio de viagem da IEEE Quantum Week (até US$ 1.000 por reembolso, aberto a graduandos de qualquer país); edição 2027 ainda sem datas."
+ },
+ {
+  "id": "2026-11-29-01",
+  "data": "2026-11-29",
+  "oportunidade_id": "taiwan_scholarship",
+  "oportunidade": "Taiwan Scholarship",
+  "tipo": "Valor alterado",
+  "descricao": "A diretriz oficial do MOE (10/02/2026) dá NTD 15.000 por mês na graduação e NTD 20.000 no mestrado ou doutorado; antes estava NTD 20.000 na graduação."
+ },
+ {
+  "id": "2026-11-29-02",
+  "data": "2026-11-29",
+  "oportunidade_id": "gua_awards",
+  "oportunidade": "GUA",
+  "tipo": "Novo programa",
+  "descricao": "Incluído o Global Undergraduate Awards, competição gratuita de trabalhos de graduação; os 25 vencedores globais têm viagem paga ao encontro em Dublin. Prazo de 2027 ainda não divulgado."
  }
 ]
