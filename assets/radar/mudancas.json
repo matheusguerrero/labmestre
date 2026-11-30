@@ -510,5 +510,45 @@
   "oportunidade": "GUA",
   "tipo": "Novo programa",
   "descricao": "Incluído o Global Undergraduate Awards, competição gratuita de trabalhos de graduação; os 25 vencedores globais têm viagem paga ao encontro em Dublin. Prazo de 2027 ainda não divulgado."
+ },
+ {
+  "id": "2026-11-30-01",
+  "data": "2026-11-30",
+  "oportunidade_id": "spie",
+  "oportunidade": "SPIE",
+  "tipo": "Prazo alterado",
+  "descricao": "Próxima janela de apoio abre em 07/12/2026 e fecha em 06/01/2027 (Smart Structures + NDE 2027)."
+ },
+ {
+  "id": "2026-11-30-02",
+  "data": "2026-11-30",
+  "oportunidade_id": "aaai_ssvp",
+  "oportunidade": "AAAI Student Scholar",
+  "tipo": "Abriu",
+  "descricao": "Inscrições abertas desde 30/11/2026, até 04/12/2026 (23h59, horário do leste dos EUA)."
+ },
+ {
+  "id": "2026-11-30-03",
+  "data": "2026-11-30",
+  "oportunidade_id": "utokyo_utsip_kashiwa",
+  "oportunidade": "UTSIP Kashiwa",
+  "tipo": "Abriu",
+  "descricao": "Inscrições do UTSIP 2027 abertas desde 25/11/2026, até 13/01/2027, 17h do Japão."
+ },
+ {
+  "id": "2026-11-30-04",
+  "data": "2026-11-30",
+  "oportunidade_id": "imbizo_2027",
+  "oportunidade": "Imbizo 2027",
+  "tipo": "Novo programa",
+  "descricao": "Incluída a Simons Computational Neuroscience Imbizo 2027, escola de três semanas na Cidade do Cabo que aceita graduandos avançados; inscrições de 05/01 a 01/03/2027, com ajuda parcial conforme necessidade."
+ },
+ {
+  "id": "2026-11-30-05",
+  "data": "2026-11-30",
+  "oportunidade_id": "cnpq_destaque_ic",
+  "oportunidade": "CNPq Destaque IC",
+  "tipo": "Novo programa",
+  "descricao": "Incluído o Prêmio Destaque na Iniciação Científica do CNPq (R$ 10 mil e bolsa de pós na edição de 2026), para bolsistas de IC do CNPq indicados pela UFU; edição de 2027 ainda sem data."
  }
 ]
