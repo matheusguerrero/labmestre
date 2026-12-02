@@ -614,5 +614,13 @@
   "oportunidade": "ISF Travel Award",
   "tipo": "Novo programa",
   "descricao": "Incluído o Travel Award do IIF para o ISF 2027 (Paphos, Chipre), que cobre passagem e hospedagem de estudantes de previsão; pedidos até 21/02/2027."
+ },
+ {
+  "id": "2026-12-02-01",
+  "data": "2026-12-02",
+  "oportunidade_id": "kfupm_graduacao",
+  "oportunidade": "KFUPM Graduação",
+  "tipo": "Prazo alterado",
+  "descricao": "A trilha SAT da KFUPM, aberta a alunos estrangeiros, recebe inscrições de 01/02 a 11/02/2027 (exige SAT de 1350 ou mais)."
  }
 ]
