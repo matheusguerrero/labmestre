@@ -622,5 +622,13 @@
   "oportunidade": "KFUPM Graduação",
   "tipo": "Prazo alterado",
   "descricao": "A trilha SAT da KFUPM, aberta a alunos estrangeiros, recebe inscrições de 01/02 a 11/02/2027 (exige SAT de 1350 ou mais)."
+ },
+ {
+  "id": "2026-12-03-01",
+  "data": "2026-12-03",
+  "oportunidade_id": "kyoto_iup",
+  "oportunidade": "Kyoto iUP",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições do Kyoto iUP para ingresso em outubro de 2027 fecharam em 03/12/2026, às 17h de Tóquio. O próximo ciclo ainda não foi anunciado."
  }
 ]
