@@ -630,5 +630,21 @@
   "oportunidade": "Kyoto iUP",
   "tipo": "Encerrou",
   "descricao": "As inscrições do Kyoto iUP para ingresso em outubro de 2027 fecharam em 03/12/2026, às 17h de Tóquio. O próximo ciclo ainda não foi anunciado."
+ },
+ {
+  "id": "2026-12-04-01",
+  "data": "2026-12-04",
+  "oportunidade_id": "china_cgs",
+  "oportunidade": "Bolsa Governo Chinês",
+  "tipo": "Abriu",
+  "descricao": "A Embaixada da China no Brasil abriu a chamada de 2027/2028 da bolsa do governo chinês (Tipo A). As inscrições on-line vão até 29/01/2027, às 23h59."
+ },
+ {
+  "id": "2026-12-04-02",
+  "data": "2026-12-04",
+  "oportunidade_id": "nazarbayev_abay",
+  "oportunidade": "Nazarbayev University",
+  "tipo": "Abriu",
+  "descricao": "A Nazarbayev University recebe inscrições de graduação para 2027-2028 desde 12/10/2026, em fluxo contínuo e sem data final publicada. As notas de IELTS ou TOEFL devem chegar até 01/06/2027."
  }
 ]
