@@ -1,9 +1,46 @@
-# Eventos em que membros do Lab MESTRE apresentaram trabalhos (mais recente primeiro).
+# Eventos em que membros do Lab MESTRE apresentaram trabalhos ou deram cursos (mais recente primeiro).
+# chamada: texto do link no destaque da página inicial (padrão: "Ver os trabalhos apresentados").
+# largo: true numa foto faz ela ocupar duas colunas no destaque da página inicial.
 # Fotos e PDFs ficam em assets/eventos/<pasta>/. Campos de cada trabalho:
 #   tipo: Pôster | Comunicação oral | Palestra ...
 #   vinculo: lab (pesquisa do Lab MESTRE) | outro (texto livre em vinculo_texto)
 #   fotos: lista de {arquivo, legenda}; sem fotos, use "imagem" (ex.: primeiro slide)
 #   pdf/pdf_rotulo: arquivo na pasta do evento; codigo/codigo_rotulo: link externo (ex.: GitHub)
+
+- id: minicurso-quarto-2026
+  nome: Minicurso de Quarto no RStudio
+  nome_completo: Relatórios e apresentações com Quarto no RStudio
+  data: 28 de novembro de 2026
+  inicio: 2026-11-28
+  fim: 2026-11-28
+  ano: "2026"
+  local: UFU, Uberlândia (MG)
+  pasta: /assets/eventos/2026-minicurso-quarto
+  chamada: Ver o minicurso
+  resumo: >-
+    A Laplace Consultoria, empresa júnior da UFU, convidou o Lab MESTRE para dar um minicurso
+    de Quarto no RStudio. Foram quatro horas, das 9h às 13h, abertas a quem nunca tinha usado R.
+  trabalhos:
+    - titulo: Relatórios e apresentações com Quarto no RStudio
+      tipo: Minicurso
+      vinculo: lab
+      vinculo_texto: Lab MESTRE e Laplace Consultoria
+      autores: Matheus B. Guerrero (ministrante)
+      membro: matheus
+      texto: >-
+        Os participantes partiram de um arquivo em branco e, com um mesmo conjunto de dados sobre
+        pinguins, chegaram a um relatório em HTML e em PDF e a uma apresentação de slides. O curso
+        alternou demonstrações, exercícios com tempo marcado e pontos de checagem com o arquivo
+        pronto, para quem ficasse para trás retomar dali. Slides, apostila e a pasta usada em aula
+        estão disponíveis para quem quiser refazer o caminho.
+      fotos:
+        - arquivo: turma-minicurso-quarto.jpg
+          legenda: A turma do minicurso com a bandeira da Laplace Consultoria
+          largo: true
+        - arquivo: matheus-guerrero-minicurso.jpg
+          legenda: Matheus Guerrero durante o minicurso
+      codigo: https://matheusguerrero.github.io/minicurso-quarto/
+      codigo_rotulo: Ver o material do minicurso
 
 - id: semat-semest-2026
   nome: XXVI SEMAT e XVI SEMEST

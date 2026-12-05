@@ -425,13 +425,14 @@ description: Grupo de pesquisa do IME/UFU em séries temporais, Teoria dos Valor
           <h2>{{ ev.nome }}</h2>
           <p class="evento-data mono">{{ ev.data }} · {{ ev.local }}</p>
           <p class="lead">{{ ev.resumo }}</p>
-          <a class="link-arrow" href="{{ '/eventos/' | relative_url }}#{{ ev.id }}">Ver os trabalhos apresentados →</a>
+          <a class="link-arrow" href="{{ '/eventos/' | relative_url }}#{{ ev.id }}">{{ ev.chamada | default: 'Ver os trabalhos apresentados' }} →</a>
         </div>
         <div class="evento-fotos reveal">
           {%- assign n = 0 %}
-          {%- for t in ev.trabalhos %}{% for f in t.fotos limit: 1 %}{% if n < 3 %}
-          <a href="{{ '/eventos/' | relative_url }}#{{ ev.id }}"><img src="{{ ev.pasta | append: '/' | append: f.arquivo | relative_url }}" alt="{{ f.legenda }}" loading="lazy"></a>
-          {%- assign n = n | plus: 1 %}{% endif %}{% endfor %}{% endfor %}
+          {%- if ev.trabalhos.size == 1 %}{% assign por = 3 %}{% else %}{% assign por = 1 %}{% endif %}
+          {%- for t in ev.trabalhos %}{% for f in t.fotos limit: por %}{% if n < 3 %}
+          <a href="{{ '/eventos/' | relative_url }}#{{ ev.id }}"{% if f.largo %} class="evento-foto--largo"{% endif %}><img src="{{ ev.pasta | append: '/' | append: f.arquivo | relative_url }}" alt="{{ f.legenda }}" loading="lazy"></a>
+          {%- if f.largo %}{% assign n = n | plus: 2 %}{% else %}{% assign n = n | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endfor %}
         </div>
       </div>
     </section>
