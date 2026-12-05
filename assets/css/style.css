@@ -353,6 +353,7 @@ img.avatar { object-fit: cover; object-position: center 20%; background: var(--i
 }
 .people--bio { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px; align-items: stretch; } /* cards da mesma linha com a mesma altura */
 .people--students { grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+.people--externos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); } /* com poucos nomes, o card não ocupa a linha toda */
 /* Card de membro: foto ao lado de nome + papel (.person-head); minibio e links na largura toda */
 .people--bio .person {
   display: grid; grid-template-columns: auto 1fr; column-gap: 18px;
