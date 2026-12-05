@@ -1,0 +1,8 @@
+{%- assign assunto = "Correção no radar de " | append: include.lista -%}
+<aside class="op-aviso" role="note" aria-label="Sobre a qualidade dos dados">
+  <span class="op-aviso-icone" aria-hidden="true">i</span>
+  <div>
+    <p><strong>Informações reunidas de forma automatizada.</strong> Uma rotina lê as páginas oficiais e monta esta lista, por isso pode haver erros, dados desatualizados ou informações mal interpretadas. Antes de se inscrever, confira sempre na página oficial.</p>
+    <p>Encontrou algo errado, desatualizado ou faltando? Escreva para o coordenador do Lab MESTRE, Prof. Matheus Guerrero: <a href="mailto:matheusguerrero@ufu.br?subject={{ assunto | uri_escape }}">matheusguerrero@ufu.br</a>.</p>
+  </div>
+</aside>

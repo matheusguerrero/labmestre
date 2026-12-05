@@ -117,18 +117,6 @@
     }
     {%- endfor %}
     {%- endif %}
-    {%- if page.url == '/servicos/' %},
-    {
-      "@type": "Service",
-      "name": "Assessoria para editais de fomento à pesquisa e à inovação",
-      "serviceType": "Elaboração e submissão de propostas a editais de fomento",
-      "description": {{ page.description | jsonify }},
-      "provider": { "@id": {{ lab_id | jsonify }} },
-      "areaServed": { "@type": "Country", "name": "Brasil" },
-      "audience": { "@type": "Audience", "audienceType": "Empresas, startups, instituições de ciência e tecnologia e pesquisadores" },
-      "url": {{ page.url | absolute_url | jsonify }}
-    }
-    {%- endif %}
   ]
 }
 </script>

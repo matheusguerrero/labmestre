@@ -16,7 +16,7 @@ _drafts/              ← rascunhos (não aparecem no site)
 _data/autores.yml     ← autores do blog (nome, papel, foto)
 _data/inovacao.yml    ← propostas e projetos da página Inovação (status, edital, equipe)
 _data/eventos.yml     ← eventos e trabalhos apresentados (página Eventos e faixa na inicial)
-inovacao/, servicos/  ← páginas Inovação e Serviços (assessoria para editais)
+inovacao/            ← página Inovação; servicos/ só redireciona para a página inicial (serviço encerrado em dez/2026)
 eventos/              ← página Eventos; fotos e PDFs em assets/eventos/<pasta-do-evento>/
 _layouts/             ← modelos: default (página) e post (texto do blog)
 _includes/            ← cabeçalho, rodapé e peças reaproveitadas
