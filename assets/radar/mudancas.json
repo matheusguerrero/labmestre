@@ -646,5 +646,637 @@
   "oportunidade": "Nazarbayev University",
   "tipo": "Abriu",
   "descricao": "A Nazarbayev University recebe inscrições de graduação para 2027-2028 desde 12/10/2026, em fluxo contínuo e sem data final publicada. As notas de IELTS ou TOEFL devem chegar até 01/06/2027."
+ },
+ {
+  "id": "2026-12-05-01",
+  "data": "2026-12-05",
+  "oportunidade_id": "capes_ds_proex",
+  "oportunidade": "CAPES mestrado/dout.",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-02",
+  "data": "2026-12-05",
+  "oportunidade_id": "cnpq_gm_gd",
+  "oportunidade": "CNPq GM/GD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-03",
+  "data": "2026-12-05",
+  "oportunidade_id": "fapemig_papg",
+  "oportunidade": "FAPEMIG pós (PAPG)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-04",
+  "data": "2026-12-05",
+  "oportunidade_id": "fapesp_mestrado_dd",
+  "oportunidade": "FAPESP MS e DD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-05",
+  "data": "2026-12-05",
+  "oportunidade_id": "cnpq_mai_dai",
+  "oportunidade": "CNPq MAI/DAI",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-06",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufmg_ppgest",
+  "oportunidade": "UFMG Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-07",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufmg_pgmat",
+  "oportunidade": "UFMG Matemática",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-08",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufu_ppgmat",
+  "oportunidade": "UFU Matemática",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-09",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufu_ppgco",
+  "oportunidade": "UFU Computação",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-10",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufla_ppgeea",
+  "oportunidade": "UFLA Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-11",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufv_ppestbio",
+  "oportunidade": "UFV Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-12",
+  "data": "2026-12-05",
+  "oportunidade_id": "imeusp_estatistica",
+  "oportunidade": "IME-USP Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-13",
+  "data": "2026-12-05",
+  "oportunidade_id": "pipges_ufscar_icmc",
+  "oportunidade": "PIPGEs UFSCar/USP",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-14",
+  "data": "2026-12-05",
+  "oportunidade_id": "unicamp_estatistica",
+  "oportunidade": "Unicamp Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-15",
+  "data": "2026-12-05",
+  "oportunidade_id": "esalq_estatistica",
+  "oportunidade": "ESALQ Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-16",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufrj_ppge",
+  "oportunidade": "UFRJ Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-17",
+  "data": "2026-12-05",
+  "oportunidade_id": "unb_ppgest",
+  "oportunidade": "UnB Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-18",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufpe_ppge",
+  "oportunidade": "UFPE Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-19",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufrn_ppgmae",
+  "oportunidade": "UFRN PPGMAE",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-20",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufrgs_ppgest",
+  "oportunidade": "UFRGS Estatística",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-21",
+  "data": "2026-12-05",
+  "oportunidade_id": "impa_mestrado",
+  "oportunidade": "IMPA",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-22",
+  "data": "2026-12-05",
+  "oportunidade_id": "fgv_emap_mestrado",
+  "oportunidade": "FGV EMAp",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-23",
+  "data": "2026-12-05",
+  "oportunidade_id": "lncc_modelagem",
+  "oportunidade": "LNCC",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-24",
+  "data": "2026-12-05",
+  "oportunidade_id": "inpe_cap",
+  "oportunidade": "INPE Computação Aplicada",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-25",
+  "data": "2026-12-05",
+  "oportunidade_id": "uniposrio_cbpf",
+  "oportunidade": "CBPF / UNIPÓSRIO",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-26",
+  "data": "2026-12-05",
+  "oportunidade_id": "chevening",
+  "oportunidade": "Chevening",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-27",
+  "data": "2026-12-05",
+  "oportunidade_id": "daad_epos",
+  "oportunidade": "DAAD EPOS",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-28",
+  "data": "2026-12-05",
+  "oportunidade_id": "holland_scholarship",
+  "oportunidade": "Holland Scholarship",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-29",
+  "data": "2026-12-05",
+  "oportunidade_id": "si_global_professionals",
+  "oportunidade": "SI Global Prof.",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-30",
+  "data": "2026-12-05",
+  "oportunidade_id": "invest_your_talent_italy",
+  "oportunidade": "Invest Your Talent IT",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-31",
+  "data": "2026-12-05",
+  "oportunidade_id": "maeci_italia",
+  "oportunidade": "Bolsas Gov. Itália",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-32",
+  "data": "2026-12-05",
+  "oportunidade_id": "fundacion_carolina",
+  "oportunidade": "Fundación Carolina",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-33",
+  "data": "2026-12-05",
+  "oportunidade_id": "oea_bolsas_academicas",
+  "oportunidade": "Bolsas OEA",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-34",
+  "data": "2026-12-05",
+  "oportunidade_id": "gks_pos",
+  "oportunidade": "GKS Pós (Coreia)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-35",
+  "data": "2026-12-05",
+  "oportunidade_id": "kaist_pos_internacional",
+  "oportunidade": "KAIST Pós",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-36",
+  "data": "2026-12-05",
+  "oportunidade_id": "mbzuai_pos",
+  "oportunidade": "MBZUAI MSc/PhD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-37",
+  "data": "2026-12-05",
+  "oportunidade_id": "schwarzman_scholars",
+  "oportunidade": "Schwarzman Scholars",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-38",
+  "data": "2026-12-05",
+  "oportunidade_id": "clarendon_oxford",
+  "oportunidade": "Clarendon (Oxford)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-39",
+  "data": "2026-12-05",
+  "oportunidade_id": "gates_cambridge",
+  "oportunidade": "Gates Cambridge",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-40",
+  "data": "2026-12-05",
+  "oportunidade_id": "knight_hennessy",
+  "oportunidade": "Knight-Hennessy",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-41",
+  "data": "2026-12-05",
+  "oportunidade_id": "lemann_fellowship",
+  "oportunidade": "Lemann Fellowship",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-42",
+  "data": "2026-12-05",
+  "oportunidade_id": "paris_saclay_mestrado",
+  "oportunidade": "Paris-Saclay Master",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-43",
+  "data": "2026-12-05",
+  "oportunidade_id": "epfl_excellence_master",
+  "oportunidade": "EPFL Excellence",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-44",
+  "data": "2026-12-05",
+  "oportunidade_id": "science_at_leuven",
+  "oportunidade": "Science@Leuven",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-45",
+  "data": "2026-12-05",
+  "oportunidade_id": "bocconi_merit",
+  "oportunidade": "Bocconi Merit Award",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-46",
+  "data": "2026-12-05",
+  "oportunidade_id": "bse_data_science",
+  "oportunidade": "BSE Data Science",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-47",
+  "data": "2026-12-05",
+  "oportunidade_id": "uva_merit_scholarship",
+  "oportunidade": "Amsterdam Merit (UvA)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-48",
+  "data": "2026-12-05",
+  "oportunidade_id": "tudelft_van_effen",
+  "oportunidade": "TU Delft Van Effen",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-49",
+  "data": "2026-12-05",
+  "oportunidade_id": "uppsala_global",
+  "oportunidade": "Uppsala Global",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-50",
+  "data": "2026-12-05",
+  "oportunidade_id": "copenhagen_danish_gov",
+  "oportunidade": "Copenhague (Gov. DK)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-51",
+  "data": "2026-12-05",
+  "oportunidade_id": "aalto_excellence",
+  "oportunidade": "Aalto Excellence",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado."
+ },
+ {
+  "id": "2026-12-05-52",
+  "data": "2026-12-05",
+  "oportunidade_id": "oist_phd",
+  "oportunidade": "OIST PhD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-53",
+  "data": "2026-12-05",
+  "oportunidade_id": "ista_phd",
+  "oportunidade": "ISTA PhD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-54",
+  "data": "2026-12-05",
+  "oportunidade_id": "kaust_phd",
+  "oportunidade": "KAUST PhD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-55",
+  "data": "2026-12-05",
+  "oportunidade_id": "astar_singa",
+  "oportunidade": "A*STAR SINGA",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-56",
+  "data": "2026-12-05",
+  "oportunidade_id": "hkpfs",
+  "oportunidade": "Hong Kong PhD Fellowship",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-57",
+  "data": "2026-12-05",
+  "oportunidade_id": "max_planck_fast_track",
+  "oportunidade": "Max Planck fast track",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-58",
+  "data": "2026-12-05",
+  "oportunidade_id": "swiss_excellence_doutorado",
+  "oportunidade": "Swiss Excellence PhD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-59",
+  "data": "2026-12-05",
+  "oportunidade_id": "daad_doutorado_alemanha",
+  "oportunidade": "DAAD Doutorado",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-60",
+  "data": "2026-12-05",
+  "oportunidade_id": "msca_doctoral_networks",
+  "oportunidade": "MSCA Doctoral Networks",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-61",
+  "data": "2026-12-05",
+  "oportunidade_id": "eua_doutorado_estatistica",
+  "oportunidade": "PhD Estatística EUA",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-62",
+  "data": "2026-12-05",
+  "oportunidade_id": "statml_cdt",
+  "oportunidade": "StatML CDT",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-63",
+  "data": "2026-12-05",
+  "oportunidade_id": "cgrs_doutorado_canada",
+  "oportunidade": "CGRS-D (Canadá)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-64",
+  "data": "2026-12-05",
+  "oportunidade_id": "eth_doutorado",
+  "oportunidade": "ETH Zurich Doutorado",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-65",
+  "data": "2026-12-05",
+  "oportunidade_id": "epfl_doutorado",
+  "oportunidade": "EPFL Doutorado",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-66",
+  "data": "2026-12-05",
+  "oportunidade_id": "impa_doutorado",
+  "oportunidade": "IMPA Doutorado",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-67",
+  "data": "2026-12-05",
+  "oportunidade_id": "lacaixa_inphinit",
+  "oportunidade": "la Caixa INPhINIT",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-68",
+  "data": "2026-12-05",
+  "oportunidade_id": "ellis_phd",
+  "oportunidade": "ELLIS PhD",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-69",
+  "data": "2026-12-05",
+  "oportunidade_id": "weizmann_feinberg",
+  "oportunidade": "Weizmann (Feinberg)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-70",
+  "data": "2026-12-05",
+  "oportunidade_id": "bms_berlin",
+  "oportunidade": "Berlin Math School",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de mestrado e doutorado."
+ },
+ {
+  "id": "2026-12-05-71",
+  "data": "2026-12-05",
+  "oportunidade_id": "fct_doutoramento",
+  "oportunidade": "FCT Doutoramento",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-72",
+  "data": "2026-12-05",
+  "oportunidade_id": "gatsby_ucl_phd",
+  "oportunidade": "Gatsby PhD (UCL)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-73",
+  "data": "2026-12-05",
+  "oportunidade_id": "sinica_tigp_phd",
+  "oportunidade": "Academia Sinica TIGP",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de doutorado."
+ },
+ {
+  "id": "2026-12-05-74",
+  "data": "2026-12-05",
+  "oportunidade_id": "pet_estatistica_ufu",
+  "oportunidade": "PET Estatística UFU",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de graduação."
+ },
+ {
+  "id": "2026-12-05-75",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufu_monitoria",
+  "oportunidade": "Monitoria UFU",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de graduação."
+ },
+ {
+  "id": "2026-12-05-76",
+  "data": "2026-12-05",
+  "oportunidade_id": "icmc_verao",
+  "oportunidade": "ICMC Verão (auxílio)",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de graduação."
+ },
+ {
+  "id": "2026-12-05-77",
+  "data": "2026-12-05",
+  "oportunidade_id": "ipea_pipa",
+  "oportunidade": "Ipea PIPA",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de graduação."
+ },
+ {
+  "id": "2026-12-05-78",
+  "data": "2026-12-05",
+  "oportunidade_id": "ibge_estagio",
+  "oportunidade": "Estágio IBGE",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de graduação."
+ },
+ {
+  "id": "2026-12-05-79",
+  "data": "2026-12-05",
+  "oportunidade_id": "susi_student_leaders",
+  "oportunidade": "SUSI Student Leaders",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista, na parte de graduação."
  }
 ]

@@ -50,8 +50,20 @@ const dash = (() => {
           (e) => { console.error(e); fontes[nome] = { status: 'error', data: [] }; }))).then(tudo);
     },
     redesenha: roda,
+    refaz: tudo,
   };
 })();
+
+// Nível escolhido: graduação, mestrado ou doutorado (fica no endereço, ?nivel=mestrado)
+const NIVEIS = [['Graduação', 'graduacao'], ['Mestrado', 'mestrado'], ['Doutorado', 'doutorado']];
+let nivel = (NIVEIS.find(([, c]) => c === new URLSearchParams(location.search).get('nivel')) || NIVEIS[0])[0];
+const niveisDe = (o) => (Array.isArray(o.niveis) && o.niveis.length ? o.niveis : ['Graduação']);
+const doNivel = (o, n = nivel) => niveisDe(o).includes(n);
+// pode pedir quem está na graduação (ou acabou de se formar); no doutorado, também precisa aceitar entrar sem mestrado
+const elegivel = (o, n = nivel) => doNivel(o, n) && o.graduacao !== 'Não' && o.situacao !== 'Não se aplica'
+  && (n !== 'Doutorado' || o.doutorado_direto !== 'Não');
+// O que financia, visto do nível escolhido: na pós, separa Brasil e exterior
+const fin = (o) => (nivel === 'Graduação' ? o.finalidade : `${nivel} ${o.regiao === 'Brasil' ? 'no Brasil' : 'no exterior'}`);
 
 dash.calc('prazos', {
   title: 'Dias até cada prazo',
@@ -69,11 +81,11 @@ dash.calc('prazos', {
 
 dash.calc('resumo', {
   title: 'Resumo de hoje',
-  description: 'Chamadas abertas que aceitam graduandos, quantas fecham em até 30 dias, o próximo prazo, em quantos países há chamadas abertas (sem contar as de vários países) e a data da última verificação.',
+  description: 'Chamadas abertas do nível escolhido, quantas fecham em até 30 dias, o próximo prazo, em quantos países há chamadas abertas (sem contar as de vários países) e a data da última verificação.',
   inputs: ['oportunidades', 'prazos'],
   fn: (oportunidades, prazos) => {
     const p = new Map(prazos.map((r) => [r.id, r]));
-    const abertas = oportunidades.filter((o) => o.graduacao !== 'Não' && ['Aberta', 'Fluxo contínuo'].includes(p.get(o.id).situacao_hoje));
+    const abertas = oportunidades.filter((o) => elegivel(o) && ['Aberta', 'Fluxo contínuo'].includes(p.get(o.id).situacao_hoje));
     const datadas = abertas.filter((o) => p.get(o.id).dias !== null).sort((a, b) => p.get(a.id).dias - p.get(b.id).dias);
     const prox = datadas[0];
     const paises = new Set(abertas.map((o) => o.pais).filter((x) => x && x !== 'Vários' && x !== 'On-line'));
@@ -88,6 +100,7 @@ dash.calc('resumo', {
       paises: paises.size,
       verificado: verif ? dm(verif) + '/' + verif.slice(0, 4) : '',
       total: oportunidades.length,
+      por_nivel: Object.fromEntries(NIVEIS.map(([n]) => [n, oportunidades.filter((o) => doNivel(o, n)).length])),
     }];
   },
 });
@@ -120,7 +133,7 @@ const juntar = () => {
   const dias = new Map(dash.data('prazos').data.map((r) => [r.id, r]));
   return dash.data('oportunidades').data.map((o) => ({ ...o, dias: dias.get(o.id)?.dias ?? null, sit: dias.get(o.id)?.situacao_hoje ?? o.situacao }));
 };
-const aberta = (o) => o.graduacao !== 'Não' && (o.sit === 'Aberta' || o.sit === 'Fluxo contínuo');
+const aberta = (o) => elegivel(o) && (o.sit === 'Aberta' || o.sit === 'Fluxo contínuo');
 const faltam = (d) => (d === 0 ? 'fecha hoje' : d === 1 ? 'falta 1 dia' : `faltam ${d} dias`);
 const corPrio = (p) => (p === 'Muito alta' ? 'var(--rb-p1)' : p === 'Alta' ? 'var(--rb-p2)' : 'var(--rb-p3)');
 const dataCurta = (s) => `${s.slice(8, 10)}/${s.slice(5, 7)}`;
@@ -141,6 +154,13 @@ valorDoResumo('prox-nome', 'proximo_nome');
 valorDoResumo('prox-data', 'proximo_data');
 valorDoResumo('n-paises', 'paises');
 valorDoResumo('total', 'total');
+for (const [n] of NIVEIS) {
+  dash.draw('cont-' + n, (alvo) => {
+    const d = dash.data('resumo');
+    const v = d.status === 'ok' && d.data[0] ? d.data[0].por_nivel[n] : null;
+    alvo.textContent = v == null ? '—' : `${v} programa${v === 1 ? '' : 's'}`;
+  });
+}
 
 // Dica (tooltip) dentro do gráfico
 const dica = (caixa) => {
@@ -177,7 +197,7 @@ dash.draw('grafico-prazos', (caixa) => {
   if (st === 'error') return falha(caixa);
   caixa.replaceChildren();
   if (st !== 'ok') return;
-  const linhas = juntar().filter((o) => o.graduacao !== 'Não' && o.dias !== null && o.dias >= 0).sort((a, b) => a.dias - b.dias || (ORDEM_PRIO[a.prioridade] ?? 9) - (ORDEM_PRIO[b.prioridade] ?? 9)).slice(0, MAX_PRAZOS);
+  const linhas = juntar().filter((o) => elegivel(o) && o.dias !== null && o.dias >= 0).sort((a, b) => a.dias - b.dias || (ORDEM_PRIO[a.prioridade] ?? 9) - (ORDEM_PRIO[b.prioridade] ?? 9)).slice(0, MAX_PRAZOS);
   if (!linhas.length) return;
   const W = Math.max(280, caixa.clientWidth - 24);
   const passo = 34, topo = 6, base = 26, alt = 16;
@@ -248,6 +268,7 @@ dash.draw('cards-abertas', (caixa) => {
     cab.append(el('span', 'rb-inst', o.pais && o.pais !== 'Vários' ? `${o.pais} · ${o.instituicao}` : o.instituicao));
     if (o.prioridade === 'Muito alta') cab.append(el('span', 'rb-selo rb-selo-p1', 'Prioridade muito alta'));
     else if (o.prioridade === 'Alta') cab.append(el('span', 'rb-selo rb-selo-p2', 'Prioridade alta'));
+    if (nivel === 'Doutorado' && o.doutorado_direto === 'Depende') cab.append(el('span', 'rb-selo rb-selo-warn', 'Direto depende do programa'));
     const h = el('h3');
     if (o.url) {
       const a = el('a', null, o.programa);
@@ -274,9 +295,9 @@ const filtro = { regiao: '', finalidade: '', tipo: '', soGrad: true, busca: '', 
 const CAMPOS = ['regiao', 'finalidade', 'tipo'];
 const filtrar = (linhas) => {
   const q = filtro.busca.trim().toLowerCase();
-  return linhas.filter((o) => CAMPOS.every((c) => !filtro[c] || o[c] === filtro[c])
-    && (!filtro.soGrad || o.graduacao !== 'Não')
-    && (!q || [o.programa, o.instituicao, o.sigla, o.pais, o.regiao, o.areas, o.requisitos, o.finalidade, o.observacao].join(' ').toLowerCase().includes(q)));
+  return linhas.filter((o) => doNivel(o) && CAMPOS.every((c) => !filtro[c] || (c === 'finalidade' ? fin(o) : o[c]) === filtro[c])
+    && (!filtro.soGrad || elegivel(o))
+    && (!q || [o.programa, o.instituicao, o.sigla, o.pais, o.regiao, o.areas, o.requisitos, fin(o), o.observacao].join(' ').toLowerCase().includes(q)));
 };
 const ordenar = (linhas) => {
   const peso = (o) => (o.sit === 'Encerrada' || o.sit === 'Não se aplica' ? 2 : 0);
@@ -298,7 +319,7 @@ dash.draw('tabela', (tbody) => {
   tbody.replaceChildren();
   if (st !== 'ok') return;
   for (const o of ordenar(filtrar(juntar()))) {
-    const tr = el('tr', o.sit === 'Encerrada' || o.sit === 'Não se aplica' ? 'rb-fora' : '');
+    const tr = el('tr', o.sit === 'Encerrada' || o.sit === 'Não se aplica' || !elegivel(o) ? 'rb-fora' : '');
     tr.dataset.key = o.id;
     const prog = el('td', 'rb-prog');
     if (o.url) {
@@ -308,9 +329,9 @@ dash.draw('tabela', (tbody) => {
     } else prog.textContent = o.programa;
     const sit = el('td');
     sit.append(el('span', 'rb-selo ' + seloSit(o.sit), o.sit));
-    tr.append(prog, el('td', null, o.pais), el('td', 'rb-sec2', o.finalidade), el('td', 'rb-valor', o.valor_texto),
+    tr.append(prog, el('td', null, o.pais), el('td', 'rb-sec2', fin(o)), el('td', 'rb-valor', o.valor_texto),
       el('td', 'rb-prazo', o.prazo_texto), el('td', 'rb-mono rb-dir', o.dias === null ? '' : String(o.dias)), sit,
-      el('td', 'rb-sec2', o.graduacao), el('td', 'rb-sec2', o.prioridade), el('td', 'rb-sec2 rb-desc', o.requisitos));
+      el('td', 'rb-sec2', nivel === 'Doutorado' ? (o.doutorado_direto || '') : o.graduacao), el('td', 'rb-sec2', o.prioridade), el('td', 'rb-sec2 rb-desc', o.requisitos));
     tbody.append(tr);
   }
 });
@@ -318,7 +339,7 @@ dash.draw('tabela', (tbody) => {
 // Seletores de região, finalidade e quem oferece: as opções vêm dos dados
 const seletor = (nome, campo, todos) => dash.draw(nome, (sel) => {
   const d = dash.data('oportunidades');
-  const vals = d.status === 'ok' ? [...new Set(d.data.map((o) => o[campo]).filter(Boolean))] : [];
+  const vals = d.status === 'ok' ? [...new Set(d.data.filter((o) => doNivel(o)).map((o) => (campo === 'finalidade' ? fin(o) : o[campo])).filter(Boolean))] : [];
   vals.sort(campo === 'regiao' ? ordemRegiao : (a, b) => a.localeCompare(b, 'pt-BR'));
   sel.replaceChildren(new Option(todos, ''), ...vals.map((v) => new Option(v, v)));
   sel.value = vals.includes(filtro[campo]) ? filtro[campo] : '';
@@ -374,7 +395,7 @@ dash.draw('grafico-regioes', (caixa) => {
   if (st === 'error') return falha(caixa);
   caixa.replaceChildren();
   if (st !== 'ok') return;
-  const elegiveis = juntar().filter((o) => o.graduacao !== 'Não' && o.sit !== 'Não se aplica');
+  const elegiveis = juntar().filter((o) => elegivel(o));
   const linhas = [...new Set(elegiveis.map((o) => o.regiao).filter(Boolean))].sort(ordemRegiao).map((regiao) => {
     const daqui = elegiveis.filter((o) => o.regiao === regiao);
     const abertos = daqui.filter(aberta).length;
@@ -426,7 +447,9 @@ dash.draw('tabela-mudancas', (tbody) => {
   const d = dash.data('mudancas');
   tbody.replaceChildren();
   if (d.status !== 'ok') return;
-  const linhas = [...d.data].sort((a, b) => (b.data > a.data ? 1 : b.data < a.data ? -1 : b.id.localeCompare(a.id)));
+  const ops = new Map((dash.data('oportunidades').data || []).map((o) => [o.id, o]));
+  const doMeu = (m) => (ops.has(m.oportunidade_id) ? doNivel(ops.get(m.oportunidade_id)) : nivel === 'Graduação');
+  const linhas = d.data.filter(doMeu).sort((a, b) => (b.data > a.data ? 1 : b.data < a.data ? -1 : b.id.localeCompare(a.id)));
   for (const m of linhas) {
     const tr = el('tr');
     tr.dataset.key = m.id;
@@ -439,7 +462,7 @@ dash.draw('tabela-mudancas', (tbody) => {
 dash.onData(() => {
   const ok = estado('oportunidades', 'prazos') === 'ok';
   const linhas = ok ? juntar() : [];
-  const datadas = linhas.filter((o) => o.graduacao !== 'Não' && o.dias !== null && o.dias >= 0);
+  const datadas = linhas.filter((o) => elegivel(o) && o.dias !== null && o.dias >= 0);
   for (const p of document.querySelectorAll('#prazos-vazio')) p.hidden = !ok || datadas.length > 0;
   for (const p of document.querySelectorAll('#abertas-vazio')) p.hidden = !ok || linhas.some(aberta);
   for (const p of document.querySelectorAll('#tabela-vazio')) p.hidden = !ok || filtrar(linhas).length > 0;
@@ -454,6 +477,29 @@ window.addEventListener('resize', () => {
   clearTimeout(espera);
   espera = setTimeout(() => { dash.redesenha('grafico-prazos'); dash.redesenha('grafico-regioes'); }, 150);
 });
+
+// Troca de nível: textos, filtros e todos os desenhos
+const mostraNivel = () => {
+  for (const b of document.querySelectorAll('.rb-nivel')) b.setAttribute('aria-pressed', String(b.dataset.nivel === nivel));
+  for (const e of document.querySelectorAll('[data-so-nivel]')) e.hidden = e.dataset.soNivel !== nivel;
+};
+for (const b of document.querySelectorAll('.rb-nivel')) {
+  b.addEventListener('click', () => {
+    if (b.dataset.nivel === nivel) return;
+    nivel = b.dataset.nivel;
+    filtro.finalidade = '';
+    filtro.tipo = '';
+    filtro.regiao = '';
+    const u = new URL(location.href);
+    if (nivel === 'Graduação') u.searchParams.delete('nivel');
+    else u.searchParams.set('nivel', NIVEIS.find(([n]) => n === nivel)[1]);
+    history.replaceState(null, '', u);
+    mostraNivel();
+    dash.refaz();
+    atualizaTabela();
+  });
+}
+mostraNivel();
 
 dash.carrega(['oportunidades', 'mudancas'], radarRaiz.dataset.base || '/assets/radar/');
 })();
