@@ -1434,7 +1434,7 @@
   "requisitos": "Pode ser graduação completa ou estada de um semestre a um ano como estudante geral (general scholar). O pedido do Tipo A passa pela embaixada chinesa.",
   "observacao": "A chamada de 2027/2028 pede carta de pré-admissão de uma universidade chinesa e, para graduação, o exame CSCA antes da inscrição. A via do Tipo B é pedida direto às universidades chinesas, cada uma com seu prazo.",
   "url": "https://br.china-embassy.gov.cn/por/sghds/202611/t20261125_12067156.htm",
-  "verificado_em": "2026-12-04"
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "impa_verao",
@@ -5227,16 +5227,16 @@
   "valor_texto": "Bolsa CAPES ou CNPq de R$ 2.100 por mês no mestrado (até 24 meses) e R$ 3.100 no doutorado (até 48 meses), conforme a cota do programa; o programa também pode ter bolsas FAPEMIG (R$ 3.000 no mestrado e R$ 4.500 no doutorado)",
   "valor_max": 2100,
   "moeda": "BRL",
-  "prazo": "",
-  "prazo_texto": "Seleções semestrais (ex.: edital 4/2025, de março, para 2025/2); confira o edital vigente no site do programa",
-  "situacao": "Aguardando chamada",
+  "prazo": "2026-12-10",
+  "prazo_texto": "Inscrições de 04/12 a 10/12/2026 (até 23h59), por e-mail para cpgfacom@ufu.br, para ingresso em 2027/1 (edital FACOM 11/2026); resultado final em 28/12/2026",
+  "situacao": "Aberta",
   "graduacao": "Sim",
   "prioridade": "Alta",
   "areas": "Ciência da computação, inteligência artificial, ciência de dados",
   "requisitos": "Graduação concluída até a matrícula, em Computação ou área afim. Detalhes no edital de cada semestre.",
-  "observacao": "Opção na própria UFU para quem quer seguir em ciência de dados e aprendizado de máquina. O colegiado publicou em 2026 resolução com critérios de distribuição de bolsas.",
-  "url": "https://ppgco.facom.ufu.br/",
-  "verificado_em": ""
+  "observacao": "Opção na própria UFU para quem quer seguir em ciência de dados e aprendizado de máquina. O edital 11/2026 tem 29 vagas de mestrado regular, 29 de mestrado especial e 16 de doutorado, nas linhas de Ciência de Dados, Engenharia de Software, Inteligência Artificial e Sistemas de Computação. O colegiado publicou em 2026 resolução com critérios de distribuição de bolsas.",
+  "url": "https://comunica.ufu.br/noticias/2026/11/divulgado-edital-para-pos-graduacao-em-ciencia-da-computacao",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "ufla_ppgeea",
@@ -5382,25 +5382,26 @@
   "instituicao": "USP, Escola Superior de Agricultura Luiz de Queiroz (ESALQ), Piracicaba",
   "tipo": "Universidade ou instituto",
   "niveis": [
+   "Mestrado",
    "Doutorado"
   ],
   "finalidade": "Bolsa de doutorado",
   "doutorado_direto": "Sim",
   "regiao": "Brasil",
   "pais": "Brasil",
-  "valor_texto": "Bolsa CAPES ou CNPq de R$ 3.100 por mês no doutorado, conforme cota; também é possível pedir bolsa FAPESP de doutorado direto com o orientador",
+  "valor_texto": "Bolsas CAPES ou CNPq conforme cota (R$ 2.100 por mês no mestrado e R$ 3.100 no doutorado); também é possível pedir bolsa FAPESP com o orientador",
   "valor_max": 3100,
   "moeda": "BRL",
   "prazo": "",
-  "prazo_texto": "Duas seleções por ano na ESALQ: inscrições em agosto (ingresso no 1º semestre) e em março (2º semestre)",
+  "prazo_texto": "Para ingresso em 2027/1, as inscrições de mestrado, doutorado e doutorado direto foram de 01 a 20/08/2026 (encerradas); a próxima seleção deve sair em 2027",
   "situacao": "Aguardando chamada",
   "graduacao": "Sim",
   "prioridade": "Alta",
   "areas": "Estatística aplicada, experimentação, biometria",
   "requisitos": "Graduação concluída para o doutorado direto. Seleção por defesa de projeto de pesquisa, entrevista e análise do Lattes.",
-  "observacao": "Em 2024 o programa oferecia doutorado e doutorado direto, sem vagas de mestrado. Confirme no edital do semestre.",
-  "url": "https://www.esalq.usp.br/pg/programas/estatistica/",
-  "verificado_em": ""
+  "observacao": "O programa (PPGEEA, nota 5 na CAPES) oferece mestrado, doutorado e doutorado direto. Confirme no site se há seleção para o 2º semestre.",
+  "url": "https://www.esalq.usp.br/pg/programas/estatistica/ps/inscricao",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "ufrj_ppge",
@@ -5767,11 +5768,11 @@
   "doutorado_direto": "",
   "regiao": "Europa",
   "pais": "Suécia",
-  "valor_texto": "Anuidade, mensalidade de SEK 12.000, auxílio de viagem e seguro, por até 2 anos",
+  "valor_texto": "Anuidade paga direto à universidade, mensalidade de SEK 12.000 e auxílio de viagem único de SEK 15.000, por até 2 anos (não inclui seguro)",
   "valor_max": 12000,
   "moeda": "SEK",
   "prazo": "",
-  "prazo_texto": "Candidatura ao mestrado até 15/01/2027 (universityadmissions.se); pedido da bolsa em fevereiro de 2027",
+  "prazo_texto": "Candidatura ao mestrado até 15/01/2027 (universityadmissions.se); pedido da bolsa de 08 a 24/02/2027, até 14h59 (horário da Europa Central); resultado em 22/04/2027",
   "situacao": "Aguardando chamada",
   "graduacao": "Depende",
   "prioridade": "Média",
@@ -5779,7 +5780,7 @@
   "requisitos": "Pelo menos 3.000 horas de trabalho e experiência de liderança antes de fevereiro de 2027.",
   "observacao": "Brasil está entre os 34 países elegíveis. Em 2026 o Brasil teve 110 candidaturas e 6 bolsas.",
   "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "invest_your_talent_italy",
@@ -5826,15 +5827,15 @@
   "valor_max": 900,
   "moeda": "EUR",
   "prazo": "",
-  "prazo_texto": "Chamada 2026/27 fechou em março a maio de 2026, conforme o país; a de 2027/28 deve abrir no início de 2027",
+  "prazo_texto": "Chamada 2026/27 fechou em 26/03/2026; a de 2027/28 deve abrir no início de 2027",
   "situacao": "Aguardando chamada",
   "graduacao": "Sim",
   "prioridade": "Média",
   "areas": "Todas as áreas",
   "requisitos": "Inscrição exclusiva pelo portal Study in Italy; os países elegíveis são definidos a cada edital.",
   "observacao": "Quem estiver interessado deve acompanhar studyinitaly.esteri.it no começo de 2027.",
-  "url": "https://studyinitaly.esteri.it/ListaBandi",
-  "verificado_em": ""
+  "url": "https://www.esteri.it/it/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "fundacion_carolina",
@@ -5886,9 +5887,9 @@
   "graduacao": "Depende",
   "prioridade": "Média",
   "areas": "Todas as áreas",
-  "requisitos": "Cidadão de país membro, já admitido em curso de outro país membro; compromisso de voltar e ficar 24 meses no Brasil.",
+  "requisitos": "Cidadão ou residente permanente de país membro, com graduação concluída na data da candidatura e admissão em curso de outro país membro; compromisso de voltar e ficar 24 meses no Brasil.",
   "observacao": "A candidatura passa pelo órgão de ligação nacional (ONE) do Brasil. Destinos: países membros da OEA (EUA, Canadá, América Latina).",
-  "url": "https://www.oas.org/en/scholarships/",
+  "url": "https://www.oas.org/en/scholarships/Academic_Program_OAS_2026.asp",
   "verificado_em": "2026-12-05"
  },
  {
@@ -5965,7 +5966,7 @@
   "valor_max": 15500,
   "moeda": "AED",
   "prazo": "2026-12-15",
-  "prazo_texto": "15/12/2026, 17h no horário do Golfo (ingresso em agosto de 2027)",
+  "prazo_texto": "15/12/2026, 17h no horário do Golfo (ingresso em agosto de 2027); para Computational Biology o prazo é 22/01/2027",
   "situacao": "Aberta",
   "graduacao": "Sim",
   "prioridade": "Alta",
@@ -5973,7 +5974,7 @@
   "requisitos": "Graduação em área de exatas ou computação com bom desempenho; o mestrado aplicado (MAAI) não tem bolsa.",
   "observacao": "A bolsa vem com a admissão. Prazo em 10 dias.",
   "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "schwarzman_scholars",
@@ -6028,7 +6029,7 @@
   "requisitos": "Candidatura ao mestrado ou DPhil dentro do prazo de financiamento do curso; não há formulário separado.",
   "observacao": "A seleção é automática a partir da candidatura ao curso. Confira o prazo de cada curso no site de Oxford.",
   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "gates_cambridge",
@@ -6300,7 +6301,7 @@
   "requisitos": "Admissão num MSc regular de 2 anos, cerca de 10% melhores da turma; documentos junto com a candidatura ao mestrado.",
   "observacao": "Pelo menos 16 bolsas por ano, duas por faculdade.",
   "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "uppsala_global",
@@ -6327,7 +6328,7 @@
   "requisitos": "Cidadão de fora da UE/EEE/Suíça; o mestrado precisa ser a primeira opção na inscrição.",
   "observacao": "Taxa de inscrição de SEK 900 no universityadmissions.se.",
   "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "copenhagen_danish_gov",
@@ -6369,7 +6370,7 @@
   "doutorado_direto": "",
   "regiao": "Europa",
   "pais": "Finlândia",
-  "valor_texto": "Isenção da anuidade (€ 15.000 a € 17.000 por ano); não cobre custo de vida",
+  "valor_texto": "Isenção da anuidade do mestrado (€ 15.000 a € 20.000 por ano, conforme a área; € 17.000 em tecnologia); não cobre custo de vida",
   "valor_max": null,
   "moeda": "EUR",
   "prazo": "2027-01-05",
@@ -6381,7 +6382,7 @@
   "requisitos": "Candidato de fora da UE/EEE que paga anuidade; seleção por mérito.",
   "observacao": "Inscrições abrem em 07/12/2026. É preciso comprovar recursos para viver (cerca de € 9.600 no primeiro ano).",
   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "oist_phd",
@@ -6463,33 +6464,6 @@
   "observacao": "Quem tem só graduação entra no MS/Ph.D. e recebe a bolsa de mestrado (US$ 20 mil por ano) até passar ao doutorado. Há programa de doutorado em Estatística.",
   "url": "https://admissions.kaust.edu.sa/study/ms-phd-degree",
   "verificado_em": "2026-12-05"
- },
- {
-  "id": "astar_singa",
-  "sigla": "A*STAR SINGA",
-  "programa": "Singapore International Graduate Award (SINGA)",
-  "instituicao": "A*STAR, com NUS, NTU, SUTD e SMU",
-  "tipo": "Governo estrangeiro",
-  "niveis": [
-   "Doutorado"
-  ],
-  "finalidade": "Bolsa de doutorado",
-  "doutorado_direto": "Sim",
-  "regiao": "Ásia",
-  "pais": "Singapura",
-  "valor_texto": "Anuidade integral por até 4 anos, mensalidade, auxílio de instalação e passagem aérea",
-  "valor_max": null,
-  "moeda": "SGD",
-  "prazo": "",
-  "prazo_texto": "Em anos anteriores: 1º de dezembro (ingresso em agosto) e 1º de junho (ingresso em janeiro)",
-  "situacao": "Aguardando chamada",
-  "graduacao": "Sim",
-  "prioridade": "Alta",
-  "areas": "Ciências e engenharias, incluindo computação, ciência de dados e matemática aplicada",
-  "requisitos": "Graduação (ou mestrado) com bom desempenho em ciência ou engenharia, inglês comprovado e cartas de recomendação.",
-  "observacao": "Inscrição pelo portal da A*STAR; o aluno escolhe orientadores entre os institutos A*STAR e as universidades parceiras.",
-  "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
-  "verificado_em": ""
  },
  {
   "id": "hkpfs",
@@ -6698,7 +6672,7 @@
   "valor_max": 40000,
   "moeda": "CAD",
   "prazo": "",
-  "prazo_texto": "Competição de 2026 encerrou (prazos internos em setembro e outubro); resultados em abril de 2027",
+  "prazo_texto": "Competição de 2026 encerrou (17/10 para quem se inscreve direto na agência; prazos internos das universidades antes disso); resultados até 30/04/2027",
   "situacao": "Aguardando chamada",
   "graduacao": "Depende",
   "prioridade": "Média",
@@ -6706,7 +6680,7 @@
   "requisitos": "Estrangeiros precisam estar matriculados em doutorado numa universidade canadense e ser indicados por ela. Até 15% das bolsas de cada agência vão para estrangeiros.",
   "observacao": "Substituiu a Vanier, que não recebe mais inscrições. Serve como complemento depois de admitido; não para quem ainda está no Brasil.",
   "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "eth_doutorado",
@@ -6733,7 +6707,7 @@
   "requisitos": "Doutorado regular exige mestrado. O Direct Doctorate aceita graduação com desempenho excelente, pela inscrição de mestrado e com orientador que aceite por escrito.",
   "observacao": "Direct Doctorate existe em alguns departamentos (ex.: computação e engenharia elétrica). Cerca de 2 anos de mestrado e 4 de pesquisa.",
   "url": "https://ethz.ch/en/doctorate.html",
-  "verificado_em": ""
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "epfl_doutorado",
@@ -6805,16 +6779,16 @@
   "valor_texto": "Contrato de 4 anos com custo salarial de cerca de € 35.800 por ano, mais verba de pesquisa e taxas do doutorado",
   "valor_max": 35800,
   "moeda": "EUR",
-  "prazo": "",
-  "prazo_texto": "Por volta de janeiro de 2027 (data a confirmar no site oficial)",
+  "prazo": "2027-01-12",
+  "prazo_texto": "12/01/2027, 14h (horário da Espanha peninsular); entrevistas em 27 a 29/04 e resultado em 13/05/2027",
   "situacao": "Aberta",
   "graduacao": "Depende",
   "prioridade": "Alta",
   "areas": "Ciências exatas, computação, ciências da vida e engenharias",
-  "requisitos": "Qualquer nacionalidade; não ter morado ou trabalhado na Espanha ou em Portugal por mais de 12 meses nos últimos 3 anos; ter diploma que dê acesso ao doutorado no país de destino.",
+  "requisitos": "Qualquer nacionalidade; doutorado em área STEM; até 4 anos de experiência em pesquisa; não ter morado ou trabalhado na Espanha ou em Portugal por mais de 12 meses nos últimos 3 anos; na contratação, ter estudos que deem acesso ao doutorado no país de destino; certificado de inglês.",
   "observacao": "Doutorado em centros de pesquisa da Espanha ou de Portugal. Inscrição em inglês, com três cartas de recomendação.",
-  "url": "https://lacaixafoundation.org/en/doctoral-inphinit-incoming",
-  "verificado_em": ""
+  "url": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "ellis_phd",
@@ -6838,7 +6812,7 @@
   "graduacao": "Depende",
   "prioridade": "Alta",
   "areas": "Aprendizado de máquina, IA, estatística computacional",
-  "requisitos": "Carta de motivação, currículo, históricos e 2 ou 3 cartas de recomendação. A contratação final segue as regras locais da instituição.",
+  "requisitos": "Qualquer nacionalidade; graduação no mínimo (aceitar só graduação depende da instituição de cada orientador). Carta de motivação, currículo, históricos e 2 ou 3 cartas de recomendação. A contratação final segue as regras locais.",
   "observacao": "Coorientação em dois países europeus e intercâmbio de 6 meses. A ELLIS não contrata nem paga alunos; o orientador escolhido é quem financia.",
   "url": "https://ellis.eu/research/phd-postdoc/guidelines-phd-central-recruiting",
   "verificado_em": "2026-12-05"
@@ -6854,22 +6828,22 @@
    "Doutorado"
   ],
   "finalidade": "Bolsa de mestrado e doutorado",
-  "doutorado_direto": "Depende",
+  "doutorado_direto": "Não",
   "regiao": "Oriente Médio",
   "pais": "Israel",
   "valor_texto": "Alunos admitidos recebem bolsa de manutenção e isenção de taxas (valor não verificado)",
   "valor_max": null,
   "moeda": "",
   "prazo": "",
-  "prazo_texto": "Mestrado em matemática e computação: 31 de março; doutorado sem prazo fixo",
+  "prazo_texto": "Mestrado em matemática e computação: 31/03/2027; doutorado exige mestrado com tese",
   "situacao": "Aberta",
   "graduacao": "Depende",
   "prioridade": "Média",
   "areas": "Matemática, ciência da computação, física, química, biologia",
-  "requisitos": "Mestrado: graduação em matemática, computação ou área afim. Doutorado: orientador combinado antes da inscrição.",
+  "requisitos": "Mestrado: graduação em matemática, computação ou área afim. Doutorado: mestrado com tese (ou MD) e orientador combinado antes da inscrição.",
   "observacao": "Quem vai bem no 1º ano do mestrado pode passar direto ao doutorado (trilha interna). Ensino em inglês.",
-  "url": "https://www.weizmann.ac.il/feinberg/admissions/how-apply-0",
-  "verificado_em": ""
+  "url": "https://www.weizmann.ac.il/wsos/admissions/how-apply-0",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "bms_berlin",
@@ -6923,7 +6897,7 @@
   "areas": "Todas",
   "requisitos": "Inscrição ou aceite num doutorado em Portugal. Muitas universidades aceitam licenciatura com currículo relevante; exige reconhecimento do diploma.",
   "observacao": "Em 2026 foram 1.000 bolsas na linha geral e 600 em ambiente não acadêmico; brasileiros foram o maior grupo de estrangeiros selecionados.",
-  "url": "https://www.fct.pt/",
+  "url": "https://www.fct.pt/financiamento/bolsas-de-investigacao-para-doutoramento/",
   "verificado_em": ""
  },
  {
@@ -6950,8 +6924,8 @@
   "areas": "Aprendizado de máquina, neurociência teórica e computacional",
   "requisitos": "Graduação forte em área quantitativa e requisitos gerais de admissão da UCL. Até 6 alunos por ano.",
   "observacao": "Doutorado de 4 anos com formação nas duas áreas; há também programa conjunto com o Sainsbury Wellcome Centre. Liga-se à linha de neuroestatística do Lab MESTRE.",
-  "url": "https://www.ucl.ac.uk/gatsby/study-and-work/gatsby-unit-phd-programme",
-  "verificado_em": ""
+  "url": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/gatsby-unit-phd-programme",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "sinica_tigp_phd",
@@ -6966,8 +6940,8 @@
   "doutorado_direto": "Sim",
   "regiao": "Ásia",
   "pais": "Taiwan",
-  "valor_texto": "NT$ 34.000 por mês livres de impostos (NT$ 40.000 em casos especiais), e anuidade igual à dos alunos locais",
-  "valor_max": 34000,
+  "valor_texto": "NT$ 40.000 por mês livres de impostos no 1º ano (NT$ 34.000 + NT$ 6.000), prorrogável por mais um ano para quem vai bem; depois depende do orientador",
+  "valor_max": 40000,
   "moeda": "TWD",
   "prazo": "2027-02-01",
   "prazo_texto": "01/02/2027 (ingresso no outono de 2027), segundo o padrão dos anos anteriores",
@@ -7105,15 +7079,15 @@
   "valor_max": 1125.69,
   "moeda": "BRL",
   "prazo": "",
-  "prazo_texto": "Última seleção nacional encontrada: inscrições até 01/07/2025; não achei edital de 2026",
+  "prazo_texto": "Última seleção nacional: edital 01/2025, com inscrições prorrogadas até 01/07/2025; em maio de 2026 o IBGE estendeu a validade desse edital e não abriu seleção nova de estágio",
   "situacao": "Aguardando chamada",
   "graduacao": "Sim",
   "prioridade": "Alta",
   "areas": "Estatística, Economia, Computação, Geociências e outros 21 cursos",
   "requisitos": "Estar a partir do 3º período de um dos cursos listados no edital (Estatística está entre eles), em curso reconhecido pelo MEC. Há reserva de vagas para pessoas pretas e pardas e para pessoas com deficiência.",
   "observacao": "Seleção pelo portal do CIEE, com prova on-line e entrevista com o supervisor da vaga. Em 2025 foram 351 vagas em 26 estados e no DF; veja se há vaga na agência de Uberlândia ou na unidade de Belo Horizonte.",
-  "url": "https://www.ibge.gov.br/acesso-informacao/institucional/trabalhe-conosco/36620-2023-01-contratacao-de-estagiarios.html",
-  "verificado_em": ""
+  "url": "https://www.ibge.gov.br/acesso-informacao/institucional/trabalhe-conosco/43722-2025-01-contratacao-de-estagiarios.html",
+  "verificado_em": "2026-12-05"
  },
  {
   "id": "susi_student_leaders",

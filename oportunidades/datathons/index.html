@@ -1,0 +1,293 @@
+---
+layout: default
+title: Radar de datathons
+description: Datathons, hackathons de dados e competições de modelagem que alunos de Matemática e de Ciência de Dados e Estatística da UFU podem disputar.
+estilos:
+  - /assets/css/radar.css
+scripts:
+  - https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+  - /assets/js/radar-lista.js
+---
+<div class="rb" id="radar-lista" data-base="{{ '/assets/datathons/' | relative_url }}">
+  <script type="application/json" id="radar-config">
+    {
+     "arquivo": "datathons",
+     "nome": "nome",
+     "org": "organizador",
+     "situacoes": {
+      "aberta": "Inscrições abertas",
+      "espera": "Aguardando edição",
+      "fechada": "Inscrições encerradas",
+      "passado": "Realizada"
+     },
+     "rotuloPrazo": "Inscrição",
+     "chips": [
+      "tipo",
+      "equipe"
+     ],
+     "semPrazo": "Contínua",
+     "cartao": [
+      [
+       "Prêmio",
+       "premio_texto"
+      ],
+      [
+       "Quando",
+       "data_texto"
+      ],
+      [
+       "Inscrição",
+       "prazo_texto"
+      ],
+      [
+       "Quem pode",
+       "publico"
+      ]
+     ],
+     "verLink": "Ver competição",
+     "calendario": "datas",
+     "quarto": "eventos6m",
+     "ordemInicial": "prazo",
+     "semDataTitulo": "Contínuas ou sem data divulgada",
+     "grupo": {
+      "campo": "ambito",
+      "ordem": [
+       "UFU",
+       "Brasil",
+       "América Latina",
+       "Internacional"
+      ],
+      "titulo": "Competições por abrangência"
+     },
+     "filtros": [
+      {
+       "campo": "ambito",
+       "todos": "Da UFU ao exterior",
+       "ordem": [
+        "UFU",
+        "Brasil",
+        "América Latina",
+        "Internacional"
+       ]
+      },
+      {
+       "campo": "tipo",
+       "todos": "Todos os tipos"
+      },
+      {
+       "campo": "areas",
+       "todos": "Todos os temas"
+      },
+      {
+       "campo": "modalidade",
+       "todos": "Presencial e on-line"
+      }
+     ],
+     "busca": [
+      "nome",
+      "sigla",
+      "organizador",
+      "cidade",
+      "pais",
+      "areas",
+      "tipo",
+      "observacao"
+     ],
+     "colunas": [
+      {
+       "t": "Competição",
+       "tipo": "nome",
+       "ordem": "nome"
+      },
+      {
+       "t": "Tipo",
+       "campo": "tipo",
+       "cls": "rb-sec2"
+      },
+      {
+       "t": "Quando",
+       "campo": "data_texto",
+       "cls": "rb-prazo",
+       "ordem": "data"
+      },
+      {
+       "t": "Onde",
+       "tipo": "onde"
+      },
+      {
+       "t": "Inscrição",
+       "campo": "prazo_texto",
+       "cls": "rb-prazo",
+       "ordem": "prazo"
+      },
+      {
+       "t": "Dias",
+       "tipo": "dias"
+      },
+      {
+       "t": "Situação",
+       "tipo": "situacao"
+      },
+      {
+       "t": "Prêmio",
+       "campo": "premio_texto",
+       "cls": "rb-sec2 rb-valor"
+      },
+      {
+       "t": "Prioridade",
+       "campo": "prioridade",
+       "cls": "rb-sec2",
+       "ordem": "prioridade"
+      }
+     ]
+    }
+  </script>
+  <section class="page-head rb-head">
+    <div class="container">
+      {% include oportunidades-abas.html atual="datathons" %}
+      <p class="eyebrow">Datathons</p>
+      <h1>Radar de datathons</h1>
+      <p class="section-intro">
+        Datathons, hackathons de dados, desafios de ciência de dados e competições de modelagem matemática que alunos de Matemática e de Ciência de Dados e Estatística da UFU podem disputar, sozinhos ou em equipe, no Brasil, on-line ou no exterior. A lista é conferida todo dia nas páginas oficiais.
+        Última verificação: <b data-c="verificado">—</b>.
+      </p>
+      <noscript><p class="section-intro">Esta página precisa de JavaScript para mostrar a lista.</p></noscript>
+      <div class="rb-numeros">
+        <div class="rb-num">
+          <span class="rb-num-rot">Inscrições abertas</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-abertas">—</span>
+          <span class="rb-num-nota">Dá para entrar hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Prazos em até 30 dias</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-30">—</span>
+          <span class="rb-num-nota">Contando a partir de hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Dias até o próximo prazo</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-prox">—</span>
+          <span class="rb-num-nota" data-c="prox-nota">—</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Competições nos próximos 6 meses</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-quarto">—</span>
+          <span class="rb-num-nota">Com data marcada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rb-corpo">
+    <div class="container">
+      <section class="rb-sec" id="prazos">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Próximos prazos de inscrição</h2></div>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Prioridade muito alta</span>
+            <span><i class="rb-sw rb-sw-p2"></i>Alta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Média ou baixa</span>
+            <span><i class="rb-sw rb-sw-urg"></i>Fecha em até 7 dias</span>
+          </div>
+        </div>
+        <p class="rb-sec-nota">Competições com data marcada para a inscrição ou a entrega, até as 20 mais próximas.</p>
+        <div class="rb-painel">
+          <div class="rb-grafico" id="grafico-prazos"></div>
+          <p class="rb-vazio" id="prazos-vazio" hidden>Nenhum prazo com data marcada no momento.</p>
+        </div>
+      </section>
+
+      <section class="rb-sec" id="abertas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Inscrições abertas</h2></div>
+          <p class="rb-sec-nota">Dá para entrar agora, do prazo mais próximo para o mais distante. As plataformas contínuas vêm no fim.</p>
+        </div>
+        <div class="rb-cards" id="cards-abertas"></div>
+        <p class="rb-vazio" id="abertas-vazio" hidden>Nenhuma inscrição aberta hoje. Veja no calendário abaixo as próximas edições.</p>
+      </section>
+
+      <section class="rb-sec" id="calendario">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Calendário</h2></div>
+          <p class="rb-sec-nota">Competições com data marcada, mês a mês. As plataformas contínuas e as edições sem data ficam no fim.</p>
+        </div>
+        <div id="meses"></div>
+      </section>
+
+      <section class="rb-sec" id="todas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Todas as competições</h2></div>
+          <p class="rb-sec-nota">Inclui as que já fecharam e as próximas edições, para saber quando costumam acontecer.</p>
+        </div>
+        <div class="rb-filtros">
+          <input type="search" class="rb-busca" placeholder="Buscar por nome, organizador, tema ou cidade" aria-label="Buscar">
+          <button type="button" class="rb-limpar" hidden>Limpar filtros</button>
+        </div>
+        <div class="rb-painel rb-rolagem">
+          <table class="rb-tab" id="tabela">
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="rb-vazio" id="tabela-vazio" hidden>Nada com esses filtros.</p>
+        </div>
+      </section>
+
+      <div class="rb-duas">
+        <section class="rb-painel rb-cartao" id="grupos">
+          <h3>Onde acontecem</h3>
+          <p class="rb-cartao-nota">Competições por abrangência. Clique numa barra para filtrar a tabela.</p>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Inscrição aberta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Fechado no momento</span>
+          </div>
+          <div class="rb-grafico rb-grafico-regioes" id="grafico-grupos"></div>
+        </section>
+
+        <section class="rb-painel rb-cartao" id="mudancas">
+          <h3>O que mudou</h3>
+          <p class="rb-cartao-nota">Inscrições que abriram ou fecharam, datas e prêmios alterados, competições novas.</p>
+          <div class="rb-rolagem" style="max-height: 22rem;">
+            <table class="rb-tab" id="tabela-mudancas">
+              <thead><tr>
+                <th>Data</th>
+                <th>Competição</th>
+                <th>O que mudou</th>
+              </tr></thead>
+              <tbody></tbody>
+            </table>
+            <p class="rb-vazio" id="mudancas-vazio" hidden>Nenhuma mudança registrada desde a criação da lista, em 5 de dezembro de 2026.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="rb-sec" id="preparar">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Como se preparar</h2></div>
+        </div>
+        <div class="rb-duas">
+          <div class="rb-painel rb-cartao">
+            <h3>Antes de entrar</h3>
+            <ul class="rb-lista">
+              <li>Monte a equipe misturando perfis: alguém forte em modelagem, alguém em programação e alguém que goste de comunicar o resultado.</li>
+              <li>Leia o regulamento inteiro: limite de submissões por dia, uso de dados externos, quem fica com o código e se há exigência de ser universitário.</li>
+              <li>Comece pelas competições de aprendizado da Kaggle ou de edições antigas para treinar o fluxo de validação e submissão.</li>
+              <li>Guarde o código num repositório público depois do fim. Uma solução bem explicada vale mais no currículo do que a posição no ranking.</li>
+            </ul>
+          </div>
+          <div class="rb-painel rb-cartao">
+            <h3>O que conta na avaliação</h3>
+            <div class="rb-texto">
+              <p>Nas competições com ranking, o que mais derruba equipes é validação mal feita: o modelo vai bem no ranking público e cai no privado. Separe uma validação que imite o teste.</p>
+              <p>Nos datathons com banca, a apresentação pesa tanto quanto o modelo. Mostre a pergunta, a decisão que o resultado apoia e as limitações.</p>
+              <p>Competições de modelagem matemática, como a MCM/ICM, avaliam o relatório escrito: hipóteses claras, análise de sensibilidade e um resumo de uma página que se sustente sozinho.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="rb-sobre">
+        <p>Os dados vêm das páginas oficiais de cada competição. Uma rotina confere essas páginas toda manhã, atualiza datas, prazos e prêmios e registra o que mudou. Os dias que faltam são contados a partir da data de hoje, no horário de Brasília. Confirme sempre o regulamento na página oficial.</p>
+        <p>Acompanhando <span data-c="total">—</span> competições. Lista criada em 5 de dezembro de 2026.</p>
+      </div>
+    </div>
+  </div>
+</div>

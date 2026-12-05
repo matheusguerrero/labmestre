@@ -1278,5 +1278,45 @@
   "oportunidade": "SUSI Student Leaders",
   "tipo": "Novo programa",
   "descricao": "Entrou na lista, na parte de graduação."
+ },
+ {
+  "id": "2026-12-05-80",
+  "data": "2026-12-05",
+  "oportunidade_id": "ufu_ppgco",
+  "oportunidade": "UFU Computação",
+  "tipo": "Abriu",
+  "descricao": "Seleção de mestrado e doutorado aberta até 10/12/2026 (edital FACOM 11/2026)."
+ },
+ {
+  "id": "2026-12-05-81",
+  "data": "2026-12-05",
+  "oportunidade_id": "china_cgs",
+  "oportunidade": "Bolsa Governo Chinês",
+  "tipo": "Abriu",
+  "descricao": "Inscrições pela Embaixada da China abertas até 29/01/2027."
+ },
+ {
+  "id": "2026-12-05-82",
+  "data": "2026-12-05",
+  "oportunidade_id": "lacaixa_inphinit",
+  "oportunidade": "la Caixa INPhINIT",
+  "tipo": "Prazo alterado",
+  "descricao": "Prazo da chamada INPhINIT Incoming em 12/01/2027."
+ },
+ {
+  "id": "2026-12-05-83",
+  "data": "2026-12-05",
+  "oportunidade_id": "esalq_estatistica",
+  "oportunidade": "ESALQ Estatística",
+  "tipo": "Elegibilidade alterada",
+  "descricao": "O programa também oferece mestrado, não só doutorado."
+ },
+ {
+  "id": "2026-12-05-84",
+  "data": "2026-12-05",
+  "oportunidade_id": "astar_singa",
+  "oportunidade": "astar_singa",
+  "tipo": "Saiu da lista",
+  "descricao": "A bolsa SINGA não aparece mais nas páginas da A*STAR."
  }
 ]

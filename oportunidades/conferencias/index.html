@@ -1,0 +1,290 @@
+---
+layout: default
+title: Radar de conferências
+description: Conferências onde alunos de Matemática e de Ciência de Dados e Estatística da UFU podem apresentar iniciação científica em pôster ou oral.
+estilos:
+  - /assets/css/radar.css
+scripts:
+  - https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+  - /assets/js/radar-lista.js
+---
+<div class="rb" id="radar-lista" data-base="{{ '/assets/conferencias/' | relative_url }}">
+  <script type="application/json" id="radar-config">
+    {
+     "arquivo": "conferencias",
+     "nome": "evento",
+     "org": "organizador",
+     "situacoes": {
+      "aberta": "Submissões abertas",
+      "espera": "Aguardando chamada",
+      "fechada": "Submissões encerradas",
+      "passado": "Realizado"
+     },
+     "rotuloPrazo": "Submissão",
+     "chips": [
+      "formatos"
+     ],
+     "selo": {
+      "campo": "premio",
+      "texto": "Tem prêmio de IC"
+     },
+     "cartao": [
+      [
+       "Evento",
+       "data_texto"
+      ],
+      [
+       "Submissão",
+       "prazo_texto"
+      ],
+      [
+       "Taxa para graduando",
+       "taxa_texto"
+      ]
+     ],
+     "verLink": "Ver evento",
+     "calendario": "datas",
+     "quarto": "eventos6m",
+     "ordemInicial": "data",
+     "grupo": {
+      "campo": "ambito",
+      "ordem": [
+       "UFU",
+       "Regional",
+       "Nacional",
+       "Internacional"
+      ],
+      "titulo": "Eventos por abrangência"
+     },
+     "filtros": [
+      {
+       "campo": "ambito",
+       "todos": "Da UFU ao exterior",
+       "ordem": [
+        "UFU",
+        "Regional",
+        "Nacional",
+        "Internacional"
+       ]
+      },
+      {
+       "campo": "areas",
+       "todos": "Todas as áreas"
+      },
+      {
+       "campo": "formatos",
+       "todos": "Pôster e oral"
+      },
+      {
+       "campo": "modalidade",
+       "todos": "Presencial e on-line"
+      }
+     ],
+     "busca": [
+      "evento",
+      "sigla",
+      "organizador",
+      "cidade",
+      "pais",
+      "areas",
+      "observacao"
+     ],
+     "colunas": [
+      {
+       "t": "Evento",
+       "tipo": "nome",
+       "ordem": "nome"
+      },
+      {
+       "t": "Quando",
+       "campo": "data_texto",
+       "cls": "rb-prazo",
+       "ordem": "data"
+      },
+      {
+       "t": "Onde",
+       "tipo": "onde"
+      },
+      {
+       "t": "Formatos",
+       "campo": "formatos",
+       "cls": "rb-sec2"
+      },
+      {
+       "t": "Submissão",
+       "campo": "prazo_texto",
+       "cls": "rb-prazo",
+       "ordem": "prazo"
+      },
+      {
+       "t": "Dias",
+       "tipo": "dias"
+      },
+      {
+       "t": "Situação",
+       "tipo": "situacao"
+      },
+      {
+       "t": "Taxa para graduando",
+       "campo": "taxa_texto",
+       "cls": "rb-sec2 rb-valor"
+      },
+      {
+       "t": "Prioridade",
+       "campo": "prioridade",
+       "cls": "rb-sec2",
+       "ordem": "prioridade"
+      }
+     ]
+    }
+  </script>
+  <section class="page-head rb-head">
+    <div class="container">
+      {% include oportunidades-abas.html atual="conferencias" %}
+      <p class="eyebrow">Conferências</p>
+      <h1>Radar de conferências</h1>
+      <p class="section-intro">
+        Eventos onde alunos de graduação dos cursos do IME/UFU (Matemática e Ciência de Dados e Estatística) podem apresentar trabalho de iniciação científica, em pôster ou apresentação oral: da semana acadêmica da UFU aos congressos nacionais e internacionais de Estatística, Matemática, Matemática Aplicada e Educação Matemática. A lista é conferida todo dia nas páginas oficiais.
+        Última verificação: <b data-c="verificado">—</b>.
+      </p>
+      <noscript><p class="section-intro">Esta página precisa de JavaScript para mostrar a lista.</p></noscript>
+      <div class="rb-numeros">
+        <div class="rb-num">
+          <span class="rb-num-rot">Submissões abertas</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-abertas">—</span>
+          <span class="rb-num-nota">Recebendo resumos hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Prazos em até 30 dias</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-30">—</span>
+          <span class="rb-num-nota">Contando a partir de hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Dias até o próximo prazo</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-prox">—</span>
+          <span class="rb-num-nota" data-c="prox-nota">—</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Eventos nos próximos 6 meses</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-quarto">—</span>
+          <span class="rb-num-nota">Com data marcada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rb-corpo">
+    <div class="container">
+      <section class="rb-sec" id="prazos">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Próximos prazos de submissão</h2></div>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Prioridade muito alta</span>
+            <span><i class="rb-sw rb-sw-p2"></i>Alta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Média ou baixa</span>
+            <span><i class="rb-sw rb-sw-urg"></i>Fecha em até 7 dias</span>
+          </div>
+        </div>
+        <p class="rb-sec-nota">Eventos com data marcada para o envio de resumos, até os 20 mais próximos. Cada barra mostra quantos dias faltam.</p>
+        <div class="rb-painel">
+          <div class="rb-grafico" id="grafico-prazos"></div>
+          <p class="rb-vazio" id="prazos-vazio" hidden>Nenhum prazo com data marcada no momento.</p>
+        </div>
+      </section>
+
+      <section class="rb-sec" id="abertas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Submissões abertas</h2></div>
+          <p class="rb-sec-nota">Recebendo resumos agora, do prazo mais próximo para o mais distante.</p>
+        </div>
+        <div class="rb-cards" id="cards-abertas"></div>
+        <p class="rb-vazio" id="abertas-vazio" hidden>Nenhuma submissão aberta hoje. Veja no calendário abaixo o que vem pela frente.</p>
+      </section>
+
+      <section class="rb-sec" id="calendario">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Calendário</h2></div>
+          <p class="rb-sec-nota">Eventos com data marcada, mês a mês. O selo mostra se ainda dá para submeter.</p>
+        </div>
+        <div id="meses"></div>
+      </section>
+
+      <section class="rb-sec" id="todas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Todos os eventos</h2></div>
+          <p class="rb-sec-nota">Inclui eventos com submissão encerrada e os que ainda não abriram, para saber quando costumam acontecer.</p>
+        </div>
+        <div class="rb-filtros">
+          <input type="search" class="rb-busca" placeholder="Buscar por nome, cidade, sociedade ou área" aria-label="Buscar">
+          <button type="button" class="rb-limpar" hidden>Limpar filtros</button>
+        </div>
+        <div class="rb-painel rb-rolagem">
+          <table class="rb-tab" id="tabela">
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="rb-vazio" id="tabela-vazio" hidden>Nada com esses filtros.</p>
+        </div>
+      </section>
+
+      <div class="rb-duas">
+        <section class="rb-painel rb-cartao" id="grupos">
+          <h3>Da UFU ao exterior</h3>
+          <p class="rb-cartao-nota">Eventos por abrangência. Clique numa barra para filtrar a tabela.</p>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Submissão aberta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Fechado no momento</span>
+          </div>
+          <div class="rb-grafico rb-grafico-regioes" id="grafico-grupos"></div>
+        </section>
+
+        <section class="rb-painel rb-cartao" id="mudancas">
+          <h3>O que mudou</h3>
+          <p class="rb-cartao-nota">Submissões que abriram ou fecharam, datas e prazos alterados, eventos novos.</p>
+          <div class="rb-rolagem" style="max-height: 22rem;">
+            <table class="rb-tab" id="tabela-mudancas">
+              <thead><tr>
+                <th>Data</th>
+                <th>Evento</th>
+                <th>O que mudou</th>
+              </tr></thead>
+              <tbody></tbody>
+            </table>
+            <p class="rb-vazio" id="mudancas-vazio" hidden>Nenhuma mudança registrada desde a criação da lista, em 5 de dezembro de 2026.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="rb-sec" id="preparar">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Como preparar o trabalho</h2></div>
+        </div>
+        <div class="rb-duas">
+          <div class="rb-painel rb-cartao">
+            <h3>Antes de submeter</h3>
+            <ul class="rb-lista">
+              <li>Converse com o orientador da IC sobre qual evento combina com o estágio do trabalho. Resultado parcial costuma ir bem em pôster.</li>
+              <li>Leia o modelo de resumo do evento: número de páginas, se pede resumo expandido e se o orientador entra como coautor.</li>
+              <li>Veja se o trabalho precisa ser inédito. Alguns eventos não aceitam o que já foi apresentado em outro lugar.</li>
+              <li>Confira a taxa de inscrição de graduando e se ser sócio da sociedade reduz o valor. A anuidade estudantil costuma compensar.</li>
+              <li>Anote o prazo de inscrição do apresentador, que às vezes é diferente do prazo de submissão.</li>
+            </ul>
+          </div>
+          <div class="rb-painel rb-cartao">
+            <h3>Pôster e apresentação oral</h3>
+            <div class="rb-texto">
+              <p>No pôster, o título e uma figura principal precisam ser lidos a dois metros. Deixe a pergunta, o método e o resultado em blocos curtos e prepare uma explicação de dois minutos para quem parar.</p>
+              <p>Na apresentação oral, o tempo costuma ser de 10 a 15 minutos. Uma regra que funciona: um slide por minuto, ensaio com cronômetro e uma pessoa de fora do tema assistindo.</p>
+              <p>Para pagar inscrição e viagem, veja os auxílios a congresso no <a href="{{ '/oportunidades/bolsas/' | relative_url }}">radar de bolsas</a>: FAPEMIG, PROEXC/UFU, sociedades científicas e o próprio evento.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="rb-sobre">
+        <p>Os dados vêm das páginas oficiais de cada evento. Uma rotina confere essas páginas toda manhã, atualiza datas, prazos e taxas e registra o que mudou. Os dias que faltam são contados a partir da data de hoje, no horário de Brasília. Prazos podem ser prorrogados: confirme sempre na página do evento.</p>
+        <p>Acompanhando <span data-c="total">—</span> eventos. Lista criada em 5 de dezembro de 2026.</p>
+      </div>
+    </div>
+  </div>
+</div>

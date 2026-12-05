@@ -1,0 +1,98 @@
+---
+layout: default
+title: Oportunidades para alunos
+description: Bolsas, conferências, datathons, trainees e estágios para alunos de Matemática e de Ciência de Dados e Estatística da UFU, com prazos conferidos todo dia.
+---
+<section class="page-head">
+  <div class="container">
+    {% include oportunidades-abas.html atual="inicio" %}
+    <p class="eyebrow">Oportunidades</p>
+    <h1>Oportunidades para alunos</h1>
+    <p class="section-intro">
+      Quatro listas para alunos dos cursos do Instituto de Matemática e Estatística da UFU, Matemática e
+      Ciência de Dados e Estatística: bolsas, conferências para apresentar iniciação científica, competições
+      de dados e processos de trainee e estágio. Todas são conferidas todo dia nas páginas oficiais.
+    </p>
+  </div>
+</section>
+
+<section class="section section--compact">
+  <div class="container">
+    <div class="cards cards--2">
+      <article class="card op-radar">
+        <p class="eyebrow">Radar de bolsas</p>
+        <h2>Bolsas e auxílios</h2>
+        <p>Separadas pelo momento em que cada uma serve: durante a graduação, para fazer o mestrado e para ir direto ao doutorado.</p>
+        <ul>
+          <li>Iniciação científica, estágio de pesquisa e escola de verão no exterior</li>
+          <li>Auxílio para viajar e apresentar trabalho em congresso</li>
+          <li>Programas de mestrado e doutorado com bolsa, no Brasil e fora</li>
+        </ul>
+        <p class="op-vivo" data-op="bolsas"></p>
+        <a class="btn btn--dark" href="{{ '/oportunidades/bolsas/' | relative_url }}">Abrir o radar de bolsas</a>
+      </article>
+      <article class="card op-radar">
+        <p class="eyebrow">Radar de conferências</p>
+        <h2>Onde apresentar a sua IC</h2>
+        <p>Eventos que aceitam trabalhos de graduação em Estatística, Matemática, Matemática Aplicada e Educação Matemática.</p>
+        <ul>
+          <li>Eventos da UFU, regionais e nacionais</li>
+          <li>Conferências internacionais abertas a graduandos</li>
+          <li>Pôster, apresentação oral e prêmios de iniciação científica</li>
+        </ul>
+        <p class="op-vivo" data-op="conferencias"></p>
+        <a class="btn btn--dark" href="{{ '/oportunidades/conferencias/' | relative_url }}">Abrir o radar de conferências</a>
+      </article>
+      <article class="card op-radar">
+        <p class="eyebrow">Radar de datathons</p>
+        <h2>Competições de dados</h2>
+        <p>Datathons, hackathons de dados e competições de modelagem para disputar sozinho ou em equipe.</p>
+        <ul>
+          <li>Desafios de empresas e órgãos públicos no Brasil</li>
+          <li>Plataformas e competições internacionais on-line</li>
+          <li>Competições de modelagem matemática</li>
+        </ul>
+        <p class="op-vivo" data-op="datathons"></p>
+        <a class="btn btn--dark" href="{{ '/oportunidades/datathons/' | relative_url }}">Abrir o radar de datathons</a>
+      </article>
+      <article class="card op-radar">
+        <p class="eyebrow">Radar de trainees e estágios</p>
+        <h2>Quando cada processo abre</h2>
+        <p>Programas em que o perfil de matemático, estatístico e cientista de dados é competitivo, com o mês em que cada um costuma abrir.</p>
+        <ul>
+          <li>Bancos, gestoras, seguradoras e consultorias</li>
+          <li>Tecnologia, indústria e empresas de Uberlândia e de Minas</li>
+          <li>Trainee para recém-formados, estágio e estágio de férias</li>
+        </ul>
+        <p class="op-vivo" data-op="trainees"></p>
+        <a class="btn btn--dark" href="{{ '/oportunidades/trainees/' | relative_url }}">Abrir o radar de trainees</a>
+      </article>
+    </div>
+    <p class="section-intro" style="margin-top: 2rem; font-size: 1rem;">
+      As listas se completam: escolhida a conferência, procure no radar de bolsas um auxílio para a viagem;
+      um bom resultado num datathon ajuda bastante no processo de estágio.
+    </p>
+  </div>
+</section>
+
+<script>
+(function () {
+  const hoje = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+  const dm = (s) => s.slice(8, 10) + '/' + s.slice(5, 7);
+  const escreve = (nome, texto) => { const e = document.querySelector(`[data-op="${nome}"]`); if (e) e.textContent = texto; };
+  const vigente = (o, aberta) => o.situacao === aberta && (!o.prazo || o.prazo >= hoje);
+  const resumo = (d, aberta, unidade, rotulo) => {
+    const ab = d.filter((o) => vigente(o, aberta)).sort((a, b) => (a.prazo || '9').localeCompare(b.prazo || '9'));
+    const p = ab.find((o) => o.prazo);
+    return `${d.length} ${unidade}, ${ab.length} ${rotulo}` + (p ? `; próximo prazo ${dm(p.prazo)}` : '');
+  };
+  const pega = (url) => fetch(url, { cache: 'no-cache' }).then((r) => r.json());
+  pega('{{ "/assets/radar/oportunidades.json" | relative_url }}').then((d) => {
+    const ab = d.filter((o) => o.graduacao !== 'Não' && (o.situacao === 'Fluxo contínuo' || (o.situacao === 'Aberta' && (!o.prazo || o.prazo >= hoje))));
+    escreve('bolsas', `${d.length} programas, ${ab.length} abertos agora, somando os três níveis`);
+  }).catch(() => {});
+  pega('{{ "/assets/conferencias/conferencias.json" | relative_url }}').then((d) => escreve('conferencias', resumo(d, 'Submissões abertas', 'eventos', 'com submissão aberta'))).catch(() => {});
+  pega('{{ "/assets/datathons/datathons.json" | relative_url }}').then((d) => escreve('datathons', resumo(d, 'Inscrições abertas', 'competições', 'com inscrição aberta'))).catch(() => {});
+  pega('{{ "/assets/trainees/trainees.json" | relative_url }}').then((d) => escreve('trainees', resumo(d, 'Inscrições abertas', 'programas', 'com inscrição aberta'))).catch(() => {});
+})();
+</script>

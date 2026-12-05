@@ -666,3 +666,16 @@ img.avatar { object-fit: cover; object-position: center 20%; background: var(--i
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Oportunidades para alunos: abas entre os radares ---------- */
+.op-abas { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.75rem; padding: 4px; width: fit-content; max-width: 100%; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.op-abas a { font-family: var(--font-head); font-weight: 600; font-size: .88rem; padding: 7px 14px; border-radius: 999px; color: var(--muted); text-decoration: none; }
+.op-abas a:hover { color: var(--deep); }
+.op-abas a[aria-current="page"] { background: var(--deep); color: #fff; }
+@media (max-width: 520px) { .op-abas { border-radius: 14px; } .op-abas a { font-size: .82rem; padding: 6px 10px; } }
+.op-radar { display: flex; flex-direction: column; gap: .75rem; }
+.op-radar h2 { font-size: 1.45rem; margin: 0; }
+.op-radar .op-vivo { font-family: var(--font-mono); font-size: .88rem; color: var(--petrol); min-height: 1.4em; }
+.op-radar ul { margin: .25rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+.op-radar ul li { margin: .2rem 0; }
+.op-radar .btn { margin-top: auto; align-self: flex-start; }

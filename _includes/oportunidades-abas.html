@@ -1,0 +1,7 @@
+<nav class="op-abas" aria-label="Oportunidades para alunos">
+  <a href="{{ '/oportunidades/' | relative_url }}"{% if include.atual == "inicio" %} aria-current="page"{% endif %}>Oportunidades</a>
+  <a href="{{ '/oportunidades/bolsas/' | relative_url }}"{% if include.atual == "bolsas" %} aria-current="page"{% endif %}>Bolsas</a>
+  <a href="{{ '/oportunidades/conferencias/' | relative_url }}"{% if include.atual == "conferencias" %} aria-current="page"{% endif %}>Conferências</a>
+  <a href="{{ '/oportunidades/datathons/' | relative_url }}"{% if include.atual == "datathons" %} aria-current="page"{% endif %}>Datathons</a>
+  <a href="{{ '/oportunidades/trainees/' | relative_url }}"{% if include.atual == "trainees" %} aria-current="page"{% endif %}>Trainees e estágios</a>
+</nav>

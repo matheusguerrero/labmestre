@@ -1,0 +1,250 @@
+---
+layout: default
+title: Radar de bolsas
+description: Bolsas para graduandos da UFU usarem durante o curso e, depois de formados, no mestrado e no doutorado, com prazos conferidos todo dia.
+estilos:
+  - /assets/css/radar.css
+scripts:
+  - https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+  - /assets/js/radar.js
+---
+<div class="rb" id="radar" data-base="{{ '/assets/radar/' | relative_url }}">
+  <section class="page-head rb-head">
+    <div class="container">
+      {% include oportunidades-abas.html atual="bolsas" %}
+      <p class="eyebrow">Bolsas e auxílios</p>
+      <h1>Radar de bolsas</h1>
+      <p class="section-intro">
+        Bolsas para alunos de graduação da UFU, separadas pelo momento em que cada uma serve: durante o curso,
+        para fazer o mestrado depois de formado e para quem tem condições de ir direto para o doutorado.
+        O foco é Estatística, Ciência de Dados e STEM. A lista é conferida todo dia nas páginas oficiais.
+        Última verificação: <b data-draw="verificado">—</b>.
+      </p>
+      <noscript><p class="section-intro">Esta página precisa de JavaScript para mostrar a lista.</p></noscript>
+
+      <div class="rb-niveis" role="group" aria-label="Escolha o nível">
+        <button type="button" class="rb-nivel" data-nivel="Graduação" aria-pressed="true">
+          <span class="rb-nivel-tit">Durante a graduação</span>
+          <span class="rb-nivel-nota"><span data-draw="cont-Graduação">—</span></span>
+        </button>
+        <button type="button" class="rb-nivel" data-nivel="Mestrado" aria-pressed="false">
+          <span class="rb-nivel-tit">Para o mestrado</span>
+          <span class="rb-nivel-nota"><span data-draw="cont-Mestrado">—</span></span>
+        </button>
+        <button type="button" class="rb-nivel" data-nivel="Doutorado" aria-pressed="false">
+          <span class="rb-nivel-tit">Para o doutorado direto</span>
+          <span class="rb-nivel-nota"><span data-draw="cont-Doutorado">—</span></span>
+        </button>
+      </div>
+
+      <div class="rb-nivel-texto">
+        <p data-so-nivel="Graduação">Para usar enquanto está matriculado: viagem para apresentar trabalho em congresso, estágio de pesquisa e escola de verão no exterior, intercâmbio, iniciação científica e custeio dos estudos.</p>
+        <p data-so-nivel="Mestrado" hidden>Para quem está no último ano ou acabou de se formar. No Brasil, a bolsa de mestrado vem com a aprovação no programa de pós-graduação, por isso a lista traz os programas com bolsa e o calendário de seleção. No exterior, traz as bolsas que brasileiros recém-formados podem pedir.</p>
+        <p data-so-nivel="Doutorado" hidden>Para quem quer ir da graduação direto para o doutorado. Faz sentido para quem já tem experiência de pesquisa, como uma iniciação científica com resultados. A lista mostra, em cada programa, se dá para entrar só com a graduação.</p>
+      </div>
+
+      <div class="rb-numeros">
+        <div class="rb-num">
+          <span class="rb-num-rot">Abertas agora</span>
+          <span class="rb-num-val dash-skeleton" data-draw="n-abertas">—</span>
+          <span class="rb-num-nota">
+            <span data-so-nivel="Graduação">Aceitam graduandos e recebem inscrições hoje</span>
+            <span data-so-nivel="Mestrado" hidden>Aceitam recém-formados e recebem inscrições hoje</span>
+            <span data-so-nivel="Doutorado" hidden>Aceitam quem tem só a graduação, ou depende do programa</span>
+          </span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Fecham em até 30 dias</span>
+          <span class="rb-num-val dash-skeleton" data-draw="n-30">—</span>
+          <span class="rb-num-nota">Contando a partir de hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Dias até o próximo prazo</span>
+          <span class="rb-num-val dash-skeleton" data-draw="n-prox">—</span>
+          <span class="rb-num-nota"><span data-draw="prox-nome">—</span>, em <span data-draw="prox-data">—</span></span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Países com chamadas abertas</span>
+          <span class="rb-num-val dash-skeleton" data-draw="n-paises">—</span>
+          <span class="rb-num-nota">Contando o Brasil</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rb-corpo">
+    <div class="container">
+      <section class="rb-sec" id="prazos">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Próximos prazos</h2></div>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Prioridade muito alta</span>
+            <span><i class="rb-sw rb-sw-p2"></i>Alta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Média ou baixa</span>
+            <span><i class="rb-sw rb-sw-urg"></i>Fecha em até 7 dias</span>
+          </div>
+        </div>
+        <p class="rb-sec-nota">Chamadas com data marcada, até as 20 mais próximas. Cada barra mostra quantos dias faltam para o fim das inscrições.</p>
+        <div class="rb-painel">
+          <div class="rb-grafico" id="grafico-prazos" data-draw="grafico-prazos"></div>
+          <p class="rb-vazio" id="prazos-vazio" hidden>Nenhuma chamada com data marcada no momento.</p>
+        </div>
+      </section>
+
+      <section class="rb-sec" id="abertas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Abertas agora</h2></div>
+          <p class="rb-sec-nota">Recebendo inscrições, da que fecha primeiro para a última. As de fluxo contínuo vêm no fim.</p>
+        </div>
+        <div class="rb-cards" id="cards-abertas" data-draw="cards-abertas"></div>
+        <p class="rb-vazio" id="abertas-vazio" hidden>Nenhuma chamada aberta neste nível hoje. Veja na tabela abaixo as que devem abrir.</p>
+      </section>
+
+      <section class="rb-sec" id="todas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Todas as oportunidades</h2></div>
+          <p class="rb-sec-nota">Inclui chamadas fechadas, para saber o que esperar de cada uma e quando costumam abrir.</p>
+        </div>
+        <div class="rb-filtros">
+          <select class="rb-sel" data-campo="regiao" data-draw="sel-regiao" aria-label="Região"></select>
+          <select class="rb-sel" data-campo="finalidade" data-draw="sel-finalidade" aria-label="O que financia"></select>
+          <select class="rb-sel" data-campo="tipo" data-draw="sel-tipo" aria-label="Quem oferece"></select>
+          <label class="rb-marca"><input type="checkbox" class="rb-so-grad" checked>
+            <span data-so-nivel="Graduação">Só as que aceitam graduandos</span>
+            <span data-so-nivel="Mestrado" hidden>Só as que aceitam recém-formados</span>
+            <span data-so-nivel="Doutorado" hidden>Só as que aceitam entrar com a graduação</span>
+          </label>
+          <input type="search" class="rb-busca" placeholder="Buscar por nome, país, área ou requisito" aria-label="Buscar oportunidade">
+          <button type="button" class="rb-limpar" hidden>Limpar filtros</button>
+        </div>
+        <div class="rb-painel rb-rolagem">
+          <table class="rb-tab" id="tabela">
+            <thead><tr>
+              <th><button type="button" data-ordem="programa">Programa</button></th>
+              <th>País</th>
+              <th class="rb-sec2">Financia</th>
+              <th>Valor</th>
+              <th aria-sort="ascending"><button type="button" data-ordem="prazo">Prazo</button></th>
+              <th class="rb-dir">Dias</th>
+              <th>Situação</th>
+              <th class="rb-sec2">
+                <span data-so-nivel="Graduação">Graduação</span>
+                <span data-so-nivel="Mestrado" hidden>Recém-formado</span>
+                <span data-so-nivel="Doutorado" hidden>Só com graduação</span>
+              </th>
+              <th class="rb-sec2"><button type="button" data-ordem="prioridade">Prioridade</button></th>
+              <th class="rb-sec2">Requisitos</th>
+            </tr></thead>
+            <tbody data-draw="tabela"></tbody>
+          </table>
+          <p class="rb-vazio" id="tabela-vazio" hidden>Nenhuma oportunidade com esses filtros.</p>
+        </div>
+      </section>
+
+      <div class="rb-duas">
+        <section class="rb-painel rb-cartao" id="regioes">
+          <h3>Por região</h3>
+          <p class="rb-cartao-nota">Programas deste nível pela região de destino. Clique numa barra para filtrar a tabela.</p>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Abertos agora</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Fechados no momento</span>
+          </div>
+          <div class="rb-grafico rb-grafico-regioes" data-draw="grafico-regioes"></div>
+        </section>
+
+        <section class="rb-painel rb-cartao" id="mudancas">
+          <h3>O que mudou</h3>
+          <p class="rb-cartao-nota">Chamadas deste nível que abriram ou fecharam, prazos e valores alterados, programas novos.</p>
+          <div class="rb-rolagem" style="max-height: 22rem;">
+            <table class="rb-tab" id="tabela-mudancas">
+              <thead><tr>
+                <th>Data</th>
+                <th>Programa</th>
+                <th>O que mudou</th>
+              </tr></thead>
+              <tbody data-draw="tabela-mudancas"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <section class="rb-sec" id="preparar">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Como montar a candidatura</h2></div>
+        </div>
+
+        <div class="rb-duas" data-so-nivel="Graduação">
+          <div class="rb-painel rb-cartao">
+            <h3>Documentos que quase toda chamada pede</h3>
+            <ul class="rb-lista">
+              <li>Resumo ou artigo submetido ao congresso, de preferência já aceito.</li>
+              <li>Comprovante de matrícula e histórico escolar.</li>
+              <li>Currículo Lattes e um CV curto em inglês.</li>
+              <li>Carta de recomendação do orientador.</li>
+              <li>Justificativa: por que esse evento importa para a sua pesquisa.</li>
+              <li>Orçamento com passagem, hospedagem, inscrição e alimentação.</li>
+              <li>Comprovante de filiação à sociedade, quando a chamada exige. Muitas têm anuidade estudantil barata ou gratuita.</li>
+            </ul>
+          </div>
+          <div class="rb-painel rb-cartao">
+            <h3>Antes de se inscrever</h3>
+            <div class="rb-texto">
+              <p>Confira se o auxílio é pago antes da viagem ou só por reembolso. Reembolso exige pagar tudo antes, o que às vezes inviabiliza a ida mesmo com a bolsa aprovada.</p>
+              <p>Raramente uma bolsa cobre tudo. O mais comum é somar isenção de inscrição dada pelo congresso, um auxílio parcial de sociedade científica e alguma complementação da UFU ou de projeto de pesquisa.</p>
+              <p>Muitos auxílios não aparecem em portais de bolsas. Procure nas páginas do próprio congresso por Financial support, Student travel awards ou Diversity and inclusion.</p>
+              <p>Outras universidades já têm editais próprios para graduandos apresentarem trabalhos, como o <a href="https://prae.ufg.br/n/200334-edital-pape-prae-2026-2-programa-de-apoio-a-participacao-em-eventos-fluxo-continuo" target="_blank" rel="noopener noreferrer">PAPE da UFG</a> e o <a href="https://est.unb.br/editais/" target="_blank" rel="noopener noreferrer">edital 03/2026 do Departamento de Estatística da UnB</a>. Servem de modelo para propor algo parecido no IME.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rb-duas" data-so-nivel="Mestrado" hidden>
+          <div class="rb-painel rb-cartao">
+            <h3>O que a seleção costuma pedir</h3>
+            <ul class="rb-lista">
+              <li>Histórico escolar e diploma, ou declaração de que vai se formar antes do início do curso.</li>
+              <li>Currículo Lattes; no exterior, um CV em inglês de uma ou duas páginas.</li>
+              <li>Duas ou três cartas de recomendação. Peça com pelo menos um mês de antecedência.</li>
+              <li>Carta de motivação ou proposta de pesquisa, dizendo com quem você quer trabalhar e por quê.</li>
+              <li>Prova escrita ou entrevista, conforme o edital de cada programa no Brasil.</li>
+              <li>No exterior, comprovante de inglês (TOEFL ou IELTS) e, em alguns programas dos EUA, o GRE.</li>
+            </ul>
+          </div>
+          <div class="rb-painel rb-cartao">
+            <h3>Antes de se inscrever</h3>
+            <div class="rb-texto">
+              <p>No Brasil, a bolsa sai da cota do programa (CAPES, CNPq ou fundação estadual) e vai para os aprovados pela ordem de classificação. Pergunte à secretaria quantas bolsas costumam sobrar para cada turma.</p>
+              <p>Os calendários são diferentes. No Brasil, a maioria das seleções para começar em março abre entre agosto e novembro, e alguns programas têm segunda chamada no início do ano. No exterior, as inscrições para começar em setembro fecham entre outubro e janeiro, quase um ano antes.</p>
+              <p>Comece pelo orientador da sua iniciação científica. Ele conhece quem trabalha na área em outros programas e pode escrever uma carta que pese.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rb-duas" data-so-nivel="Doutorado" hidden>
+          <div class="rb-painel rb-cartao">
+            <h3>O que a seleção costuma pedir</h3>
+            <ul class="rb-lista">
+              <li>Experiência de pesquisa comprovada: iniciação científica, trabalho apresentado em congresso ou artigo submetido.</li>
+              <li>Proposta ou carta de pesquisa, com o tema e o orientador pretendido.</li>
+              <li>Três cartas de recomendação, de preferência de quem acompanhou sua pesquisa.</li>
+              <li>Histórico escolar. Notas altas nas disciplinas de probabilidade, inferência e análise pesam.</li>
+              <li>No exterior, comprovante de inglês e, em alguns programas dos EUA, o GRE.</li>
+            </ul>
+          </div>
+          <div class="rb-painel rb-cartao">
+            <h3>Antes de se inscrever</h3>
+            <div class="rb-texto">
+              <p>Nos Estados Unidos e em boa parte da Ásia, o doutorado começa logo depois do bacharelado e costuma vir com salário de assistente de ensino ou de pesquisa. Na Europa, a maioria dos doutorados exige mestrado, com exceções como alguns institutos que recebem bacharéis em programas de cinco anos.</p>
+              <p>No Brasil, muitos programas aceitam doutorado direto, mas cada um tem regras próprias. Leia o regimento do programa e converse antes com o possível orientador.</p>
+              <p>Se ainda estiver em dúvida, o mestrado não fecha a porta: dá para pedir passagem do mestrado para o doutorado em vários programas, sem começar de novo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="rb-sobre">
+        <p>Os dados vêm das páginas oficiais de cada programa. Uma rotina confere essas páginas toda manhã, atualiza prazos e valores e registra o que mudou. Os dias que faltam são contados a partir da data de hoje, no horário de Brasília. Prazos e valores podem mudar: confirme sempre na chamada oficial antes de se inscrever.</p>
+        <p>Acompanhando <span data-draw="total">—</span> programas. Pesquisa inicial feita em 5 de novembro de 2026; bolsas de mestrado e doutorado incluídas em 5 de dezembro de 2026.</p>
+      </div>
+    </div>
+  </div>
+</div>

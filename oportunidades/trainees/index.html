@@ -1,0 +1,284 @@
+---
+layout: default
+title: Radar de trainees e estágios
+description: Programas de trainee e de estágio em que o perfil de matemático, estatístico e cientista de dados é competitivo, e quando cada um costuma abrir.
+estilos:
+  - /assets/css/radar.css
+scripts:
+  - https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+  - /assets/js/radar-lista.js
+---
+<div class="rb" id="radar-lista" data-base="{{ '/assets/trainees/' | relative_url }}">
+  <script type="application/json" id="radar-config">
+    {
+     "arquivo": "trainees",
+     "nome": "nome",
+     "org": "empresa",
+     "situacoes": {
+      "aberta": "Inscrições abertas",
+      "espera": "Aguardando abertura",
+      "fechada": "Inscrições encerradas",
+      "passado": ""
+     },
+     "rotuloPrazo": "Inscrição",
+     "chips": [
+      "tipo",
+      "setor"
+     ],
+     "cartao": [
+      [
+       "Público",
+       "publico"
+      ],
+      [
+       "Por que o perfil conta",
+       "perfil"
+      ],
+      [
+       "Inscrição",
+       "prazo_texto"
+      ],
+      [
+       "Salário ou bolsa",
+       "salario_texto"
+      ]
+     ],
+     "verLink": "Ver programa",
+     "calendario": "meses",
+     "quarto": "abremEmBreve",
+     "ordemInicial": "abertura",
+     "grupo": {
+      "campo": "setor",
+      "titulo": "Programas por setor"
+     },
+     "filtros": [
+      {
+       "campo": "tipo",
+       "todos": "Trainee e estágio",
+       "ordem": [
+        "Trainee",
+        "Estágio",
+        "Estágio de férias"
+       ]
+      },
+      {
+       "campo": "setor",
+       "todos": "Todos os setores"
+      },
+      {
+       "campo": "cursos",
+       "todos": "Qualquer exigência de curso"
+      },
+      {
+       "campo": "modalidade",
+       "todos": "Presencial, híbrido e remoto"
+      }
+     ],
+     "busca": [
+      "nome",
+      "sigla",
+      "empresa",
+      "setor",
+      "cidade",
+      "perfil",
+      "observacao",
+      "publico"
+     ],
+     "colunas": [
+      {
+       "t": "Programa",
+       "tipo": "nome",
+       "ordem": "nome"
+      },
+      {
+       "t": "Tipo",
+       "campo": "tipo"
+      },
+      {
+       "t": "Setor",
+       "campo": "setor",
+       "cls": "rb-sec2"
+      },
+      {
+       "t": "Costuma abrir",
+       "campo": "abertura_texto",
+       "cls": "rb-prazo",
+       "ordem": "abertura"
+      },
+      {
+       "t": "Inscrição",
+       "campo": "prazo_texto",
+       "cls": "rb-prazo",
+       "ordem": "prazo"
+      },
+      {
+       "t": "Dias",
+       "tipo": "dias"
+      },
+      {
+       "t": "Situação",
+       "tipo": "situacao"
+      },
+      {
+       "t": "Onde",
+       "tipo": "onde",
+       "cls": "rb-sec2"
+      },
+      {
+       "t": "Prioridade",
+       "campo": "prioridade",
+       "cls": "rb-sec2",
+       "ordem": "prioridade"
+      }
+     ]
+    }
+  </script>
+  <section class="page-head rb-head">
+    <div class="container">
+      {% include oportunidades-abas.html atual="trainees" %}
+      <p class="eyebrow">Trainees e estágios</p>
+      <h1>Radar de trainees e estágios</h1>
+      <p class="section-intro">
+        Programas de trainee e de estágio em que o perfil de quem estuda Matemática ou Ciência de Dados e Estatística é competitivo: dados, risco, crédito, atuária, pesquisa quantitativa e planejamento. Esses processos abrem uma vez por ano e fecham em poucas semanas, por isso a lista mostra quando cada um costuma abrir. É conferida todo dia nas páginas oficiais.
+        Última verificação: <b data-c="verificado">—</b>.
+      </p>
+      <noscript><p class="section-intro">Esta página precisa de JavaScript para mostrar a lista.</p></noscript>
+      <div class="rb-numeros">
+        <div class="rb-num">
+          <span class="rb-num-rot">Inscrições abertas</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-abertas">—</span>
+          <span class="rb-num-nota">Recebendo candidaturas hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Prazos em até 30 dias</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-30">—</span>
+          <span class="rb-num-nota">Contando a partir de hoje</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Dias até o próximo prazo</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-prox">—</span>
+          <span class="rb-num-nota" data-c="prox-nota">—</span>
+        </div>
+        <div class="rb-num">
+          <span class="rb-num-rot">Devem abrir em até 3 meses</span>
+          <span class="rb-num-val dash-skeleton" data-c="n-quarto">—</span>
+          <span class="rb-num-nota">Pelo histórico dos anos anteriores</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rb-corpo">
+    <div class="container">
+      <section class="rb-sec" id="prazos">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Próximos prazos de inscrição</h2></div>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Prioridade muito alta</span>
+            <span><i class="rb-sw rb-sw-p2"></i>Alta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Média ou baixa</span>
+            <span><i class="rb-sw rb-sw-urg"></i>Fecha em até 7 dias</span>
+          </div>
+        </div>
+        <p class="rb-sec-nota">Programas com data marcada para o fim das inscrições, até os 20 mais próximos.</p>
+        <div class="rb-painel">
+          <div class="rb-grafico" id="grafico-prazos"></div>
+          <p class="rb-vazio" id="prazos-vazio" hidden>Nenhum prazo com data marcada no momento.</p>
+        </div>
+      </section>
+
+      <section class="rb-sec" id="abertas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Inscrições abertas</h2></div>
+          <p class="rb-sec-nota">Recebendo candidaturas agora, do prazo mais próximo para o mais distante.</p>
+        </div>
+        <div class="rb-cards" id="cards-abertas"></div>
+        <p class="rb-vazio" id="abertas-vazio" hidden>Nenhum processo aberto hoje. Veja abaixo quando cada um costuma abrir.</p>
+      </section>
+
+      <section class="rb-sec" id="calendario">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Quando costuma abrir</h2></div>
+          <p class="rb-sec-nota">Meses em que as inscrições de cada programa ficaram abertas nos últimos anos, a partir do mês atual. Programas abertos agora vêm primeiro.</p>
+        </div>
+        <div id="meses"></div>
+      </section>
+
+      <section class="rb-sec" id="todas">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Todos os programas</h2></div>
+          <p class="rb-sec-nota">Ordenados pelo próximo mês em que costumam abrir. Use os filtros para ver só trainee, só estágio ou um setor.</p>
+        </div>
+        <div class="rb-filtros">
+          <input type="search" class="rb-busca" placeholder="Buscar por empresa, setor, cidade ou trilha" aria-label="Buscar">
+          <button type="button" class="rb-limpar" hidden>Limpar filtros</button>
+        </div>
+        <div class="rb-painel rb-rolagem">
+          <table class="rb-tab" id="tabela">
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="rb-vazio" id="tabela-vazio" hidden>Nada com esses filtros.</p>
+        </div>
+      </section>
+
+      <div class="rb-duas">
+        <section class="rb-painel rb-cartao" id="grupos">
+          <h3>Por setor</h3>
+          <p class="rb-cartao-nota">Programas por setor da empresa. Clique numa barra para filtrar a tabela.</p>
+          <div class="rb-legenda" aria-hidden="true">
+            <span><i class="rb-sw rb-sw-p1"></i>Inscrição aberta</span>
+            <span><i class="rb-sw rb-sw-p3"></i>Fechado no momento</span>
+          </div>
+          <div class="rb-grafico rb-grafico-regioes" id="grafico-grupos"></div>
+        </section>
+
+        <section class="rb-painel rb-cartao" id="mudancas">
+          <h3>O que mudou</h3>
+          <p class="rb-cartao-nota">Processos que abriram ou fecharam, prazos alterados, programas novos.</p>
+          <div class="rb-rolagem" style="max-height: 22rem;">
+            <table class="rb-tab" id="tabela-mudancas">
+              <thead><tr>
+                <th>Data</th>
+                <th>Programa</th>
+                <th>O que mudou</th>
+              </tr></thead>
+              <tbody></tbody>
+            </table>
+            <p class="rb-vazio" id="mudancas-vazio" hidden>Nenhuma mudança registrada desde a criação da lista, em 5 de dezembro de 2026.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="rb-sec" id="preparar">
+        <div class="rb-sec-cab">
+          <div class="rb-sec-tit"><h2>Como se preparar</h2></div>
+        </div>
+        <div class="rb-duas">
+          <div class="rb-painel rb-cartao">
+            <h3>O que os processos costumam pedir</h3>
+            <ul class="rb-lista">
+              <li>Testes on-line de raciocínio lógico e numérico, em geral na primeira fase. Treine com cronômetro: o tempo é curto.</li>
+              <li>Inglês, por teste on-line ou entrevista. Muitos programas eliminam nessa etapa.</li>
+              <li>Case em grupo ou individual, com uma pergunta de negócio. Quem estuda estatística se sai bem quando explica a conta em linguagem simples.</li>
+              <li>Entrevistas com a área e com gestores. Leve um projeto seu de dados para contar: o problema, o que você fez e o que aprendeu.</li>
+            </ul>
+          </div>
+          <div class="rb-painel rb-cartao">
+            <h3>Antes de se inscrever</h3>
+            <div class="rb-texto">
+              <p>Confira a janela de formatura que o programa aceita. Trainee costuma pedir formatura nos últimos dois anos; estágio pede de um a dois anos até a formatura.</p>
+              <p>Deixe o LinkedIn e um currículo de uma página prontos antes de agosto, quando a maior parte dos processos abre.</p>
+              <p>Muitos editais não citam Matemática ou Estatística, mas aceitam qualquer curso. Leia as trilhas: dados, risco, crédito e atuária são onde esse perfil se destaca.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="rb-sobre">
+        <p>Os dados vêm das páginas oficiais de carreira de cada empresa. Os meses de abertura vêm das edições anteriores e podem mudar. Uma rotina confere essas páginas toda manhã e registra quando um processo abre ou fecha. Confirme sempre o edital na página oficial.</p>
+        <p>Acompanhando <span data-c="total">—</span> programas. Lista criada em 5 de dezembro de 2026.</p>
+      </div>
+    </div>
+  </div>
+</div>
