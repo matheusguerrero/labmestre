@@ -45,13 +45,20 @@ ana:
   papel: Estudante de iniciação científica
   foto: /assets/img/ana-mata.jpg
 
+alexandre:
+  nome: Alexandre Costa Silva
+  papel: Estudante de iniciação científica
+  foto: /assets/img/alexandre-silva.jpg
+
 isabella:
   nome: Isabella Victoria Theodoro da Silva
   papel: Estudante de iniciação científica
+  foto: /assets/img/isabella-silva.jpg
 
 renata:
   nome: Renata Matos Nicodemos
   papel: Estudante de iniciação científica
+  foto: /assets/img/renata-nicodemos.jpg
 
 vitor:
   nome: Vitor Augusto Machado Silami
