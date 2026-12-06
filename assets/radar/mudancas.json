@@ -1318,5 +1318,53 @@
   "oportunidade": "astar_singa",
   "tipo": "Saiu da lista",
   "descricao": "A bolsa SINGA não aparece mais nas páginas da A*STAR."
+ },
+ {
+  "id": "2026-12-06-01",
+  "data": "2026-12-06",
+  "oportunidade_id": "aaai_ssvp",
+  "oportunidade": "AAAI Student Scholar",
+  "tipo": "Encerrou",
+  "descricao": "Inscrições do programa de estudantes e voluntários do AAAI-27 fecharam em 04/12/2026."
+ },
+ {
+  "id": "2026-12-06-02",
+  "data": "2026-12-06",
+  "oportunidade_id": "eso_summer",
+  "oportunidade": "ESO Summer Research",
+  "tipo": "Abriu",
+  "descricao": "Chamada de 2027 aberta no portal de recrutamento do ESO, com prazo em 31/01/2027."
+ },
+ {
+  "id": "2026-12-06-03",
+  "data": "2026-12-06",
+  "oportunidade_id": "lse_trajetorias",
+  "oportunidade": "LSE Trajetórias",
+  "tipo": "Novo programa",
+  "descricao": "Programa do Instituto Trajetórias com a LSE para mestrados de 9 a 12 meses; datas de 2027 ainda não publicadas."
+ },
+ {
+  "id": "2026-12-06-04",
+  "data": "2026-12-06",
+  "oportunidade_id": "ufg_ppgmat",
+  "oportunidade": "PPGMAT-IME/UFG",
+  "tipo": "Novo programa",
+  "descricao": "Mestrado em Matemática da UFG, com linha de Probabilidade; inscrições de 2027/1 foram até 26/11/2026."
+ },
+ {
+  "id": "2026-12-06-05",
+  "data": "2026-12-06",
+  "oportunidade_id": "ufam_ppgm",
+  "oportunidade": "PPGM/UFAM",
+  "tipo": "Novo programa",
+  "descricao": "Mestrado da UFAM com área de Estatística; inscrições de 2027/1 foram até 09/10/2026."
+ },
+ {
+  "id": "2026-12-06-06",
+  "data": "2026-12-06",
+  "oportunidade_id": "ieee_embs_travel",
+  "oportunidade": "IEEE EMBS",
+  "tipo": "Novo programa",
+  "descricao": "Auxílio de viagem da IEEE EMBS para o congresso EMBC, em torno de US$ 2.000; datas de 2027 ainda não publicadas."
  }
 ]
