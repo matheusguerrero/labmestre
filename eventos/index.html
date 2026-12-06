@@ -55,10 +55,11 @@ imagem_alt: Estudantes do Lab MESTRE apresentando pôsteres e uma comunicação 
           <h3 class="trabalho-titulo">{{ t.titulo }}</h3>
           <p class="trabalho-autores">{{ t.autores }}</p>
           <p class="trabalho-texto">{{ t.texto }}</p>
-          {%- if t.pdf or t.codigo %}
+          {%- if t.pdf or t.codigo or t.post %}
           <p class="trabalho-link">
             {%- if t.pdf %}<a href="{{ ev.pasta | append: '/' | append: t.pdf | relative_url }}" target="_blank" rel="noopener">{{ t.pdf_rotulo | default: 'Ver arquivo (PDF)' }} ↗</a>{% endif %}
             {%- if t.codigo %}<a href="{{ t.codigo }}" target="_blank" rel="noopener">{{ t.codigo_rotulo | default: 'Ver código' }} ↗</a>{% endif %}
+            {%- if t.post %}<a href="{{ t.post | relative_url }}">{{ t.post_rotulo | default: 'Ler o texto no blog' }} →</a>{% endif %}
           </p>
           {%- endif %}
         </div>

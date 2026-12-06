@@ -6,6 +6,7 @@
 #   vinculo: lab (pesquisa do Lab MESTRE) | outro (texto livre em vinculo_texto)
 #   fotos: lista de {arquivo, legenda}; sem fotos, use "imagem" (ex.: primeiro slide)
 #   pdf/pdf_rotulo: arquivo na pasta do evento; codigo/codigo_rotulo: link externo (ex.: GitHub)
+#   post/post_rotulo: endereço de um texto do blog sobre o trabalho (ex.: /blog/2026/12/titulo/)
 
 - id: minicurso-quarto-2026
   nome: Minicurso de Quarto no RStudio
@@ -41,6 +42,7 @@
           legenda: Matheus Guerrero durante o minicurso
       codigo: https://matheusguerrero.github.io/minicurso-quarto/
       codigo_rotulo: Ver o material do minicurso
+      post: /blog/2026/12/quarto-jupyter-colab/
 
 - id: semat-semest-2026
   nome: XXVI SEMAT e XVI SEMEST
