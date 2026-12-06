@@ -2,41 +2,72 @@
 title: "Quarto, Jupyter e Colab: relatórios e apresentações feitos a partir do código"
 autor: matheus
 categoria: Ferramentas
-resumo: "O minicurso de Quarto que demos a convite da Laplace Consultoria e uma comparação entre as ferramentas que juntam texto, código e resultado num só arquivo."
+resumo: "Um pouco sobre o minicurso de Quarto que dei a convite da Laplace Consultoria e sobre quando vale a pena usar cada uma dessas ferramentas."
 imagem: /assets/eventos/2026-minicurso-quarto/turma-minicurso-quarto.jpg
 imagem_alt: Turma do minicurso de Quarto com a bandeira da Laplace Consultoria
 ---
 
-Em 2006, um grupo da Universidade Duke publicou na Nature Medicine um método para prever, a partir da atividade de genes em células de tumor, qual quimioterapia funcionaria em cada paciente. Dois bioestatísticos do MD Anderson Cancer Center, no Texas, Keith Baggerly e Kevin Coombes, tentaram refazer a análise para usá-la com os próprios pacientes. Não conseguiram chegar aos mesmos números.
+No último sábado (28/11), dei um [minicurso de Quarto]({{ '/eventos/' | relative_url }}#minicurso-quarto-2026) a convite da Laplace Consultoria, a empresa júnior do Instituto de Matemática e Estatística da UFU. Foram quatro horas na Vila Digital, no bloco 3Q, e o curso foi pensado para que mesmo quem nunca tivesse usado R pudesse acompanhar.
 
-Ao reconstruir o caminho a partir dos dados brutos, os dois encontraram erros miúdos: listas de genes deslocadas uma linha em relação aos rótulos, pacientes sensíveis e resistentes com os rótulos trocados. É o tipo de engano que acontece quando resultados passam de um programa para uma planilha e da planilha para um artigo. Eles chamaram o trabalho de bioinformática forense e o publicaram no Annals of Applied Statistics em 2009. Em 2010, a Duke encerrou os ensaios clínicos que usavam o método, e anos depois o governo americano concluiu que um dos autores tinha cometido má conduta científica.
+Usamos uma base de dados sobre pinguins para aprender a produzir relatórios em HTML e PDF e apresentações em dois formatos: reveal.js, que permite incluir gráficos interativos nos slides, e beamer, para quem prefere apresentações em PDF. O relatório em HTML tinha, inclusive, a opção de esconder o código e exibi-lo apenas quando o leitor quisesse consultá-lo.
 
-Para quem trabalha com dados, a parte mais útil da história é o que veio depois. A reanálise de Baggerly e Coombes foi entregue em Sweave, um formato que junta, num único arquivo, o texto do relatório e o código em R que produz cada número e cada figura. Qualquer pessoa podia baixar e rodar. Depois do caso, Baggerly contou que o grupo de bioinformática do MD Anderson passou a exigir que os relatórios fossem preparados assim.
+![Relatório em HTML feito com Quarto, com o código recolhido]({{ '/assets/blog/2026-12-quarto/quarto-relatorio-html.jpg' | relative_url }}){: .print}
+*O relatório em HTML do minicurso. O código fica recolhido e aparece quando se clica em “Código”.*
 
-Quase todo mundo que analisa dados já trabalhou do outro jeito. Roda a análise num programa, copia a tabela para o Word, exporta o gráfico como imagem e cola no PowerPoint. Funciona até alguém pedir uma mudança pequena, como tirar um ponto atípico, incluir o mês que acabou de fechar ou trocar a escala de um eixo. Aí cada número do documento precisa ser caçado e atualizado à mão, e basta esquecer um para o relatório discordar de si mesmo. (O nome do arquivo costuma registrar a gravidade da situação: `relatorio_final_v3_agora_vai.docx`.)
+Quem tiver interesse em aprender Quarto pode usar o [material do minicurso](https://matheusguerrero.github.io/minicurso-quarto/). Deixei disponíveis os slides, uma apostila e os arquivos necessários para fazer os exercícios.
 
-A alternativa tem nome desde 1984, quando o cientista da computação Donald Knuth propôs a programação letrada: escrever texto e código no mesmo arquivo, de modo que o documento final seja gerado, e não montado à mão. Na estatística, a ideia chegou com o Sweave, de Friedrich Leisch, em 2002, e seguiu com o knitr, de Yihui Xie, e com o R Markdown. Em 2022, a Posit, empresa que faz o RStudio, lançou o Quarto, que leva o mesmo princípio para além do R.
-
-Foi sobre o Quarto o [minicurso que demos no dia 28 de novembro]({{ '/eventos/' | relative_url }}#minicurso-quarto-2026), a convite da Laplace Consultoria, a empresa júnior do IME/UFU. Foram quatro horas na Vila Digital do bloco 3Q, abertas a quem nunca tinha usado R. A partir de um conjunto de dados sobre pinguins e de alguns arquivos de texto escritos pelos próprios participantes, saíram quatro produtos: um relatório em HTML, com sumário e código que se esconde com um clique, o mesmo relatório em PDF, uma apresentação de slides para o navegador, com gráfico interativo, e outra em PDF, feita com beamer. Mudar um dado ou um filtro e renderizar de novo atualiza os quatro de uma vez. O material completo (slides, apostila e a pasta usada em aula) está [aberto para quem quiser refazer o curso](https://matheusguerrero.github.io/minicurso-quarto/). Agradecemos à Laplace pelo convite.
-
-![A turma do minicurso com a bandeira da Laplace Consultoria]({{ '/assets/eventos/2026-minicurso-quarto/turma-minicurso-quarto.jpg' | relative_url }})
+![A turma do minicurso na Vila Digital, com a bandeira da Laplace Consultoria]({{ '/assets/eventos/2026-minicurso-quarto/turma-minicurso-quarto.jpg' | relative_url }})
 *A turma do minicurso na Vila Digital, com a bandeira da Laplace Consultoria.*
 
-O Quarto tem companhia. Quem vem do Python provavelmente conhece o Jupyter, e quem já fez uma disciplina com programação no navegador talvez tenha usado o Google Colab. As três ferramentas juntam texto, código e resultado, mas foram pensadas para momentos diferentes do trabalho.
+Obrigado à Laplace pelo convite!
 
-O Jupyter nasceu em 2014 a partir do IPython, e o nome junta Julia, Python e R. Um notebook é uma sequência de células que você roda uma a uma, vendo o resultado logo abaixo, o que é ótimo para explorar dados. O risco mora na mesma liberdade. As células podem ser rodadas em qualquer ordem, e o notebook guarda o resultado da última vez, sem guardar a receita de como se chegou a ele. Em 2019, João Felipe Pimentel, Leonardo Murta e Vanessa Braganholo, da Universidade Federal Fluminense, com Juliana Freire, da Universidade de Nova York, tentaram rodar de novo 863.878 notebooks públicos do GitHub. Só 24% rodaram sem erro, e só 4% chegaram aos mesmos resultados que estavam salvos. (Um estudo posterior dos mesmos autores ponderou que parte das falhas vinha das condições do teste, como rodar todos os notebooks no mesmo ambiente. Ainda assim, quatro em cada cem dá o que pensar.)
+## Por que aprender Quarto?
 
-O Google Colab é um Jupyter hospedado nos servidores do Google. Não exige instalar nada, abre no navegador, é compartilhado como um documento do Drive e oferece processamento gratuito, com limites, inclusive placas gráficas para quem treina modelos. A linguagem padrão é Python, e há também um ambiente para R. O preço da conveniência é que a sessão expira depois de um tempo parada e leva junto os arquivos que não foram salvos no Drive, e o notebook continua sujeito ao problema da ordem das células.
+Imagine que você tenha preparado um relatório para um cliente. Fez as análises no R ou no Python, copiou as tabelas para o Word e, como precisava também fazer uma apresentação, colocou alguns dos gráficos no PowerPoint. No dia seguinte, o cliente avisa que havia um erro na base de dados e envia uma nova versão. Quanto trabalho você terá para atualizar os dois documentos? E como saber se não se esqueceu de atualizar algum número no texto?
 
-O Quarto fica no outro extremo. O arquivo é texto puro, roda sempre de cima para baixo, numa sessão limpa, e o documento só sai quando todo o código funciona. Do mesmo arquivo saem HTML, PDF, Word, slides em revealjs, beamer ou PowerPoint, sites e livros, com código em R, Python ou Julia. Ele também renderiza notebooks do Jupyter, então as ferramentas podem trabalhar juntas: explorar no notebook e entregar no Quarto. Em troca, pede instalação no computador e, para gerar PDF, um LaTeX ou o Typst, e a primeira tarde com ele costuma ter algumas mensagens de erro a mais.
+É para situações como essa que ferramentas como o [Quarto](https://quarto.org/) são particularmente úteis. O código que calcula os resultados faz parte do próprio documento. Uma vez corrigidos os dados, basta executar novamente a análise e renderizar os documentos.
 
-| Ferramenta | Onde roda | Linguagens | O que entrega | Cuidado com |
-|---|---|---|---|---|
-| Quarto | No computador (RStudio, VS Code, Positron) | R, Python, Julia e Observable | Relatórios em HTML, PDF e Word, slides, sites, livros e painéis | Instalação local; PDF depende de LaTeX ou Typst |
-| R Markdown | RStudio | Principalmente R | Relatórios em HTML, PDF e Word e slides | Continua mantido, mas as novidades vão para o Quarto |
-| Jupyter | Navegador, no computador ou num servidor | Python e dezenas de outras linguagens | Notebook interativo, que exporta para HTML e PDF | Células rodadas fora de ordem; arquivo difícil de revisar no Git |
-| Google Colab | Navegador, nos servidores do Google | Python, com opção de R | Notebook compartilhável, com processamento gratuito limitado | Sessão que expira; conta Google; a mesma questão de ordem do Jupyter |
+A ideia não é nova. Donald Knuth propôs a programação letrada (*literate programming*) em 1984. Para quem trabalha com R, os antecedentes mais conhecidos do Quarto são o Sweave, desenvolvido por Friedrich Leisch em 2002, o knitr, de Yihui Xie, e o R Markdown. O Quarto foi lançado em 2022 pela Posit, a empresa responsável pelo RStudio, e permite trabalhar também com outras linguagens.
 
-Quem trabalha com dados, seja cientista de dados ou estatístico, deveria dominar pelo menos uma ferramenta que gera o documento a partir do código, e entender a diferença entre as duas famílias, a do notebook e a do documento renderizado. O motivo é bem prático. Relatório de consultoria, trabalho de conclusão de curso, artigo e apresentação para a diretoria um dia voltam com um pedido de alteração, e quem tem a análise e o texto no mesmo arquivo resolve em minutos o que, do outro jeito, custaria uma tarde e uma boa chance de erro. Há também uma questão de confiança. Um relatório que qualquer colega consegue refazer do zero é um relatório que pode ser conferido, e a estatística depende disso mais do que costuma admitir.
+Há uma história bastante interessante sobre o uso do Sweave que vale a pena conhecer, sobretudo para quem pretende trabalhar com pesquisa.
 
-Baggerly e Coombes precisaram reconstruir, quase por engenharia reversa, uma análise que ninguém tinha registrado direito. A solução que o grupo deles adotou depois coube numa manhã de sábado. Quem saiu da Vila Digital com os quatro arquivos renderizados já trabalha do jeito que o MD Anderson passou a exigir.
+Em 2006, pesquisadores da Universidade Duke publicaram na *Nature Medicine* um método que supostamente permitia identificar, a partir de dados de expressão gênica, quais pacientes responderiam melhor a determinados tratamentos quimioterápicos. Keith Baggerly e Kevin Coombes, dois bioestatísticos do MD Anderson Cancer Center, quiseram reproduzir a análise e acabaram encontrando vários problemas nos dados e nos procedimentos utilizados. Alguns eram surpreendentemente simples, como um deslocamento de uma posição nos identificadores dos genes e a inversão dos rótulos de sensibilidade e resistência a um medicamento.
+
+O trabalho necessário para identificar esses erros deu origem a um [artigo publicado em 2009 no *Annals of Applied Statistics*](https://doi.org/10.1214/09-AOAS291). Os autores usaram Sweave para documentar a reanálise. Recomendo a leitura, mesmo para quem não tem interesse em bioinformática. As consequências, nesse caso, foram particularmente graves: ensaios clínicos baseados naquelas análises tiveram de ser interrompidos.
+
+## E o Jupyter e o Google Colab?
+
+Quem programa em Python provavelmente já conhece o [Jupyter](https://jupyter.org/). Há alguma sobreposição entre o que se pode fazer com um notebook do Jupyter e um documento do Quarto. A diferença que mais me interessa é a maneira como se executa o código.
+
+No Jupyter, posso executar uma célula, examinar o resultado, voltar a uma célula anterior e modificar alguma coisa. Para explorar dados, isso é bastante conveniente. Mas posso também alterar uma célula sem executar novamente as que dependem dela. É perfeitamente possível salvar um notebook cujo código já não produz os resultados que estão nele.
+
+![Notebook no JupyterLab com células executadas fora de ordem]({{ '/assets/blog/2026-12-quarto/jupyter-celulas-fora-de-ordem.jpg' | relative_url }}){: .print}
+*Um notebook no JupyterLab com as células executadas fora de ordem (veja os números entre colchetes). Quem lê de cima para baixo pensa que 5.076 g é a massa média de todos os pinguins, mas o resumo foi calculado depois do filtro da última célula, que deixou só os da espécie Gentoo.*
+
+Em 2019, [Pimentel e colaboradores](https://leomurta.github.io/papers/pimentel2019a.pdf), pesquisadores da UFF e da Universidade de Nova York, relataram os resultados de um estudo em que tentaram executar 863.878 notebooks públicos do GitHub. Aproximadamente 24% das execuções não apresentaram erros e apenas 4% reproduziram os resultados registrados nos notebooks. Os números precisam ser interpretados com algum cuidado, como os próprios autores discutem em um [artigo posterior](https://doi.org/10.1007/s10664-021-09961-9). Nem sempre é possível reconstruir o ambiente computacional em que um notebook foi desenvolvido.
+
+O [Google Colab](https://colab.research.google.com/) é uma boa opção para ensinar Python sem ter de instalar os programas nos computadores dos alunos. Também é conveniente para trabalhos em grupo e para algumas aplicações de aprendizado de máquina, pois oferece acesso a GPUs, inclusive no plano gratuito (sujeito a limites de uso e disponibilidade). Há suporte a R, embora o Python seja a linguagem padrão. É preciso ter cuidado com os arquivos armazenados na sessão, que podem ser perdidos quando ela termina. Quanto à ordem de execução das células, temos o mesmo problema do Jupyter.
+
+![O notebook de boas-vindas do Google Colab]({{ '/assets/blog/2026-12-quarto/google-colab.jpg' | relative_url }}){: .print}
+*O notebook de boas-vindas do Google Colab, que roda no navegador. As células de código e os botões de compartilhar e copiar para o Drive são os mesmos de qualquer notebook do Colab.*
+
+Um arquivo do Quarto (`.qmd`), por sua vez, é essencialmente um arquivo de texto. Ao renderizá-lo, o comportamento padrão é executar o código na ordem em que ele aparece no documento, sem depender dos objetos criados durante uma sessão interativa anterior. Outra vantagem é que fica bem mais fácil acompanhar as alterações no código e no texto usando o Git.
+
+Além de relatórios em HTML, PDF e Word, o Quarto pode gerar apresentações (reveal.js, beamer e PowerPoint), sites, livros e dashboards. Funciona com R, Python, Julia e Observable JavaScript. Não é preciso usar o RStudio: VS Code e Positron também são opções. A instalação pode dar um pouco mais de trabalho, especialmente se você precisar configurar LaTeX ou Typst para produzir PDFs.
+
+![Slide em reveal.js com gráfico interativo, feito com Quarto]({{ '/assets/blog/2026-12-quarto/quarto-slides-revealjs.jpg' | relative_url }}){: .print}
+*Um dos slides em reveal.js do minicurso, gerado a partir dos mesmos dados do relatório. O gráfico é interativo no navegador.*
+
+Para quem já usa R Markdown, não vejo necessidade de sair convertendo todos os arquivos antigos. Ele continua sendo mantido. Para novos projetos, porém, vale a pena conhecer o Quarto.
+
+## Qual usar?
+
+Eu sugeriria aos alunos de Ciência de Dados e Estatística que aprendessem a usar pelo menos o Jupyter e o Quarto (o Colab é uma alternativa ao primeiro). Não é necessário escolher entre eles. Pode-se explorar uma base de dados em um notebook e preparar o relatório em Quarto. É possível, inclusive, renderizar um arquivo `.ipynb` diretamente com o Quarto. Nesse caso, para executar novamente as células durante a renderização, use:
+
+```bash
+quarto render analise.ipynb --execute
+```
+
+E uma sugestão para quem usa notebooks para entregar trabalhos de disciplinas: reinicie o kernel e execute todas as células, na ordem, antes de entregar o arquivo. Isso também vale para nós, pesquisadores. Para que outra pessoa consiga reproduzir uma análise, é importante disponibilizar, quando possível, os dados, o código e as informações sobre as dependências do ambiente computacional.
+
+Se você nunca trabalhou dessa maneira, experimente fazer o próximo relatório de uma disciplina em Quarto. É uma boa oportunidade para aprender a ferramenta antes de precisar escrever um TCC, um artigo ou um relatório de consultoria com dezenas de tabelas e gráficos.

@@ -482,6 +482,7 @@ img.avatar { object-fit: cover; object-position: center 20%; background: var(--i
 .post-body ul, .post-body ol { padding-left: 1.4em; margin-bottom: 0; }
 .post-body li + li { margin-top: .35em; }
 .post-body img { border-radius: var(--radius-sm); margin-inline: auto; }
+.post-body img.print { border: 1px solid var(--line); }
 .post-body figure { margin: 2em 0; }
 .post-body figcaption, .post-body img + em { display: block; text-align: center; font-size: .92rem; color: var(--muted); margin-top: .6em; }
 .post-body blockquote {
