@@ -58,7 +58,15 @@ Além de relatórios em HTML, PDF e Word, o Quarto pode gerar apresentações (r
 ![Slide em reveal.js com gráfico interativo, feito com Quarto]({{ '/assets/blog/2026-12-quarto/quarto-slides-revealjs.jpg' | relative_url }}){: .print}
 *Um dos slides em reveal.js do minicurso, gerado a partir dos mesmos dados do relatório. O gráfico é interativo no navegador.*
 
-Para quem já usa R Markdown, não vejo necessidade de sair convertendo todos os arquivos antigos. Ele continua sendo mantido. Para novos projetos, porém, vale a pena conhecer o Quarto.
+## R Markdown ou Quarto?
+
+Para quem já trabalha com R Markdown, a transição para o Quarto é bastante natural. Ambos utilizam Markdown para a escrita do texto, Pandoc para a conversão dos documentos e knitr para a execução de código R.
+
+A principal diferença é que o R Markdown nasceu dentro do ecossistema do R. Embora permita executar código em outras linguagens, ele depende do R para processar os documentos. O Quarto, por sua vez, foi concebido desde o início para ser independente da linguagem de programação. Um usuário de Python, por exemplo, pode produzir seus documentos sem sequer ter o R instalado.
+
+Outra diferença interessante é que, no ecossistema do R Markdown, recorremos a pacotes como bookdown, blogdown e xaringan para produzir livros, blogs e apresentações, respectivamente. No Quarto, essas funcionalidades fazem parte do próprio sistema, com uma sintaxe de configuração bastante consistente entre os diferentes formatos.
+
+Na prática, quem já sabe usar R Markdown tem pouco a aprender para começar a usar o Quarto. Inclusive, a maioria dos arquivos `.Rmd` pode ser renderizada pelo Quarto sem qualquer alteração.
 
 ## Qual usar?
 
