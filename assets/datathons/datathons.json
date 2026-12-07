@@ -32,7 +32,7 @@
   "requisitos": "Equipe de até 3 alunos da mesma instituição, com um orientador da instituição (docente, servidor ou aluno). Relatório em inglês entregue no prazo da prova.",
   "observacao": "Competição de modelagem mais conhecida do mundo; o certificado (Meritorious, Finalist etc.) pesa no currículo. Bom para treinar a turma em janeiro.",
   "url": "https://www.contest.comap.com/undergraduate/contests/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "nfl_big_data_bowl_2027",
@@ -67,7 +67,7 @@
   "requisitos": "Maiores de 18 anos para receber prêmio; aberta a residentes de qualquer país, exceto Crimeia, DNR, LNR, Cuba, Irã e Coreia do Norte. A trilha universitária no Kaggle exige equipe só de graduandos (pode haver comprovação). Equipes de até 5. Tema 2027: dados do Scouting Combine e desempenho na NFL.",
   "observacao": "Análise aberta, avaliada pela qualidade estatística e pela comunicação; a NFL cita evento regional para estudantes no Rio de Janeiro.",
   "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "wids_datathon_2027",
@@ -102,7 +102,7 @@
   "requisitos": "Aberta a todos os níveis de experiência; a regra usual exige equipes com pelo menos metade de mulheres. Tema 2027: água, saneamento e higiene.",
   "observacao": "Bom para incentivar alunas; existe também a University Edition, que a UFU poderia oferecer como atividade de disciplina.",
   "url": "https://www.widsworldwide.org/learn/datathon/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "imc_prosperity_2027",
@@ -137,7 +137,7 @@
   "requisitos": "Para ranking e prêmios, comprovar matrícula em universidade e ter 18 anos ou mais. Prêmios só para residentes de EMEA, América do Norte, América do Sul, Índia, Austrália ou Hong Kong (o Brasil entra). Quem trabalha em empresas de trading fica de fora; quem já ficou no top 10 de edição anterior sai do ranking.",
   "observacao": "Simulação de trading algorítmico em Python, em rodadas; universidades fora da lista entram como Other. Boa porta para estágio em mercado financeiro.",
   "url": "https://prosperity.imc.com/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "nasa_space_apps_2027",
@@ -172,7 +172,7 @@
   "requisitos": "Aberto a qualquer pessoa; equipes escolhem desafios com dados da NASA e entregam projeto em 48 horas.",
   "observacao": "Uberlândia tem histórico forte: equipe da UFU ganhou categoria global em 2024. Usa muito dado de satélite.",
   "url": "https://www.spaceappschallenge.org/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "desafio_quant_ai_itau_2027",
@@ -207,7 +207,7 @@
   "requisitos": "Aberto a graduandos de qualquer curso; não exige experiência prévia em análise quantitativa ou programação.",
   "observacao": "Criação de estratégias e robôs de investimento; em 2026 teve mais de 3.600 inscritos de 230 instituições. Aproxima do mercado financeiro.",
   "url": "https://www.itau.com.br/media/dam/m/21da905a9b2584c6/original/itau-asset-abre-inscricao-para-desafio-universitario-no-setor-financeiro-4-maio-2026.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ipea_datathon_osc_2026",
@@ -242,7 +242,7 @@
   "requisitos": "Residir no Brasil. Até 30 equipes aprovadas por desafio; temas: agentes de IA sobre os dados das OSCs e inteligência territorial.",
   "observacao": "Usa dados públicos do Mapa das OSC; bom tema para portfólio em políticas públicas.",
   "url": "https://www.ipea.gov.br/portal/categorias/320-datathon",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "climatonbrasil_tcu_2027",
@@ -277,7 +277,7 @@
   "requisitos": "Ter 18 anos ou mais; não precisa saber programar nem ter equipe formada.",
   "observacao": "Bom contato com controle externo e dados de política climática; viagem a Brasília por conta do aluno.",
   "url": "https://sites.tcu.gov.br/climatonbrasil/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "datathon_fgv_moedas_digitais",
@@ -312,7 +312,7 @@
   "requisitos": "Todos os membros matriculados em graduação no Brasil; equipes de 3 a 5 ou inscrição individual; até 20 equipes selecionadas.",
   "observacao": "Só para graduandos, on-line e curto; sete edições desde 2020.",
   "url": "https://eesp.fgv.br/evento/7o-desafio-de-dados-datathon-de-moedas-digitais-da-fgv-eesp",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "facom_techweek_hackathon_2027",
@@ -381,7 +381,7 @@
   "requisitos": "Edição geral aberta a qualquer pessoa, em equipes de até 4 (exceto funcionários da Shell); edição universitária para estudantes e pesquisadores de qualquer universidade; edição de startups à parte. Não há restrição de país na página.",
   "observacao": "Desafios bem formulados, bons para treinar otimização e regressão.",
   "url": "https://www.shell.com/hackathon",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaggle",
@@ -416,7 +416,7 @@
   "requisitos": "Conta gratuita; maiores de 18 anos para prêmios. Regra geral aceita residentes de qualquer país, exceto Crimeia, DNR, LNR, Cuba, Irã e Coreia do Norte; cada competição pode ter regras extras na aba Rules.",
   "observacao": "Melhor porta de entrada para portfólio; competições de playground e community servem para disciplinas. Big Data Bowl e WiDS rodam aqui.",
   "url": "https://www.kaggle.com/competitions",
-  "verificado_em": "2026-12-05"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "drivendata",
@@ -451,7 +451,7 @@
   "requisitos": "Conta gratuita; elegibilidade definida em cada competição. Na competição ativa, aberta a maiores de 18 anos de qualquer país fora das sanções dos EUA (residentes da Rússia não recebem prêmio).",
   "observacao": "As competições de prática (DengAI, Flu Shot Learning, Pump it Up) são ótimas para aula de estatística e aprendizado de máquina.",
   "url": "https://www.drivendata.org/competitions/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "zindi",
@@ -486,7 +486,7 @@
   "requisitos": "Conta gratuita; as regras gerais abrem a participação a qualquer pessoa, em equipes de até 4. Algumas competições podem ter regras próprias de país, conferir a página de cada uma.",
   "observacao": "Problemas com dados de países em desenvolvimento, próximos da realidade brasileira.",
   "url": "https://zindi.world/competitions",
-  "verificado_em": "2026-12-05"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "aicrowd",
@@ -520,6 +520,6 @@
   "requisitos": "Conta gratuita; termos de participação próprios de cada desafio.",
   "observacao": "Desafios mais avançados (agentes, LLMs, aprendizado por reforço); melhor para alunos já experientes.",
   "url": "https://www.aicrowd.com/challenges",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  }
 ]

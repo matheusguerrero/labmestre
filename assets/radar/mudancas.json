@@ -1366,5 +1366,53 @@
   "oportunidade": "IEEE EMBS",
   "tipo": "Novo programa",
   "descricao": "Auxílio de viagem da IEEE EMBS para o congresso EMBC, em torno de US$ 2.000; datas de 2027 ainda não publicadas."
+ },
+ {
+  "id": "2026-12-07-01",
+  "data": "2026-12-07",
+  "oportunidade_id": "crg_training",
+  "oportunidade": "CRG Research Training",
+  "tipo": "Valor alterado",
+  "descricao": "A página do CRG não cita mais as bolsas de 700 EUR por mês; agora só informa que aceita estagiários o ano todo, sem valor de bolsa"
+ },
+ {
+  "id": "2026-12-07-02",
+  "data": "2026-12-07",
+  "oportunidade_id": "aalto_excellence",
+  "oportunidade": "Aalto Excellence",
+  "tipo": "Abriu",
+  "descricao": "Inscrições do mestrado (e pedido da bolsa) abertas desde 07/12/2026, até 05/01/2027"
+ },
+ {
+  "id": "2026-12-07-03",
+  "data": "2026-12-07",
+  "oportunidade_id": "imeusp_matematica",
+  "oportunidade": "IME-USP Matemática",
+  "tipo": "Novo programa",
+  "descricao": "Pós-graduação em Matemática do IME-USP, com seleção duas vezes por ano; próxima inscrição de 15/04 a 31/05/2027."
+ },
+ {
+  "id": "2026-12-07-04",
+  "data": "2026-12-07",
+  "oportunidade_id": "unicamp_matematica",
+  "oportunidade": "Unicamp Matemática",
+  "tipo": "Novo programa",
+  "descricao": "Pós-graduação em Matemática da Unicamp; a seleção para 2027/1 fechou em 03/11/2026, próxima no meio de 2027."
+ },
+ {
+  "id": "2026-12-07-05",
+  "data": "2026-12-07",
+  "oportunidade_id": "icmc_ppgccmc",
+  "oportunidade": "ICMC-USP CCMC",
+  "tipo": "Novo programa",
+  "descricao": "Pós-graduação em Computação e Matemática Computacional do ICMC-USP, com linhas de ciência de dados; 2º fluxo de doutorado de 05/01 a 04/02/2027."
+ },
+ {
+  "id": "2026-12-07-06",
+  "data": "2026-12-07",
+  "oportunidade_id": "imperial_trajetorias",
+  "oportunidade": "Imperial Trajetórias",
+  "tipo": "Novo programa",
+  "descricao": "Bolsa parcial do Imperial College com o Instituto Trajetórias para até 8 brasileiros em mestrados de 2027-28; candidatura ao mestrado até 06/01/2027."
  }
 ]

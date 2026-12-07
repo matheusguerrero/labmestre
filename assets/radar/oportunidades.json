@@ -51,7 +51,7 @@
   "requisitos": "Filiação à ASA. Avalia mérito acadêmico e necessidade financeira.",
   "observacao": "Vale para conferências patrocinadas pela ASA.",
   "url": "https://www.amstat.org/your-career/awards/student-and-early-career-travel-fund",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "informs",
@@ -78,7 +78,7 @@
   "requisitos": "A bolsa de graduação pede último ano do curso e média mínima de 3,25 na escala americana. A modalidade de divulgação aceita graduação e pós.",
   "observacao": "Confira a modalidade antes de inscrever o aluno.",
   "url": "https://www.informs.org/Recognizing-Excellence/Scholarships/INFORMS-Scholarship",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "acmw",
@@ -105,7 +105,7 @@
   "requisitos": "Voltada a ampliar a participação de mulheres na Computação. Não exige apresentar artigo. A carta do orientador precisa chegar até o prazo.",
   "observacao": "",
   "url": "https://women.acm.org/scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sigchi",
@@ -132,7 +132,7 @@
   "requisitos": "Filiação à SIGCHI. Escolha uma rodada com mais de um mês de antecedência do congresso. Apoio presencial no máximo uma vez a cada três anos.",
   "observacao": "Rodadas no dia 9 de janeiro, fevereiro, março, maio, julho, setembro e novembro. O pedido vai para a rodada que fecha mais de um mês antes do congresso.",
   "url": "https://sigchi.org/resources/gary-marsden-travel-awards",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "spie",
@@ -186,7 +186,7 @@
   "requisitos": "Até 35 anos, membro da IASC, de país de renda baixa ou média. Prioridade para quem apresenta trabalho.",
   "observacao": "O link oficial leva a um formulário antigo, de 2021. Vale acompanhar os eventos apoiados pela IASC.",
   "url": "https://iasc-isi.org/Young-Researcher-Travel-Fund",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fapemig_coletiva",
@@ -213,7 +213,7 @@
   "requisitos": "Proposta enviada por pesquisador da instituição, com 3 a 45 beneficiários. Graduando entra se for primeiro autor do trabalho aceito.",
   "observacao": "Só eventos no Brasil, entre junho e setembro de 2027. R$ 984 em MG, R$ 1.968 no resto do Sudeste e R$ 2.952 nas demais regiões.",
   "url": "https://api.site.fapemig.br/wp-content/uploads/SEI_136246108_FAPEMIG___Chamada_004-1.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fapemig_individual",
@@ -240,7 +240,7 @@
   "requisitos": "Pesquisador de ICT mineira com trabalho aceito. Graduando não solicita em nome próprio.",
   "observacao": "A FAPEMIG informa que a participação individual em congressos está suspensa.",
   "url": "https://fapemig.br/auxilios-e-bolsas/programas/programa-de-participacao-individual-em-eventos-de-carater-tecnico-cientifico",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_proexc",
@@ -267,7 +267,7 @@
   "requisitos": "Só em projetos de extensão da UFU, com trabalho a apresentar. Até 2 auxílios por ano.",
   "observacao": "Iniciação científica sem vínculo com extensão não está coberta.",
   "url": "https://proae.ufu.br/sites/proae.ufu.br/files/media/documento/sei_4850352_portaria_181.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_dri",
@@ -294,7 +294,7 @@
   "requisitos": "Para quem já está em programa de mobilidade internacional e em situação de vulnerabilidade socioeconômica.",
   "observacao": "Apoia intercâmbio, não viagens a congressos.",
   "url": "https://dri.ufu.br/servicos/mobilidade-internacional-para-estudantes-de-graduacao-da-ufu",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cnpq_avg",
@@ -321,7 +321,7 @@
   "requisitos": "Para pesquisadores com doutorado, não para graduandos.",
   "observacao": "",
   "url": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/bolsas-e-auxilios/auxilios-1/auxilios",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "capes_paep",
@@ -348,7 +348,7 @@
   "requisitos": "Financia a organização de eventos no Brasil, não viagens individuais.",
   "observacao": "",
   "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "estudar",
@@ -376,7 +376,7 @@
   "requisitos": "Graduandos no Brasil ou no exterior. Seleção por trajetória e potencial de liderança.",
   "observacao": "Financia a formação de forma continuada, não uma viagem avulsa.",
   "url": "https://www.estudar.org.br/lideres/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "botin",
@@ -403,7 +403,7 @@
   "requisitos": "Graduandos latino-americanos de qualquer curso.",
   "observacao": "Programa em políticas públicas e liderança, não é congresso científico. A edição de 2026 foi divulgada pela UFU.",
   "url": "https://fundacionbotin.org/programas/fortalecimiento-funcion-publica-america-latina/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "oyw",
@@ -430,7 +430,7 @@
   "requisitos": "Jovens líderes com projetos de impacto.",
   "observacao": "Encontro de liderança, não congresso acadêmico. Em 09/11/2026 a única bolsa aberta (Generation Regen Challenge, até 24/02/2027) é só para quem lidera uma organização registrada no Canadá ou nos EUA.",
   "url": "https://oneyoungworld.com/scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fallingwalls",
@@ -457,7 +457,7 @@
   "requisitos": "Universitários de qualquer área, sem limite de idade, apresentam uma ideia inovadora em 3 minutos.",
   "observacao": "A temporada de 2026 terminou. Vale acompanhar as seletivas brasileiras de 2027.",
   "url": "https://falling-walls.com/lab",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sfpe",
@@ -484,7 +484,7 @@
   "requisitos": "Graduandos e pós-graduandos de qualquer país. Só para eventos da SFPE (engenharia de proteção contra incêndio) ou aprovados caso a caso. Filiação estudantil gratuita.",
   "observacao": "Para eventos do primeiro semestre de 2027. Serve a trabalhos de modelagem do risco de incêndios apresentados em eventos da área.",
   "url": "https://www.sfpe.org/foundation/funding-opportunities/student-travel-grants",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cosyne",
@@ -511,7 +511,7 @@
   "requisitos": "Graduandos que viajam de fora da América do Norte. Não exige apresentar trabalho.",
   "observacao": "O prazo de 2027 para graduandos terminou. Acompanhe a próxima edição.",
   "url": "https://cosyne.org/travel-grants",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fields_fusrp",
@@ -538,7 +538,7 @@
   "requisitos": "Graduandos de qualquer país, seleção competitiva com CV, carta de motivação e histórico. Programa em inglês.",
   "observacao": "Pesquisa em grupo de 1/6 a 31/7/2027 no Fields (Toronto) ou na Western University (London, ON).",
   "url": "https://www2.fields.utoronto.ca/activities/26-27/FUSRP",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "caltech_surf",
@@ -565,7 +565,7 @@
   "requisitos": "Graduando com média mínima 2,5/4,0, proposta de pesquisa e duas cartas. O professor da Caltech precisa aprovar a candidatura e ajudar a pagar a bolsa.",
   "observacao": "Estrangeiros podem fazer o SURF no campus; o difícil é achar o orientador na Caltech, então o contato deve começar já. O portal do SURF 2027 já está aberto, mas só envie a inscrição depois do aceite do professor.",
   "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "elap",
@@ -592,7 +592,7 @@
   "requisitos": "Aluno em tempo integral numa universidade de país elegível (o Brasil está na lista). Não há candidatura direta: um professor ou escritório canadense precisa indicar o aluno.",
   "observacao": "Acordo formal entre universidades deixou de ser exigido, mas pode ser preciso para a isenção de taxas.",
   "url": "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "hlf",
@@ -619,7 +619,7 @@
   "requisitos": "Graduandos, doutorandos e pós-doutores em matemática ou computação; seleção em várias etapas. Evento em inglês.",
   "observacao": "Uma semana (12 a 17/9/2027, datas sujeitas a mudança) com ganhadores dos prêmios Abel, Turing, Fields e Nevanlinna/IMU. Quem for selecionado pede o auxílio de viagem de 03/05 a 23/06/2027; resultado da seleção no fim de abril de 2027.",
   "url": "https://www.heidelberg-laureate-forum.org/young-researchers/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "aaai_ssvp",
@@ -646,7 +646,7 @@
   "requisitos": "Graduando ou pós-graduando em tempo integral, sócio da AAAI, com artigo submetido ao AAAI-27 e carta do orientador.",
   "observacao": "Inscrições abertas de 30/11 a 04/12/2026 (horário do leste dos EUA). AAAI-27 será em Montréal de 16 a 23/2/2027; não se inscreva no congresso antes do resultado.",
   "url": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "aaai_uc",
@@ -673,7 +673,7 @@
   "requisitos": "Graduando matriculado, com declaração pessoal e proposta de pesquisa de duas páginas cada. Prioridade para quem está a mais de um ano da formatura.",
   "observacao": "Programa de dois dias com mentoria junto ao congresso AAAI; a próxima chamada será para o AAAI-28.",
   "url": "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "icml_finaid",
@@ -700,7 +700,7 @@
   "requisitos": "Para quem teria dificuldade financeira de ir; a conta precisa estar ligada a artigo aceito.",
   "observacao": "Voluntariado é outra via para obter inscrição gratuita. A página do ICML 2027 já existe, mas diz que as inscrições de auxílio e voluntariado ainda não abriram.",
   "url": "https://icml.cc/Conferences/2026/FinancialAid",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "neurips_fa",
@@ -727,7 +727,7 @@
   "requisitos": "Prioridade para estudantes que são primeiros autores de trabalho aceito; outros casos são analisados.",
   "observacao": "Em 2026 o NeurIPS teve sedes em Atlanta, Sydney e Paris.",
   "url": "https://neurips.cc/Conferences/2026/FinancialAssistance",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "latinx_ai",
@@ -754,7 +754,7 @@
   "requisitos": "Voltado sobretudo a estudantes de países latino-americanos; em geral ligado a trabalho nas oficinas LXAI.",
   "observacao": "Já concedeu mais de 1.100 auxílios; vale submeter resumo às oficinas LXAI.",
   "url": "https://www.latinxinai.org/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "khipu",
@@ -781,7 +781,7 @@
   "requisitos": "Seleção de estudantes e pesquisadores da América Latina; a página não detalha o nível exigido.",
   "observacao": "Edição 2027 de 5 a 9/4 na USP, em São Paulo; itinerante pela América Latina.",
   "url": "https://khipu.ai/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eci_uba",
@@ -808,7 +808,7 @@
   "requisitos": "Estudantes de universidades argentinas ou de países vizinhos (inclui o Brasil) que morem a mais de 100 km de Buenos Aires. Cursos em espanhol ou inglês.",
   "observacao": "Escola anual com cerca de 900 participantes; a bolsa não cita hospedagem.",
   "url": "https://eci.dc.uba.ar/becas/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pycon_us",
@@ -835,7 +835,7 @@
   "requisitos": "Aberto a participantes, voluntários e palestrantes de qualquer país e nível de experiência.",
   "observacao": "Os pedidos para o PyCon US 2027 (Long Beach, 12 a 16/05/2027) abrem em 08/12/2026 e fecham em 19/02/2027; resultado em 26/02/2027. Em edições anteriores o pedido internacional ia até cerca de US$ 2.000; o pagamento vem depois do evento.",
   "url": "https://us.pycon.org/2027/attend/travel-grants/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "user_diversity",
@@ -862,7 +862,7 @@
   "requisitos": "Pessoas de grupos sub-representados ou historicamente marginalizados, maiores de 18 anos, sem restrição geográfica.",
   "observacao": "Há também a modalidade só com isenção da inscrição. O useR! 2027 será em Santiago, no Chile, o primeiro na América do Sul; as inscrições no evento vão de 15/03 a 15/06/2027.",
   "url": "https://user2026.r-project.org/additional/diversity_scholarship.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gsoc",
@@ -889,7 +889,7 @@
   "requisitos": "Maior de 18 anos, estudante ou iniciante em software livre; proposta individual a uma organização participante.",
   "observacao": "Remoto, de 90 a 350 horas com mentor; organizações como o R Project costumam participar.",
   "url": "https://developers.google.com/open-source/gsoc/faq",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "outreachy",
@@ -916,7 +916,7 @@
   "requisitos": "Maior de 18 anos, 30 horas por semana disponíveis, sem outro estágio ou emprego no período. Voltado a quem enfrenta sub-representação ou viés na área de tecnologia.",
   "observacao": "Aluno de universidade brasileira só pode concorrer à turma de dezembro a março.",
   "url": "https://www.outreachy.org/docs/applicant/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "lfx_mentorship",
@@ -943,7 +943,7 @@
   "requisitos": "Perfil de mentorado na plataforma e seleção pelo mentor de cada projeto.",
   "observacao": "Valor por país vale para mentorias iniciadas a partir de 1/7/2026.",
   "url": "https://mentorship.linuxfoundation.org/docs/stipends/stipend-amounts",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "imc_prosperity",
@@ -970,7 +970,7 @@
   "requisitos": "Universitário com 18 anos ou mais; prêmios valem para residentes da América do Sul, entre outras regiões.",
   "observacao": "Competição em equipe de negociação algorítmica simulada, com rodada de treino antes.",
   "url": "https://www.imc.com/eu/articles/prosperity-4-imc-global-trading-challenge",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "citadel_travel",
@@ -997,7 +997,7 @@
   "requisitos": "Aluno de graduação, mestrado ou doutorado em área STEM, presença física no evento; preferência a quem submeteu artigo ao congresso.",
   "observacao": "Lista de congressos muda a cada ciclo (ICLR, ICML, NeurIPS, Grace Hopper e outros).",
   "url": "https://www.citadelsecurities.com/careers/programs-and-events/conference-travel-grant/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "amexcid_becas",
@@ -1024,7 +1024,7 @@
   "requisitos": "Carta de aceite de universidade mexicana, média mínima 85/100 e candidatura em espanhol pelo sistema SIGCA. Mobilidade de até 12 meses.",
   "observacao": "O aluno precisa conseguir antes o aceite da universidade mexicana.",
   "url": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "isi_tinbergen",
@@ -1051,7 +1051,7 @@
   "requisitos": "Nascido em 1995 ou depois, artigo inédito em inglês de 3 a 7 páginas sobre sistemas estatísticos em países com pouca infraestrutura estatística.",
   "observacao": "Brasileiros já ganharam o prêmio; pode usar material de TCC.",
   "url": "https://isi-web.org/isi-jan-tinbergen-award-2027",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "oist_internship",
@@ -1076,9 +1076,9 @@
   "prioridade": "Muito alta",
   "areas": "Todas as unidades de pesquisa do OIST: matemática, computação, física, química, biologia, neurociência, ciências do ambiente",
   "requisitos": "Estar nos dois últimos anos do bacharelado (ou no mestrado) e ter aval da universidade de origem. Pede de 1 a 3 cartas de professores, carta de intenção curta e taxa de JPY 5.000.",
-  "observacao": "Estágio de 4 a 6 meses num laboratório escolhido pelo aluno; há duas rodadas por ano (15/04 e 15/10).",
+  "observacao": "Estágio de 4 a 6 meses num laboratório escolhido pelo aluno; há duas rodadas por ano (15/04 e 15/10). Há taxa de inscrição de JPY 5.000, sem isenção.",
   "url": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "utokyo_utrip",
@@ -1105,7 +1105,7 @@
   "requisitos": "Ter concluído ao menos um ano de bacharelado numa universidade fora do Japão. Pede teste de inglês (TOEFL ou IELTS) salvo isenção, carta de recomendação e seguro saúde.",
   "observacao": "Seis semanas de pesquisa no verão japonês (junho a agosto de 2027); prioridade para alunos do 3º ano. As inscrições abriram em 12/11/2026.",
   "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaist_kaix",
@@ -1132,7 +1132,7 @@
   "requisitos": "Aluno de 3º ou 4º ano de bacharelado (ou de mestrado) numa universidade fora da Coreia, em ciências básicas. Pede carta de recomendação.",
   "observacao": "Sete semanas em julho e agosto; a matemática aparece entre as áreas aceitas.",
   "url": "https://kai-x.kaist.ac.kr/experience-announcements/view/id/6",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gist_gip",
@@ -1159,7 +1159,7 @@
   "requisitos": "Só alunos do último ano do bacharelado ou de mestrado. Pede histórico, carta de recomendação e comprovante de inglês; edições anteriores pediam média mínima de 3,0 em 4,5.",
   "observacao": "Oito semanas de pesquisa em laboratório com aulas de cultura coreana (2026: 24/06 a 20/08).",
   "url": "http://www.gist.ac.kr/ipa/html/sub03/030102.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "dgist_summer",
@@ -1213,7 +1213,7 @@
   "requisitos": "Nacionalidade brasileira, ensino médio completo e menos de 25 anos em 1º de abril do ano de ingresso. Provas de matemática, ciências, inglês e japonês.",
   "observacao": "Curso completo de 5 anos, com 1 ano de japonês; o aluno da UFU recomeçaria a graduação.",
   "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "mext_pesquisa",
@@ -1241,7 +1241,7 @@
   "requisitos": "Graduação concluída ou a concluir até junho do ano de ingresso e menos de 35 anos. Inglês ou japonês avançado e contato com orientador japonês.",
   "observacao": "Aceita alunos no último ano da graduação; o bolsista começa como pesquisador e pode seguir para o mestrado.",
   "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "jasso_intercambio",
@@ -1268,7 +1268,7 @@
   "requisitos": "Ser aceito por universidade japonesa dentro de acordo de intercâmbio com a UFU, ter bom desempenho e voltar para concluir o curso no Brasil. O pedido é feito pela universidade japonesa.",
   "observacao": "Só funciona onde a UFU tem convênio com universidade japonesa; vale perguntar à DRI quais existem.",
   "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/ukeire.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "osaka_frontierlab",
@@ -1295,7 +1295,7 @@
   "requisitos": "Só para alunos de universidades com acordo com Osaka, indicados pela universidade de origem. Pede plano de pesquisa, carta de professor e TOEFL iBT 80, IELTS 6.0 ou equivalente.",
   "observacao": "Pesquisa em laboratório por 5 a 12 meses, com apresentação final em inglês.",
   "url": "https://www.osaka-u.ac.jp/en/international/inbound/exchange_program/frontierlab/frontierlabapp",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kyoto_iup",
@@ -1322,7 +1322,7 @@
   "requisitos": "Não ter nacionalidade japonesa e ter 12 anos de escolaridade. Não exige japonês na entrada e não há limite de idade.",
   "observacao": "Não aceita transferência: o aluno começa do zero, com 6 meses de japonês antes do curso.",
   "url": "http://www.iup.kyoto-u.ac.jp/apply/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gks_graduacao",
@@ -1349,7 +1349,7 @@
   "requisitos": "Menos de 25 anos (ciclo 2027: nascidos após 01/03/2002) e pais sem cidadania coreana. A via das universidades (UIC) aceita todos os países.",
   "observacao": "Curso completo na Coreia; o Brasil tem poucas vagas pela embaixada (cerca de 3 no ciclo 2027).",
   "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "taiwan_scholarship",
@@ -1378,7 +1378,7 @@
   "requisitos": "Estrangeiro com bom histórico; precisa pedir admissão à universidade taiwanesa à parte. Cursos não totalmente em inglês exigem TOCFL nível 3.",
   "observacao": "Também serve para mestrado em Taiwan para quem está se formando.",
   "url": "https://taiwanscholarship.moe.gov.tw/web/pages.aspx?p=7",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "taiwan_huayu",
@@ -1405,7 +1405,7 @@
   "requisitos": "Estrangeiro com bom histórico, aceito num centro de mandarim de universidade taiwanesa. Pode trabalhar só se ficar 6 meses ou mais.",
   "observacao": "Em 2026 o escritório no Brasil selecionou 7 bolsistas para um ano.",
   "url": "https://taiwanscholarship.moe.gov.tw/web/pages.aspx?p=7",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "china_cgs",
@@ -1434,7 +1434,7 @@
   "requisitos": "Pode ser graduação completa ou estada de um semestre a um ano como estudante geral (general scholar). O pedido do Tipo A passa pela embaixada chinesa.",
   "observacao": "A chamada de 2027/2028 pede carta de pré-admissão de uma universidade chinesa e, para graduação, o exame CSCA antes da inscrição. A via do Tipo B é pedida direto às universidades chinesas, cada uma com seu prazo.",
   "url": "https://br.china-embassy.gov.cn/por/sghds/202611/t20261125_12067156.htm",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "impa_verao",
@@ -1461,7 +1461,7 @@
   "requisitos": "Graduando pode se candidatar com histórico escolar e duas cartas de professores, pelo sistema IMPA Institucional. Quem mora no Rio de Janeiro não pode receber a bolsa.",
   "observacao": "A edição 2027 vai de 04/01 a 26/02/2027, com inscrições nos cursos de 15/12/2026 a 18/01/2027; ainda vale tentar um pedido tardio de bolsa, mas o certo é mirar 31/10/2027.",
   "url": "https://impa.br/programas/escola-de-verao-3/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cnpem_pbv",
@@ -1488,7 +1488,7 @@
   "requisitos": "Graduando matriculado em instituição da América Latina ou do Caribe; não aceita pós-graduandos. Carta de motivação e carta de recomendação, com possível entrevista.",
   "observacao": "A 34ª edição ocorre de 06/01 a 26/02/2027; a próxima seleção deve sair em agosto de 2027.",
   "url": "http://pages.cnpem.br/bolsasdeverao/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cnpq_jovem_cientista",
@@ -1515,7 +1515,7 @@
   "requisitos": "Estudante de graduação com trabalho de pesquisa ligado ao tema da edição. Regras completas no regulamento anual.",
   "observacao": "O tema de 2026 foi IA, o que favorece alunos de Estatística e Ciência de Dados; vale acompanhar o anúncio do tema de 2027.",
   "url": "https://jovemcientista.cnpq.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "picme",
@@ -1544,7 +1544,7 @@
   "requisitos": "Ser medalhista da OBMEP ou da OBM e estar matriculado em qualquer curso de graduação. Atividades presenciais num programa de pós em matemática participante.",
   "observacao": "Vale checar quais alunos da UFU são medalhistas; o PPG de Matemática da UFU pode orientar. As inscrições de 2027 abrem em 15/12/2026 (aviso de 06/11/2026); a segunda entrada começa em 02/08/2027.",
   "url": "https://picme.obmep.org.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_ic",
@@ -1571,7 +1571,7 @@
   "requisitos": "Graduando com pelo menos o 2º período concluído, 20 horas semanais, sem outra bolsa e com conta no Banco do Brasil. O orientador, doutor da UFU, submete o projeto e indica o aluno.",
   "observacao": "O aluno precisa combinar com um orientador antes do edital, porque quem inscreve o projeto é o professor.",
   "url": "https://propp.ufu.br/iniciacao-cientifica-ufu",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pe_de_meia_licenciaturas",
@@ -1598,7 +1598,7 @@
   "requisitos": "Nota média no Enem igual ou maior que 650 e ingresso em licenciatura presencial por Sisu, Prouni ou Fies. Precisa manter aproveitamento a cada semestre e assinar termo com a CAPES.",
   "observacao": "Bom para alunos da Licenciatura em Matemática da UFU que entraram pelo Sisu com nota alta no Enem.",
   "url": "https://www.gov.br/mec/pt-br/mais-professores/pe-de-meia-licenciaturas",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pibid_ufu",
@@ -1625,7 +1625,7 @@
   "requisitos": "Estar matriculado em licenciatura presencial da UFU e ter tempo para atuar em escola pública. Seleção com cadastro reserva.",
   "observacao": "Quem ficou no cadastro reserva pode ser chamado ao longo do projeto.",
   "url": "https://editais.ufu.br/node/6639",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pet_matematica_ufu",
@@ -1652,7 +1652,7 @@
   "requisitos": "Estar entre o 2º e o 6º período do curso de Matemática e ter no máximo três reprovações nos dois últimos semestres. Expectativa de ficar dois anos no grupo.",
   "observacao": "O edital de 2026 em Uberlândia teve 1 vaga com bolsa e 4 sem bolsa; quem entra sem bolsa tem prioridade para substituir bolsistas.",
   "url": "https://editais.ufu.br/node/6650",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_extensao_peic",
@@ -1671,7 +1671,7 @@
   "valor_max": 700,
   "moeda": "BRL",
   "prazo": "",
-  "prazo_texto": "Editais de seleção de bolsistas saem ao longo do ano; o PEIC 2027 está recebendo projetos dos servidores",
+  "prazo_texto": "Editais de seleção de bolsistas saem ao longo do ano; o PEIC 2027 recebe projetos dos servidores até 11/12/2026, com resultado final em 26/02/2027",
   "situacao": "Aguardando chamada",
   "graduacao": "Sim",
   "prioridade": "Média",
@@ -1679,7 +1679,7 @@
   "requisitos": "Graduando da UFU selecionado pelo coordenador do projeto, em edital próprio. O servidor submete o projeto pelo SIEX.",
   "observacao": "Bom caminho para projetos de Estatística ou Ciência de Dados com a comunidade.",
   "url": "https://editais.ufu.br/node/6740",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "brafitec_ufu",
@@ -1706,7 +1706,7 @@
   "requisitos": "Ter cursado entre 60% e 80% do curso, CRA de 70 ou mais, no máximo uma reprovação, nota média no Enem de 600 ou mais (a partir de 2019) e francês nível B1. Não ter tido bolsa de graduação sanduíche antes.",
   "observacao": "Não vale para Estatística ou Matemática; serve para alunos de Engenharia de Computação e outras engenharias.",
   "url": "https://dri.ufu.br/sites/drii.ufu.br/files/sei_7425657_edital_13.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sbmac_premio_ic",
@@ -1733,7 +1733,7 @@
   "requisitos": "Trabalho de IC de um único autor, feito no Brasil e concluído no período da edição. Autor ou orientador deve ser sócio da SBMAC em dia.",
   "observacao": "Trabalhos de IC em estatística computacional ou modelagem podem concorrer.",
   "url": "https://www.sbmac.org.br/premio-iniciacao-cientifica/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cbm_impa_auxilio",
@@ -1760,7 +1760,7 @@
   "requisitos": "Graduandos podem pedir na inscrição, anexando histórico escolar. Expositores de pôster e monitores também podem pedir.",
   "observacao": "Apresentar pôster aumenta a chance de conseguir apoio.",
   "url": "https://impa.br/evento/36th-brazilian-colloquium-of-mathematics-cbm/?lang=en",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "journeys_saifr",
@@ -1787,7 +1787,7 @@
   "requisitos": "Graduandos de destaque no último ano, de países da América Latina. Cartas de recomendação até o prazo.",
   "observacao": "Serve para alunos de Matemática ou Física com perfil teórico. A 10ª edição está prevista para 19 a 25/07/2027; quem não pede apoio costuma ter prazo até meados de maio.",
   "url": "https://journeys.ictp-saifr.org/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_piemp",
@@ -1814,7 +1814,7 @@
   "requisitos": "Equipe de 4 graduandos, com até 1 pós-graduando, e projeto de negócio baseado em pesquisa. Capacitação obrigatória de 2 meses.",
   "observacao": "Pode servir a equipes que queiram transformar um projeto de dados em produto.",
   "url": "https://propp.ufu.br/sites/propp.ufu.br/files/conteudo/acontece_na_pro_reitoria/sei_7378984_edital_5_3.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "capes_caminhos_amefricanos",
@@ -1841,7 +1841,7 @@
   "requisitos": "Licenciando de instituição pública a partir do 5º semestre, com até 90% do curso, autodeclarado preto, pardo ou quilombola. Precisa de 2 semestres de vínculo com NEAB/NEABI ou PIBID/PIBIC no tema.",
   "observacao": "Atende licenciandos em Matemática que atuam em projetos sobre relações étnico-raciais.",
   "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09012026_Edital_2748950_SEI_2748603_Edital_Conjunto_n__1_2026.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaust_vsrp",
@@ -1868,7 +1868,7 @@
   "requisitos": "A partir do 3º ano da graduação (ou mestrado) em área STEM, com média mínima 3,5/4 ou equivalente. Candidatura on-line com escolha de um projeto de pesquisa.",
   "observacao": "O estágio dura de 2 a 6 meses, com datas flexíveis; recém-formados podem pedir se concluírem o curso até um ano antes do início.",
   "url": "https://admissions.kaust.edu.sa/study/internships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "mbzuai_ugrip",
@@ -1922,7 +1922,7 @@
   "requisitos": "Ter concluído pelo menos o 1º ano da graduação, média mínima 3,6/4 ou equivalente e inglês fluente. É preciso indicar ao menos um chefe de grupo de pesquisa do Weizmann.",
   "observacao": "São 8 semanas, de 16/06 a 12/08/2027, sem taxa de inscrição; o resultado sai até o fim de março.",
   "url": "https://info.weizmann.ac.il/kupcinet-getz-international-summer-program/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "technion_summer_research",
@@ -1949,7 +1949,7 @@
   "requisitos": "Ter concluído pelo menos dois anos de graduação, média mínima 80/100 (3,0/4) e interesse em pós-graduação. Envio de CV, histórico, carta de motivação e duas cartas de recomendação.",
   "observacao": "O programa vai de 29/06 a 29/07/2027, em Haifa; o aluno indica os laboratórios preferidos na inscrição.",
   "url": "https://int.technion.ac.il/programs/summer-research-program-in-science-and-engineering/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "huji_reu_matematica",
@@ -1976,7 +1976,7 @@
   "requisitos": "Aluno de matemática entrando no último ano da graduação, ou recém-formado. Inscrição por e-mail com carta de interesses, histórico e duas cartas de recomendação.",
   "observacao": "Em 2026 o programa foi de 1/06 a 30/07; a universidade tem programa parecido em física no Instituto Racah.",
   "url": "https://mathematics.huji.ac.il/research-experience-undergraduates-reu-einstein-institute",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ytb_sabanci_pure",
@@ -2003,7 +2003,7 @@
   "requisitos": "Graduandos com bom desempenho acadêmico e inglês suficiente para o projeto. Inscrição pela plataforma PURE, escolhendo até seis projetos.",
   "observacao": "Cerca de 7 semanas em Istambul (6/07 a 20/08 em 2026); a seleção da PURE aceitou menos de 3% dos inscritos em 2025-26.",
   "url": "https://turkiyeburslari.gov.tr/announcements/applications-are-now-open-for-the-turkiye-scholarships-sabanci-university-pure-summer-research-program-2026-124",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "russia_summer_university",
@@ -2030,7 +2030,7 @@
   "requisitos": "Aluno do 3º ou 4º ano de bacharelado matriculado em universidade fora da Rússia. Presença em todo o programa é obrigatória.",
   "observacao": "São duas semanas em julho (6 a 19/07 em 2026), com seleção competitiva.",
   "url": "https://summeruniversity.ru/en/terms/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "russia_cota_governo",
@@ -2088,7 +2088,7 @@
   "requisitos": "Mestrado: menos de 30 anos, nota mínima de 75% e graduação concluída até agosto do ano de início. Graduação: menos de 21 anos e nota mínima de 70%.",
   "observacao": "Aberto a cidadãos de todos os países; formandos concorrem ao mestrado, e quem tem menos de 21 anos pode pedir a graduação completa.",
   "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaust_fellowship_ms",
@@ -2115,7 +2115,7 @@
   "requisitos": "Bacharelado em área afim para entrar no mestrado. A página oficial de prazos não diz se quem ainda está no último ano pode se inscrever.",
   "observacao": "A bolsa acompanha a admissão; quem tiver outro financiamento externo pode perder o direito.",
   "url": "https://admissions.kaust.edu.sa/fees-funding",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "qatar_university_intl",
@@ -2142,7 +2142,7 @@
   "requisitos": "Média mínima de 95% no ensino médio e admissão final em um curso da universidade. Seleção competitiva.",
   "observacao": "Há também a Talent Scholarship, com 1.000 QR por mês, para quem tem talento comprovado em pesquisa ou inovação (média mínima de 80%).",
   "url": "https://www.qu.edu.qa/en-us/students/admission/scholarships/Pages/types.aspx",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kfupm_graduacao",
@@ -2169,7 +2169,7 @@
   "requisitos": "Ter concluído o ensino médio no ano corrente ou no anterior, com foco em ciências, e SAT de 1350 ou mais. Depois há uma prova de matemática da KFUPM.",
   "observacao": "Só atende quem saiu do ensino médio há pouco tempo; um aluno no 1º ano da UFU pode se encaixar.",
   "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "nazarbayev_abay",
@@ -2196,7 +2196,7 @@
   "requisitos": "Ser admitido em curso de graduação da NU, com histórico, cartas de recomendação e inglês comprovado. A bolsa é por mérito, indicada pela comissão de cada escola.",
   "observacao": "Ensino em inglês, em Astana.",
   "url": "https://nu.edu.kz/admissions/international-admission/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cern_summer",
@@ -2223,7 +2223,7 @@
   "requisitos": "Bacharelado ou mestrado em curso, com pelo menos 6 semestres concluídos na área até o início, e bom inglês. Não pode ter trabalhado mais de 3 meses no CERN nem ter feito o programa antes.",
   "observacao": "O Brasil é Estado membro associado do CERN desde 2024; o estágio dura de 8 a 13 semanas, com início ideal em 14/06/2027.",
   "url": "https://careers.cern/summer",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cern_openlab",
@@ -2250,7 +2250,7 @@
   "requisitos": "Bacharelado ou mestrado em curso com pelo menos 6 semestres concluídos até o verão de 2027 e bom inglês. Aberto a todas as nacionalidades.",
   "observacao": "Projetos de TI e computação científica; início em 21 ou 28 de junho de 2027 e resposta até o começo de abril.",
   "url": "https://openlab.cern/faqs-summer-student-programme/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cern_technical",
@@ -2277,7 +2277,7 @@
   "requisitos": "Ser nacional de Estado membro ou membro associado do CERN (o Brasil é), ter pelo menos 3 semestres concluídos e continuar matriculado em tempo integral. Inglês ou francês.",
   "observacao": "É um estágio longo, que exige trancar ou adaptar o semestre na UFU; vale criar alerta de vagas no site do CERN.",
   "url": "https://careers.cern/technical",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eth_ssrf",
@@ -2304,7 +2304,7 @@
   "requisitos": "Bacharelado ou mestrado em curso, com dois anos concluídos até o início e formatura prevista no ano seguinte ou depois. Inglês bom; inscrição pelo SiROP com CV, histórico oficial e carta de motivação.",
   "observacao": "O programa vai de 2/07 a 27/08/2027, exige presença nos dois meses e a resposta sai até o fim de fevereiro.",
   "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "summer_epfl",
@@ -2331,7 +2331,7 @@
   "requisitos": "Estar pelo menos no 2º ano do bacharelado ou num mestrado. Doutorandos não podem.",
   "observacao": "Estágio de 2 a 3 meses entre maio e setembro; alunos de Estatística precisam mostrar formação forte em computação.",
   "url": "https://summer.epfl.ch/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "epfl_e3",
@@ -2358,7 +2358,7 @@
   "requisitos": "Bacharelado ou mestrado em curso, com pelo menos o 2º ano concluído. Não aceita doutorandos.",
   "observacao": "Estágio de 8 a 12 semanas no verão europeu; serve para quem perdeu o prazo de 2027 se preparar para 2028.",
   "url": "https://eee.epfl.ch/program-at-a-glance",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "mpi_cs_internship",
@@ -2385,7 +2385,7 @@
   "requisitos": "Ter cerca de três anos de um bacharelado em computação concluídos até o início e inglês fluente. Alemão não é exigido.",
   "observacao": "Estágios fora do verão europeu, de janeiro a abril, coincidem com as férias da UFU.",
   "url": "https://cis.mpg.de/internships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ista_internship",
@@ -2412,7 +2412,7 @@
   "requisitos": "Bacharelado ou mestrado em curso ou concluído, disponibilidade mínima de 2 meses e bom inglês. O aluno escreve direto ao líder do grupo com CV e datas.",
   "observacao": "O programa de verão ISTernship está suspenso em 2026 e 2027; este estágio contínuo é a alternativa.",
   "url": "https://phd.ista.ac.at/scientific-internships/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "aalto_asci",
@@ -2439,7 +2439,7 @@
   "requisitos": "Bacharelado ou mestrado em curso, de qualquer país. Seleção com entrevista em fevereiro.",
   "observacao": "A lista de projetos de 2027 sai em meados de dezembro; em 2026 foram 70 estagiários entre mais de 5.500 inscritos.",
   "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "polytechnique_rpit",
@@ -2466,7 +2466,7 @@
   "requisitos": "Estar no 3º ou 4º ano do bacharelado, no mestrado ou no doutorado. Aprovação da universidade de origem, duas cartas e inglês ou francês adequados.",
   "observacao": "Alunos de universidades não parceiras podem se candidatar, mas as parceiras têm prioridade; o estágio dura de 3 a 6 meses entre junho e dezembro.",
   "url": "https://programmes.polytechnique.edu/en/exchange-programs/research-program-for-international-talents/how-to-apply",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ens_selection",
@@ -2493,7 +2493,7 @@
   "requisitos": "Menos de 26 anos, pelo menos 1 ano de graduação no exterior ao se inscrever e 2 anos ao entrar. Provas em março de 2027.",
   "observacao": "O aluno entra no 3º ano da licence ou no 1º ano do mestrado da ENS e faz o diploma da escola; é muito seletivo e prestigiado.",
   "url": "https://www.ens.psl.eu/en/node/1427",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eeml",
@@ -2520,7 +2520,7 @@
   "requisitos": "Qualquer pessoa com 18 anos ou mais, estudante ou não. O auxílio pede justificativa e estimativa de custo da viagem.",
   "observacao": "Muda de cidade a cada ano no Leste Europeu (2026 foi em Cetinje, Montenegro); o local de 2027 ainda não saiu.",
   "url": "https://www.eeml.eu/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "desy_summer",
@@ -2547,7 +2547,7 @@
   "requisitos": "Graduando com cerca de três anos de curso, matriculado durante todo o programa, com inglês e noções de programação. A maioria dos projetos é de Física.",
   "observacao": "São 7,5 semanas em Hamburgo ou Zeuthen; o programa de 2027 está em preparação, previsto de 20/07 a 09/09/2027. Inscrições devem abrir em meados de dezembro de 2026.",
   "url": "https://summerstudents.desy.de",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eslovaquia_nsp",
@@ -2574,7 +2574,7 @@
   "requisitos": "Graduando com pelo menos 2,5 anos de curso no prazo, matriculado fora da Eslováquia e aceito por uma universidade eslovaca. Qualquer nacionalidade, exceto eslovaca.",
   "observacao": "O aluno precisa conseguir antes a carta de aceite de um professor ou universidade na Eslováquia.",
   "url": "https://www.stipendia.sk/en/main/programme-terms-and-conditions/foreign-applicants",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "stipendium_hungaricum",
@@ -2603,7 +2603,7 @@
   "requisitos": "Candidatura pela plataforma do programa e também pelo parceiro de envio do país de origem (no Brasil, a seleção passou pela CAPES em ciclos anteriores).",
   "observacao": "Cobre curso completo de bacharelado, mestrado ou doutorado; para quem já está na UFU, o mestrado é a opção mais útil.",
   "url": "https://stipendiumhungaricum.hu/apply/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "erasmus_ka171",
@@ -2630,7 +2630,7 @@
   "requisitos": "Só existe se uma universidade europeia ganhar o projeto com a UFU e as duas assinarem acordo; a seleção é feita pela universidade de origem.",
   "observacao": "Estadas de 2 a 12 meses; vale perguntar à DRI da UFU se há projetos KA171 ativos.",
   "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-higher-education-students-staff",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "erasmus_mundus",
@@ -2657,7 +2657,7 @@
   "requisitos": "Ter bacharelado ao começar o mestrado; cada consórcio define se aceita quem está no último ano, a nota e o inglês exigidos.",
   "observacao": "O aluno estuda em dois ou mais países; vale filtrar o catálogo por Matemática ou Tecnologia da Informação.",
   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eth_esop",
@@ -2684,7 +2684,7 @@
   "requisitos": "Estar entre os 10% melhores do bacharelado e se candidatar ao mestrado na primeira janela (1 a 30 de novembro). Carta de motivação, proposta de dissertação e duas cartas.",
   "observacao": "Cerca de 60 bolsas para início em 2027; resultado no fim de março.",
   "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "hzdr_summer",
@@ -2711,7 +2711,7 @@
   "requisitos": "Ter completado pelo menos três anos de graduação até 30/09/2027 e continuar matriculado depois do verão. Inglês fluente e carta de recomendação de um professor.",
   "observacao": "Estágio de 8 semanas entre julho e setembro de 2027, com presença obrigatória nas aulas de 26/07 a 27/08.",
   "url": "https://www.hzdr.de/db/Cms?pNid=2527",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eso_summer",
@@ -2736,9 +2736,9 @@
   "prioridade": "Média",
   "areas": "Astronomia e astrofísica; alguns projetos usam análise de dados e redes neurais",
   "requisitos": "Estudante universitário de qualquer país que ainda não esteja no doutorado. Há prioridade para países-membros do ESO, Austrália e Chile.",
-  "observacao": "A 9ª edição está marcada de 28/06 a 05/08/2027 em Garching; a candidatura é feita no portal de recrutamento do ESO.",
+  "observacao": "A 9ª edição está marcada de 28/06 a 06/08/2027 em Garching; a candidatura é feita no portal de recrutamento do ESO.",
   "url": "https://www.eso.org/sci/meetings/2027/SummerResearch2027.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bernoulli_yrm",
@@ -2765,7 +2765,7 @@
   "requisitos": "Estudantes de matemática de qualquer país que ainda não estejam no doutorado e queiram fazê-lo. Quem já foi aceito num doutorado não pode se inscrever.",
   "observacao": "Tem leitura on-line, uma semana de trabalho em grupo em Lausanne e colaboração remota até concluir um artigo.",
   "url": "https://bernoulli.epfl.ch/young/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "daad_winterkurs",
@@ -2792,7 +2792,7 @@
   "requisitos": "Brasileiro matriculado em graduação, mestrado ou doutorado no Brasil, com bom desempenho e alemão no nível B1.",
   "observacao": "Curso presencial de quatro semanas numa universidade alemã, nas férias de verão do Brasil. Exige ao menos dois anos de graduação concluídos no início do curso.",
   "url": "https://www.daad-brasil.org/winterkurs",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eiffel_mestrado",
@@ -2819,7 +2819,7 @@
   "requisitos": "Até 29 anos no nível de mestrado. Não há candidatura direta: o aluno se candidata a um mestrado na França e a instituição francesa o indica.",
   "observacao": "Na UFU, a DRII também usa o Eiffel em mobilidade com escolas francesas parceiras, com exigência de francês.",
   "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gatsby_bridging",
@@ -2846,7 +2846,7 @@
   "requisitos": "Graduandos no penúltimo ou último ano, mestrandos e recém-formados cujo curso tem pouca matemática e que querem pós em aprendizado de máquina ou neurociência teórica. Presença em Londres por 7 semanas.",
   "observacao": "Incentiva candidaturas de grupos sub-representados em STEM; serve mais a alunos de Computação e Ciência de Dados do que a alunos de Matemática.",
   "url": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/gatsby-bridging-programme",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "aulp_mobilidade",
@@ -2873,7 +2873,7 @@
   "requisitos": "Graduando da UFU, com acordo de cooperação entre a UFU e a instituição de destino e candidatura validada pela AULP.",
   "observacao": "Destinos em Portugal, países africanos de língua portuguesa, Timor-Leste e Macau; as 3 bolsas de viagem OEI-AULP por semestre priorizam estudantes dos PALOP.",
   "url": "https://dri.ufu.br/servicos/programa-mobilidade-aulp",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "elavio_2027",
@@ -2900,7 +2900,7 @@
   "requisitos": "Graduandos avançados, mestrandos e doutorandos da América Latina, Portugal e Espanha, com bom desempenho. Precisa de carta de um professor e de um trabalho para apresentar (resumo de até 250 palavras).",
   "observacao": "A escola será de 21 a 26/02/2027 em Montevidéu; aulas em espanhol, português ou inglês.",
   "url": "https://www.fing.edu.uy/inco/eventos/elavio-2027/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bramex",
@@ -2927,7 +2927,7 @@
   "requisitos": "Graduando da UFU com espanhol no nível exigido no edital. A página não fala de passagem nem de seguro.",
   "observacao": "Um semestre numa universidade mexicana associada à ANUIES; o auxílio de mobilidade da UFU pode ajudar com a viagem.",
   "url": "https://dri.ufu.br/servicos/programa-de-intercambio-de-estudantes-brasil-mexico-bramex",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bolsa_permanencia_mec",
@@ -2954,7 +2954,7 @@
   "requisitos": "Ser indígena ou quilombola matriculado em curso presencial de graduação da UFU, com declaração da comunidade assinada por lideranças. Não há limite de renda para esse grupo.",
   "observacao": "Na UFU, o atendimento é feito pela DIPAE/PROAE (dipae@proae.ufu.br).",
   "url": "https://proae.ufu.br/servicos/servico-social",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_auxilio_permanecer",
@@ -2981,7 +2981,7 @@
   "requisitos": "Estudante da UFU em situação de vulnerabilidade socioeconômica, com necessidade que ameace a permanência no curso.",
   "observacao": "Não substitui moradia, alimentação, transporte e os outros auxílios já existentes.",
   "url": "https://comunica.ufu.br/noticias/2026/10/ufu-implementa-o-auxilio-permanecer-para-discentes-de-graduacao-e-pos-graduacao",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sbpc_carolina_bori",
@@ -3008,7 +3008,7 @@
   "requisitos": "Estudantes mulheres matriculadas em graduação de instituição brasileira, com iniciação científica orientada ou destaque em olimpíadas, feiras, projetos ou divulgação científica.",
   "observacao": "A 79ª Reunião Anual será em julho de 2027, em João Pessoa (PB).",
   "url": "https://portal.sbpcnet.org.br/noticias/sbpc-prorroga-ate-15-de-novembro-o-prazo-de-inscricoes-ao-8o-premio-carolina-bori-ciencia-mulher/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bolsa_tech_behring",
@@ -3035,7 +3035,7 @@
   "requisitos": "Medalhista de ouro, prata ou bronze da OBMEP, com renda per capita de até 1,5 salário mínimo, admitido no 1º semestre do ano numa universidade pública.",
   "observacao": "Serve só para calouros: vale avisar os ingressantes de 2027 da UFU que foram medalhistas.",
   "url": "https://bolsatechfundacaobehring.obmep.org.br/portal",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pcmi_uss",
@@ -3062,7 +3062,7 @@
   "requisitos": "Graduandos de qualquer ano, até recém-formados. Inscrição pelo MathPrograms.org com histórico e cartas; presença nas 3 semanas e visto americano.",
   "observacao": "Edição 2027 de 27/06 a 17/07, tema Patterns, Primes and Dynamics. Estrangeiros podem se candidatar; viagem, hospedagem e refeições são dadas aos participantes da USS.",
   "url": "https://www.ias.edu/node/324091",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "wids_datathon",
@@ -3089,7 +3089,7 @@
   "requisitos": "Equipes de até 4 pessoas com conta no Kaggle; em edições anteriores, pelo menos metade da equipe devia ser de mulheres para concorrer a prêmios.",
   "observacao": "Há trilha de estudantes; o tema de 2027 é água, saneamento e higiene.",
   "url": "https://www.widsworldwide.org/learn/datathon/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kdd_uc",
@@ -3116,7 +3116,7 @@
   "requisitos": "Graduando matriculado no ano letivo e primeiro autor de um artigo curto de pesquisa; questionário do orientador; algumas horas de voluntariado no evento.",
   "observacao": "Os aceitos devem pedir também o Student Travel Award do KDD. Há preferência para alunos de instituições com poucos recursos de pós-graduação.",
   "url": "https://kdd2026.kdd.org/undergraduate-consortium-call-for-submission/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kdd_travel",
@@ -3143,7 +3143,7 @@
   "requisitos": "Graduandos e pós-graduandos em tempo integral; artigo aceito não é obrigatório, mas conta na seleção. Os contemplados trabalham como voluntários no evento.",
   "observacao": "Pode ser somado ao Undergraduate Consortium.",
   "url": "https://kdd2026.kdd.org/call-for-student-travel-award-applications/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "iclr_fa",
@@ -3170,7 +3170,7 @@
   "requisitos": "Voltado a estudantes e pesquisadores em início de carreira que contribuem com o evento (artigo, workshop, tiny paper ou revisão); prioridade para regiões sub-representadas. Pede justificativa e carta de motivação.",
   "observacao": "Voluntariado não é obrigatório e pode ser pedido junto.",
   "url": "https://iclr.cc/Conferences/2026/FinancialAssistance",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "wiml_travel",
@@ -3197,7 +3197,7 @@
   "requisitos": "Apresentadora mulher ou pessoa não binária, com resumo aceito no workshop; inscrição no NeurIPS e voluntariado no workshop.",
   "observacao": "O workshop incentiva graduandos; o auxílio é separado da ajuda financeira do próprio NeurIPS.",
   "url": "https://sites.google.com/wimlworkshop.org/wimlworkshopneurips2026/call-for-participation",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "posit_conf_scholar",
@@ -3224,7 +3224,7 @@
   "requisitos": "Pessoas de grupos sub-representados em ciência de dados (mulheres, pessoas negras, LGBTQ+, pessoas com deficiência, entre outros). Estudantes podem concorrer.",
   "observacao": "Foram 40 bolsas em 2026; candidatos internacionais são aceitos. O posit::conf(2027) será em Seattle, de 13 a 15/09/2027.",
   "url": "https://posit.co/blog/apply-to-be-an-opportunity-scholar-at-posit-conf-2026",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "scipy_finaid",
@@ -3251,7 +3251,7 @@
   "requisitos": "Qualquer participante pode pedir; a seleção pesa necessidade financeira e envolvimento com a comunidade. Candidatos internacionais são bem-vindos.",
   "observacao": "A conferência emite cartas para o visto; ter palestra ou tutorial aceito ajuda.",
   "url": "https://scipy2026.scipy.org/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "euroscipy_finaid",
@@ -3277,8 +3277,8 @@
   "areas": "Python científico, ciência de dados",
   "requisitos": "Critérios de diversidade, contribuição para a comunidade Python e necessidade econômica; estudantes aparecem entre os casos de necessidade.",
   "observacao": "O reembolso só sai depois do evento, com recibos.",
-  "url": "https://euroscipy.org/finaid/",
-  "verificado_em": "2026-12-06"
+  "url": "https://euroscipy.org/2026/finaid/",
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "acl_di_subsidies",
@@ -3305,7 +3305,7 @@
   "requisitos": "Estudantes e pesquisadores de comunidades sub-representadas com barreira financeira; preferência para quem apresenta artigo e para quem vai pela primeira vez.",
   "observacao": "O voluntariado dá inscrição gratuita e pode ser somado ao subsídio. O ACL 2027 será no Japão, de 17 a 22/08/2027.",
   "url": "https://2026.aclweb.org/calls/di_subsidies/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ijcai_travel_grants",
@@ -3332,7 +3332,7 @@
   "requisitos": "Estudantes e jovens pesquisadores, com carta do orientador ou chefe de departamento; quem tem artigo aceito tem prioridade. É preciso ter pedido apoio antes ao departamento.",
   "observacao": "Há também programa de voluntários com inscrição gratuita.",
   "url": "https://2026.ijcai.org/?p=2723",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cvpr_bp",
@@ -3359,7 +3359,7 @@
   "requisitos": "Estudantes de comunidades que tradicionalmente não frequentam o CVPR; a seleção pesa necessidade financeira, contribuição ao evento, origem e apoio do orientador.",
   "observacao": "O workshop Women in Computer Vision (WiCV) também dá auxílios, para trabalhos com autora mulher.",
   "url": "https://cvpr.thecvf.com/Conferences/2026/BroadeningParticipation",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "acm_src",
@@ -3386,7 +3386,7 @@
   "requisitos": "Ser membro estudante da ACM (cerca de US$ 19 por ano) e estar matriculado; na graduação o projeto pode ser em grupo, com um apresentador.",
   "observacao": "Há categoria só de graduação; cada conferência anfitriã publica sua chamada.",
   "url": "https://2027.programming-conference.org/track/programming-2027-SRC",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "comap_mcm_icm",
@@ -3413,7 +3413,7 @@
   "requisitos": "Equipes de até 3 graduandos com um professor orientador. Taxa de US$ 100 por equipe, paga com cartão na inscrição.",
   "observacao": "A taxa costuma ser paga pelo departamento; prêmio em dinheiro só para as 6 melhores equipes do mundo.",
   "url": "https://www.contest.comap.com/undergraduate/contests/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_cs_merwin",
@@ -3440,7 +3440,7 @@
   "requisitos": "Graduando nos dois últimos anos (ou pós-graduando), membro da IEEE Computer Society há 3 meses e voluntário ativo em ramo estudantil do IEEE; nota mínima 2,5/4 ou 60%.",
   "observacao": "Exige ser voluntário ativo em ramo estudantil do IEEE e membro da IEEE Computer Society há pelo menos 3 meses; na graduação, só para quem está nos dois últimos anos do curso. Alunos de Estatística só entram se o curso for aceito como área de computação.",
   "url": "https://www.computer.org/volunteering/awards/scholarships/merwin",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "asa_data_expo",
@@ -3467,7 +3467,7 @@
   "requisitos": "Aberto a estudantes e profissionais; análise de uma base de dados indicada pela ASA, com resumo enviado ao JSM e apresentação numa sessão de pôsteres rápidos.",
   "observacao": "Envio de resumos aberto desde 01/12/2026. Pode ser combinado com o ASA Student and Early Career Travel Fund, que já está no painel.",
   "url": "https://community.amstat.org/dataexpo/home",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "islp_poster",
@@ -3494,7 +3494,7 @@
   "requisitos": "Equipes de 1 a 5 graduandos que ainda não começaram o TCC, inscritas por um professor; o pôster passa antes pela etapa nacional.",
   "observacao": "Os vencedores são anunciados no 66º ISI World Statistics Congress, em Lusaka (Zâmbia), de 11 a 15/07/2027.",
   "url": "https://iase-web.org/islp-poster-competition-2026-2027",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "hku_srp",
@@ -3521,7 +3521,7 @@
   "requisitos": "Graduandos do 3º ou 4º ano com média alta (CGPA 3,6 de 4 ou equivalente). Programa de 10 semanas no campus, em inglês.",
   "observacao": "Taxa de inscrição de HK$ 300; os melhores podem receber oferta condicional de doutorado com bolsa.",
   "url": "https://intlaffairs.hku.hk/research",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "hku_cds_rintern",
@@ -3548,7 +3548,7 @@
   "requisitos": "Graduandos do 2º ou 3º ano de computação, IA, ciência de dados ou área afim, de universidades de qualquer país. Contato prévio com um possível orientador é recomendado.",
   "observacao": "Cerca de 40 vagas; julho e agosto, presencial ou on-line.",
   "url": "https://www.cs.hku.hk/rintern/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "nus_iris",
@@ -3602,7 +3602,7 @@
   "requisitos": "Graduandos e alunos de mestrado atuais ou recém-formados. Prioridade para alunos de países pouco representados na pós-graduação da escola.",
   "observacao": "Começa em maio; entrevistas são marcadas logo após a inscrição.",
   "url": "https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ntu_gcf",
@@ -3629,7 +3629,7 @@
   "requisitos": "Alunos do último ano da graduação ou de mestrado que se formem em 2027 ou 2028. Sem média mínima; não há restrição de nacionalidade.",
   "observacao": "Pesquisa de 1/7 a 31/8/2027; resultado até o fim de maio.",
   "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sinica_tigp_iip",
@@ -3656,7 +3656,7 @@
   "requisitos": "Graduandos que se formem até agosto de 2028, mestrandos ou formados. Quem faz doutorado não pode.",
   "observacao": "Moradia no campus a preço acessível, paga pelo aluno; turmas de maio a agosto.",
   "url": "https://tigpsip.apps.sinica.edu.tw/pageSupport.php",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sinica_stat_verao",
@@ -3683,7 +3683,7 @@
   "requisitos": "Alunos de cursos de estatística ou afins de universidades de Taiwan ou do exterior. Exige carta de recomendação e escolha de laboratório.",
   "observacao": "Estágio em tempo integral de 1/7 a 31/8; há vagas em dormitório pagas.",
   "url": "https://www3.stat.sinica.edu.tw/2026internship/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "itri_internship",
@@ -3710,7 +3710,7 @@
   "requisitos": "Estudante matriculado com passaporte não taiwanês. Verão de pelo menos 10 semanas entre maio e setembro; também há estágios de 4 a 6 meses.",
   "observacao": "O ITRI cuida da autorização de trabalho; o idioma é inglês, salvo indicação na vaga.",
   "url": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=05&SiteID=1&MmmID=617731531432246346",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "teep_taiwan",
@@ -3737,7 +3737,7 @@
   "requisitos": "Estrangeiros com ensino médio completo ou mais; não precisa estar matriculado. Cada projeto define seus critérios.",
   "observacao": "Busque projetos por área e região no site; estágios de 2 a 6 meses.",
   "url": "https://teep.studyintaiwan.org/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "nstc_iipp",
@@ -3764,7 +3764,7 @@
   "requisitos": "Estrangeiros matriculados em instituição de ensino superior fora de Taiwan, inclusive graduandos. Inglês ou mandarim; casamento com orientador pelo sistema on-line.",
   "observacao": "Até 600 vagas por ano; estágio de 28 a 90 dias seguidos. Inscrição pelo sistema do programa (iipp.tw).",
   "url": "https://bulletin.ntust.edu.tw/p/16-1045-144408.php?Lang=zh-tw",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "westlake_sri",
@@ -3818,7 +3818,7 @@
   "requisitos": "Ter concluído ao menos 2 anos de graduação na área e estar matriculado em tempo integral. Bom histórico e inglês.",
   "observacao": "Seis semanas em Hefei, de fim de junho a fim de julho.",
   "url": "https://fusep.ustc.edu.cn/fusep/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "grips_china",
@@ -3845,7 +3845,7 @@
   "requisitos": "Graduandos com ao menos 2 anos concluídos, de preferência no 3º ou 4º ano, com média B ou superior. Carta de recomendação e vídeo de 3 minutos.",
   "observacao": "Cerca de 100 vagas; 5 a 6 semanas entre junho e agosto em uma das quatro universidades.",
   "url": "http://grips.zju.edu.cn/",
-  "verificado_em": "2026-12-04"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "csc_escola_verao",
@@ -3872,7 +3872,7 @@
   "requisitos": "Graduandos ou pós-graduandos de instituições fora da China. Curso de 14 dias a 3 meses; a inscrição é feita na universidade anfitriã.",
   "observacao": "É uma modalidade diferente da bolsa de graduação e pós do governo chinês já listada.",
   "url": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/International_Summer_School_Program.htm",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "icts_srp",
@@ -3899,7 +3899,7 @@
   "requisitos": "Graduandos de ciências, matemática ou engenharia que terão concluído o 3º ou 4º ano até maio de 2027 (2º ano em casos excepcionais). Inscrição on-line com CV e pelo menos duas cartas de recomendação.",
   "observacao": "Cerca de oito semanas, de meados de maio a meados de julho de 2027; a página convida candidatos indianos e estrangeiros. Resultado em fevereiro.",
   "url": "https://www.icts.res.in/academic/summer-research-program",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "iitk_rise",
@@ -3926,7 +3926,7 @@
   "requisitos": "Ter nacionalidade não indiana e estar matriculado em bacharelado ou mestrado na universidade de origem, com pelo menos um semestre restante depois do estágio. Pede carta de intenção (até 400 palavras), CV, histórico, carta de um professor e inglês.",
   "observacao": "Estágio presencial de 6 a 8 semanas entre maio e julho, com até cerca de 12 vagas; a versão on-line de dezembro não tem bolsa, mas dá preferência na seleção do verão.",
   "url": "https://iitk.ac.in/oir/iitk-rise-internship-programme",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "iit_indore_intercambio",
@@ -3953,7 +3953,7 @@
   "requisitos": "Estar matriculado em graduação ou mestrado numa universidade estrangeira reconhecida e obter carta-convite de um professor do IIT Indore. Pede proposta de pesquisa no modelo do instituto.",
   "observacao": "Estadia de 3 a 6 meses com bolsas limitadas (5 em 2026-27); a tabela de teto de passagem não cita a América do Sul.",
   "url": "https://ir.iiti.ac.in/inbound-opportunities",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "icts_ai_astro",
@@ -3980,7 +3980,7 @@
   "requisitos": "Voltado a doutorandos e pesquisadores em início de carreira; graduandos e mestrandos muito qualificados também são considerados. Python, estatística básica e aprendizado de máquina ajudam muito.",
   "observacao": "Workshop de 12 dias com tutoriais práticos no ICTS, em Bengaluru.",
   "url": "https://www.icts.res.in/program/AIAstro2027",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "icts_bio_computacional",
@@ -4007,7 +4007,7 @@
   "requisitos": "Para pós-graduandos e pesquisadores; graduandos em fase final com base em biologia, física, computação ou estatística e noções de programação também podem se candidatar.",
   "observacao": "Combina treinamento prático e encontro de discussão no ICTS, em Bengaluru.",
   "url": "https://www.icts.res.in/program/MCBS2027",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "iccr_bolsas",
@@ -4036,7 +4036,7 @@
   "requisitos": "Nacionalidade brasileira e inscrição no portal A2A do ICCR; poucas vagas para o Brasil (1 no esquema geral e 2 no de intercâmbio cultural em 2026-27). Exige inglês; avisos antigos citam idade de 18 a 30 anos.",
   "observacao": "É um curso completo na Índia: o aluno recomeçaria a graduação, ou faria mestrado depois de formado. Moradia em alojamento e alimentação ficam por conta do aluno, cobertos em parte pelo HRA. No ciclo 2026-27 houve 1 vaga para brasileiros, de 625 no total.",
   "url": "https://www.cgisaopaulo.gov.in/wn-05-03-2026-03.php",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "knb_indonesia",
@@ -4092,7 +4092,7 @@
   "requisitos": "Ter de 18 a 32 anos (limite de 2026), ensino médio completo, inglês e nacionalidade de país com relações diplomáticas com a Indonésia. Ex-bolsistas Darmasiswa ou KNB não podem concorrer.",
   "observacao": "Programa sem diploma, de seis meses a um ano, numa universidade indonésia; a candidatura passa pela embaixada da Indonésia no país de origem.",
   "url": "https://darmasiswa.kemendikdasmen.go.id/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "brunei_bdgs",
@@ -4120,7 +4120,7 @@
   "requisitos": "Ter menos de 25 anos na graduação (menos de 35 no mestrado) em 1º de julho do ano de início e inglês (IELTS 6,0 ou TOEFL 550). Quem já estudou numa instituição de Brunei não pode concorrer.",
   "observacao": "O Itamaraty divulgou a chamada de 2025-2026 às universidades brasileiras; para UBD e UTB é preciso também se inscrever no portal da universidade.",
   "url": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "insait_surf",
@@ -4147,7 +4147,7 @@
   "requisitos": "Aluno de bacharelado em área STEM de qualquer universidade credenciada, sem restrição de país; média mínima equivalente a 3,5 de 4,0. Presença em Sófia durante todo o projeto.",
   "observacao": "A página oficial diz que não há preferência entre candidatos locais e internacionais. Conferir no início de 2027 a abertura da nova chamada.",
   "url": "https://insait.ai/surf/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "mpiib_isi",
@@ -4174,7 +4174,7 @@
   "requisitos": "Matrícula em universidade e pelo menos quatro semestres concluídos (para quem ainda não tem o bacharelado); bom histórico e bom inglês. Sem restrição de país, com incentivo a candidatos de países de renda baixa e média.",
   "observacao": "O estágio deve ser voluntário: não aceita quem precisa de créditos curriculares. Pede justificativa sobre restrições de acesso ao ensino superior.",
   "url": "https://www.mpiib-berlin.mpg.de/mpiib-isi",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_edusoc_travel",
@@ -4201,7 +4201,7 @@
   "requisitos": "Aluno de bacharelado, mestrado ou doutorado, membro estudante do IEEE, autor de artigo aceito que vai apresentar presencialmente; carta do orientador.",
   "observacao": "Alunos de países em desenvolvimento ganham pontos extras; no máximo dois alunos por instituição por ano. O EDUNINE é realizado na América Latina.",
   "url": "https://ieee-edusociety.org/node/1525",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "rochester_ischolar",
@@ -4228,7 +4228,7 @@
   "requisitos": "Estudar fora dos EUA, em graduação ou mestrado, sem ter iniciado doutorado, e planejar doutorado em química nos EUA.",
   "observacao": "O aluno paga as taxas de visto e SEVIS. Preferência para quem pretende começar o doutorado em 2028.",
   "url": "https://sas.rochester.edu/chm/undergraduate/i-scholar.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "westlake_math_verao",
@@ -4255,7 +4255,7 @@
   "requisitos": "Aberta a estudantes do mundo todo; graduandos a partir do terceiro ano ou mestrandos em Matemática ou área afim.",
   "observacao": "Programa diferente do estágio de pesquisa da Westlake já listado. Informações confirmadas na página oficial da edição 2025; acompanhar science.westlake.edu.cn a partir de março/abril de 2027.",
   "url": "https://science.westlake.edu.cn/en/NEWS/202504/t20250403_53983.shtml",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sfi_ucr",
@@ -4282,7 +4282,7 @@
   "requisitos": "Estar matriculado em graduação e continuar matriculado por pelo menos mais um período depois de agosto de 2027. Pede CV, histórico, duas declarações de pesquisa (uma com proposta de projeto de cerca de uma página) e uma carta de recomendação.",
   "observacao": "A página oficial aceita estudantes matriculados fora dos EUA, desde que possam viajar aos EUA. Diz que só participa quem tem autorização de trabalho nos EUA, mas que o SFI pode patrocinar visto J-1 para os aprovados. Vale confirmar o visto com education@santafe.edu. Habilidade quantitativa e programação contam a favor.",
   "url": "https://www.santafe.edu/engage/learn/programs/undergraduate-complexity-research/applying",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "neuromatch_academy",
@@ -4309,7 +4309,7 @@
   "requisitos": "Ter 18 anos ou mais e cumprir os pré-requisitos de cada curso (Python, álgebra linear, probabilidade). Curso síncrono em tempo integral, cerca de 8 horas por dia, em grupos de cerca de 15 alunos.",
   "observacao": "Liga bem com a linha de neuroestatística. A página diz que o público vai de graduandos avançados a doutorandos. É on-line, então não há custo de viagem. Em 2026 a organização avisou que o financiamento pode acabar no fim de 2027.",
   "url": "https://neuromatch.io/neuroscience",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_sps_travel",
@@ -4336,7 +4336,7 @@
   "requisitos": "Ser membro da SPS, ter artigo aceito no congresso, apresentar presencialmente e enviar carta de referência do orientador. Necessidade financeira é critério; candidatos de países em desenvolvimento têm prioridade.",
   "observacao": "A página não exclui graduandos, mas exige artigo aceito, o que é raro na graduação. Faz sentido para um aluno de IC com trabalho em séries temporais ou sinais de EEG. Não pode ser somado a outro auxílio de viagem da SPS.",
   "url": "https://signalprocessingsociety.org/events/sps-travel-grants",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "jinr_start",
@@ -4355,7 +4355,7 @@
   "valor_max": null,
   "moeda": "",
   "prazo": "",
-  "prazo_texto": "Sessão de verão 2027 marcada para 12 de julho a 27 de novembro; período de inscrição ainda não publicado (em 2026 foi de 1º de fevereiro a 2 de março). Sessão de inverno 2027 (14 de fevereiro a 26 de junho) já em seleção.",
+  "prazo_texto": "Sessão de verão 2027 marcada para 12 de julho a 27 de novembro; período de inscrição ainda não publicado (em 2026 foi de 1º de fevereiro a 3 de março). Sessão de inverno 2027 (14 de fevereiro a 26 de junho) já em seleção, com lista de participantes em 11/12/2026.",
   "situacao": "Aguardando chamada",
   "graduacao": "Depende",
   "prioridade": "Média",
@@ -4363,7 +4363,7 @@
   "requisitos": "Estar no 4º ou 5º ano da graduação, no mestrado ou no 1º ano do doutorado, ter menos de 30 anos e ter formação ligada a um dos temas do plano do JINR.",
   "observacao": "Aberto a estudantes do mundo todo, sem lista de países. Para alunos do lab, só cabe em projetos de computação ou análise de dados. Graduando de curso de 4 anos só entra no último ano. A seleção é feita pelos supervisores dos projetos.",
   "url": "https://start.jinr.ru/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sas_curiosity_cup",
@@ -4390,7 +4390,7 @@
   "requisitos": "Equipe de 2 a 4 estudantes com um professor orientador. Análise feita com software SAS (SAS OnDemand for Academics ou Viya for Learners, que são gratuitos para estudantes).",
   "observacao": "Inscrições abertas desde 01/12/2026. O Brasil aparece no formulário de inscrição e não há taxa. Serve mais como experiência e currículo do que como apoio financeiro. Exige uso de SAS, embora Python e R sejam aceitos no Viya Workbench.",
   "url": "https://www.sas.com/en_us/events/26q4/curiosity-cup.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "purdue_surf",
@@ -4417,7 +4417,7 @@
   "requisitos": "Estar na primeira graduação, em tempo integral, com pelo menos um semestre concluído, média mínima equivalente a 2,8/4,0 e pelo menos mais um semestre a cursar depois do programa. Alunos de fora precisam enviar uma carta de recomendação.",
   "observacao": "Programa presencial de 7/06 a 30/07/2027 em West Lafayette ou Indianápolis, com semana remota antes (31/05 a 04/06). O aluno escolhe projetos da lista do programa e cuida da própria moradia. As inscrições para 2027 já estão abertas.",
   "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/prospectiveSURFApplicants",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "unil_sur",
@@ -4444,12 +4444,12 @@
   "requisitos": "Ter concluído dois anos de bacharelado em biologia, medicina ou área próxima com forte base biológica e estar no terceiro ano durante o programa. Pede inglês muito bom, histórico com tradução juramentada se não estiver em inglês ou francês e duas cartas de recomendação.",
   "observacao": "Programa de 8 semanas (em 2027, de 05/07 a 27/08), com cerca de 15 vagas para alunos do mundo todo. O candidato escolhe dois laboratórios. Não vale crédito acadêmico. Fisioterapia, enfermagem, odontologia e veterinária não são aceitas. O prazo é sempre 15 de novembro.",
   "url": "https://www.unil.ch/fbm/en/home/menuinst/formation/short-continuing-postgraduate-training/sur-programme/application.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "crg_training",
   "sigla": "CRG Research Training",
-  "programa": "CRG Research Training Fellowships 2026/2027 (graduação e mestrado)",
+  "programa": "Estágios de pesquisa para alunos de graduação e mestrado no CRG",
   "instituicao": "Centre for Genomic Regulation (CRG), Barcelona",
   "tipo": "Universidade ou instituto",
   "niveis": [
@@ -4459,19 +4459,19 @@
   "doutorado_direto": "",
   "regiao": "Europa",
   "pais": "Espanha",
-  "valor_texto": "700 EUR brutos por mês por até 4 meses, mais passagem de ida e volta até 1.000 EUR para voos de fora da Europa",
-  "valor_max": 3800,
-  "moeda": "EUR",
+  "valor_texto": "A página atual não informa bolsa nem ajuda de viagem; as bolsas de 700 EUR por mês do ciclo 2026/2027 não aparecem mais",
+  "valor_max": null,
+  "moeda": "",
   "prazo": "",
-  "prazo_texto": "Sem prazo fixo: cada projeto fica aberto até encontrar candidato; o estágio precisa ocorrer dentro do ano letivo 2026/2027",
+  "prazo_texto": "Sem prazo: o CRG recebe pedidos o ano todo, enviados direto ao líder do grupo escolhido; a aceitação depende da vaga no laboratório",
   "situacao": "Fluxo contínuo",
   "graduacao": "Sim",
   "prioridade": "Média",
   "areas": "Genômica, biologia computacional e bioinformática; há projeto de aprendizado de máquina probabilístico",
   "requisitos": "Estar matriculado em graduação ou mestrado e ser aceito por um laboratório do CRG; é preciso um convênio assinado entre a universidade do aluno e o CRG. Aberto a todas as nacionalidades.",
-  "observacao": "São 10 bolsas em projetos diferentes. O aluno escreve direto ao orientador do projeto com carta de motivação, currículo, carta de recomendação e histórico. Alguns projetos pedem nível de mestrado.",
+  "observacao": "O aluno escreve ao líder do grupo com carta de motivação, currículo, carta de recomendação e histórico. É preciso um convênio de estágio (learning agreement) com a universidade de origem. Os programas antigos com bolsa (verão e mestrado internacional) estão listados como oportunidades passadas.",
   "url": "https://www.crg.eu/en/content/training/undergraduates-and-masters",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_ceda_travel",
@@ -4498,7 +4498,7 @@
   "requisitos": "Aluno de graduação ou pós-graduação que vai a evento patrocinado pelo CEDA, com pedido de filiação estudantil ao IEEE, orçamento detalhado e cartas de necessidade financeira do orientador e do chefe do departamento.",
   "observacao": "Têm prioridade alunos com artigo aceito, de países em desenvolvimento, sem auxílio anterior do CEDA e com contrapartida da instituição. São 10 a 15 auxílios por ano. Para DAC, DATE, ICCAD, ESWEEK, MLCAD e AsianHOST, o pedido é feito no programa do próprio congresso.",
   "url": "https://ieee-ceda.org/activities/students/student-travel-grant-program",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_vts_travel",
@@ -4525,7 +4525,7 @@
   "requisitos": "Ser aluno de graduação ou pós, membro da IEEE VTS e primeiro autor de trabalho aceito, com apresentação presencial. Não pode ter recebido o mesmo auxílio nos últimos 18 meses.",
   "observacao": "O VTC2027-Spring acontece em Hamburgo, de 20 a 23/06/2027. Prazos de submissão ainda abertos no site: workshops até 20/12/2026 e trilha Recent Results até 01/02/2027 (aceite em 15/03/2027). A página não cita restrição de país. O auxílio se repete nas edições Spring e Fall do VTC.",
   "url": "https://events.vtsociety.org/vtc2027-spring/authors/student-travel-grants/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "utokyo_utsip_kashiwa",
@@ -4552,7 +4552,7 @@
   "requisitos": "Estar matriculado em graduação numa universidade fora do Japão durante todo o programa e não ter concluído o bacharelado. Participar de todas as aulas, do trabalho de laboratório e dos eventos.",
   "observacao": "Sete semanas, de 21/06 a 06/08/2027. A página How to Apply informa que as inscrições do UTSIP 2027 estão abertas (atualização de 25/11/2026). A página não cita restrição de nacionalidade. Descontada a taxa, sobram cerca de JPY 60.000 da bolsa.",
   "url": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/utsip/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "warwick_stats_sre",
@@ -4579,7 +4579,7 @@
   "requisitos": "Estar pelo menos no terceiro ano de graduação em área quantitativa, com notas altas. Pede carta de motivação e indicação de possíveis orientadores do departamento.",
   "observacao": "Programa presencial de 19/07 a 10/09/2027, com dedicação integral, o que pode coincidir com o semestre letivo da UFU. A página não fala de visto; confirmar com o departamento. Alunos de Warwick usam outro esquema (URSS).",
   "url": "https://warwick.ac.uk/fac/sci/statistics/research/summer_research_experience",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "galway_math_bursaries",
@@ -4606,7 +4606,7 @@
   "requisitos": "Graduandos de qualquer nacionalidade e universidade. Têm preferência os alunos do penúltimo ano.",
   "observacao": "A página não informa o valor da bolsa nem se cobre viagem e moradia; conferir quando a chamada de 2027 sair, em março.",
   "url": "https://cs.universityofgalway.ie/science-engineering/school-of-maths/research/summer-scholarships/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "vbc_summer_school",
@@ -4633,7 +4633,7 @@
   "requisitos": "Graduandos ou mestrandos em início de curso, de qualquer país, com pelo menos dois anos de universidade concluídos em ciências da vida ou área computacional ligada.",
   "observacao": "Estágio de 9 semanas em laboratório, sem taxa de inscrição. Chamada de 2027 aberta desde 17/11/2026. Serve a alunos de Estatística com interesse em bioinformática.",
   "url": "https://training.vbc.ac.at/summer-school/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "psi_start",
@@ -4660,7 +4660,7 @@
   "requisitos": "Graduandos, em geral no penúltimo ano, que pretendem começar pós-graduação em física em 2028 ou depois, com base em mecânica clássica e quântica. Aceita alunos de qualquer país.",
   "observacao": "Escola de duas semanas no Perimeter, de 14 a 25/06/2027; parte dos alunos faz também estágio pago de até 15 semanas, entre 03/05 e 20/08/2027. Inscrição pelo AcademicJobsOnline. Serve a alunos de Matemática ou Física com perfil teórico; pouco ligado a Estatística.",
   "url": "https://perimeterinstitute.ca/psi-start",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ccu_coe_internship",
@@ -4687,7 +4687,7 @@
   "requisitos": "Graduando a partir do 3º ano, mestrando ou doutorando; excluídos portadores de passaporte da China, Hong Kong e Macau e quem já estuda em Taiwan. Pede histórico, carta de recomendação, plano de pesquisa e comprovante de inglês.",
   "observacao": "Reavaliado: a página oficial confirma graduandos estrangeiros sem restrição a Brasil. A bolsa é modesta e o orientador pode ajustá-la. Envio por e-mail (ZIP) para coleng_dia@ccu.edu.tw com o assunto 'Application for 2027 CCU/CoE International Internship'. Tópicos em computação podem servir a quem faz ciência de dados.",
   "url": "https://sites.google.com/view/ccu-coe-internship/application",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "washu_isrip",
@@ -4714,7 +4714,7 @@
   "requisitos": "Graduando em tempo integral numa universidade fora dos EUA, no penúltimo ano do curso, sem cidadania ou residência americana. Pede currículo, carta de intenção, histórico, uma referência e comprovante de inglês.",
   "observacao": "A página oficial ainda mostra apenas o ciclo 2026 e vagas com um grupo pequeno de docentes. Se o padrão se mantiver, o prazo cai em meados de novembro, então a rodada de 2027 pode já ter fechado. Vale acompanhar para 2028 ou escrever para mckelveysummer@wustl.edu.",
   "url": "https://engineering.washu.edu/academics/undergraduate-research/international-student-research-internship-program.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "postech_summer",
@@ -4741,7 +4741,7 @@
   "requisitos": "Estar matriculado na graduação ou no mestrado. Alunos de universidades não parceiras entram pela Concurrent Track e pagam as taxas do programa.",
   "observacao": "Vale verificar com a DRII se a UFU é parceira da POSTECH, o que daria acesso à trilha sem taxas. A página não informa valor de bolsa mensal nem moradia. Sites agregadores chamam o programa de integralmente financiado, mas a página oficial mostra taxas na Concurrent Track.",
   "url": "https://ir.postech.ac.kr/ir/in/summer-program.do",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "romenia_governo",
@@ -4770,7 +4770,7 @@
   "requisitos": "Cidadão de país fora da União Europeia (Brasil não está entre as exclusões), com média mínima equivalente a 7 na escala romena. Inscrição só pela plataforma on-line Study in Romania.",
   "observacao": "É um curso completo no exterior (licenciatura de 3 a 6 anos, também mestrado e doutorado), não um intercâmbio. Licenciatura e mestrado com bolsa são cursados em romeno, com um ano preparatório de língua para quem não fala o idioma. Para formandos, a opção de mestrado pode ser mais interessante. Datas de 2027 estimadas a partir do ciclo anterior.",
   "url": "https://www.icr.ro/pagini/programul-anual-de-burse-oferite-de-romania-prin-ministerul-afacerilor-externe-cetatenilor-straini-pe-baza-hotararii-guvernului-nr-288-1993-privind-scolarizarea-in-romania-a-cetatenilor-din-alte-tari",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_sps_scholarship",
@@ -4797,7 +4797,7 @@
   "requisitos": "Estudante de graduação ou pós em tempo integral em Engenharia Elétrica, Tecnologia da Informação e Comunicação ou Ciência da Computação, com média mínima equivalente a B. Aberto às 10 regiões da IEEE. Renovação anual exige filiação ativa à IEEE e à SPS, progresso acadêmico e experiência em processamento de sinais.",
   "observacao": "Bolsa de estudos em dinheiro, sem viagem. Alunos de Estatística ou Matemática só entram se estiverem em curso de Computação ou Engenharia Elétrica; na UFU serve sobretudo para FACOM e FEELT. Confirmar as datas do ciclo 2027 com sp-scholarship@listserv.ieee.org.",
   "url": "https://signalprocessingsociety.org/community-involvement/sps-scholarship-program",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaust_photonics_camp",
@@ -4824,7 +4824,7 @@
   "requisitos": "Graduandos nos anos finais, recém-formados ou mestrandos de qualquer país, em engenharia elétrica e de computação, física ou áreas afins. Pede média mínima equivalente a 3,5 de 4,0 e bom inglês, com entrevista.",
   "observacao": "Estágio de pesquisa de quatro semanas em julho, diferente do VSRP da KAUST. A página oficial ainda mostra só a edição 2026; acompanhar a abertura da chamada de 2027. Pouco ligado a Estatística.",
   "url": "https://cemse.kaust.edu.sa/photonicscamp",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_qce_travel",
@@ -4851,7 +4851,7 @@
   "requisitos": "Estudante em tempo integral de bacharelado, mestrado ou doutorado em computação, engenharia ou área afim; uma bolsa por instituição. Não é preciso apresentar trabalho, e graduandos e quem vai pela primeira vez têm consideração especial.",
   "observacao": "A bolsa IEEE CS/QTC não tem restrição de país; a bolsa paralela da NSF é só para instituições dos EUA. O pagamento é por reembolso depois do evento, então o aluno precisa adiantar os gastos. Tema distante da Estatística.",
   "url": "https://qce.quantum.ieee.org/2026/student-travel-grants/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gua_awards",
@@ -4878,7 +4878,7 @@
   "requisitos": "Alunos de bacharelado no último ou penúltimo ano, ou formados há até um ano, de universidade de qualquer país. Submete-se um trabalho acadêmico já feito no curso, em inglês, com nota mínima que varia por região.",
   "observacao": "Não há restrição de país nos termos oficiais. Bom destino para um bom TCC ou relatório de IC. Conferir a categoria mais adequada e a nota mínima exigida para a América Latina.",
   "url": "https://undergraduateawards.com/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "imbizo_2027",
@@ -4905,7 +4905,7 @@
   "requisitos": "Escola voltada a quem termina o mestrado ou começa o doutorado, mas aceita graduandos avançados e muito motivados. Pede base quantitativa (cerca de dois anos de curso em área afim) e alguma experiência com programação. Sem restrição de nacionalidade. Quem precisa de ajuda financeira deve pedir no formulário.",
   "observacao": "Três semanas, de 27/08 a 17/09/2027, em Noordhoek (Cidade do Cabo). Liga com a linha de neuroestatística. Financiamento parcial e prioridade a africanos, por isso Média.",
   "url": "https://imbizo.africa/apply",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cnpq_destaque_ic",
@@ -4932,7 +4932,7 @@
   "requisitos": "Ser bolsista de IC do CNPq (PIBIC, PIBITI ou PIBIC-Af) com relatório aprovado e currículo Lattes atualizado. A indicação é feita pela instituição (até 9 bolsistas, um por grande área), não pelo orientador nem pelo aluno.",
   "observacao": "Bom para bolsistas PIBIC/CNPq do Lab MESTRE com IC concluída e bem avaliada. Acompanhar o aviso da PROPP/UFU aos orientadores.",
   "url": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/premios/pict",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "lpi_summer_intern",
@@ -4986,7 +4986,7 @@
   "requisitos": "Apresentar trabalho no ISF e enviar o artigo completo, um comentário sobre a agenda de pesquisa, cotação da passagem e, para estudantes, carta de apoio do orientador. A página fala em estudantes de qualquer país, sem limitar à pós-graduação, mas na prática exige um artigo completo.",
   "observacao": "Prioridade para estudantes da área de previsão e para quem não recebeu o auxílio nos dois anos anteriores. Combina com IC em séries temporais; o aluno precisa de um artigo pronto até fevereiro. A página dá o prazo de 21/02/2027, mas não confirmei se o formulário já está recebendo pedidos.",
   "url": "https://isf.forecasters.org/resources/travel-award/",
-  "verificado_em": "2026-12-01"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "capes_ds_proex",
@@ -5014,7 +5014,7 @@
   "requisitos": "Ser aprovado na seleção de um programa de pós-graduação reconhecido pela CAPES e ter dedicação exclusiva. O aluno não pede a bolsa à CAPES: o programa a atribui pela classificação.",
   "observacao": "Valores da Portaria CAPES 33/2023, ainda vigentes em 2026. Ao se inscrever na seleção, marque que deseja bolsa; o doutorado direto depende de cada programa.",
   "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/prestacao-de-contas/valores-de-bolsas",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cnpq_gm_gd",
@@ -5042,7 +5042,7 @@
   "requisitos": "Ser aluno regular de pós-graduação stricto sensu com dedicação exclusiva. A cota é do programa, que escolhe os bolsistas pela classificação na seleção.",
   "observacao": "Em vários programas (ex.: IME-USP) as bolsas CNPq são atribuídas antes das CAPES, pela ordem de classificação.",
   "url": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/bolsas-e-auxilios/copy_of_modalidades/bolsas-modalidades",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fapemig_papg",
@@ -5070,7 +5070,7 @@
   "requisitos": "Estar matriculado em mestrado ou doutorado recomendado pela CAPES numa instituição de Minas Gerais conveniada ao PAPG (UFU, UFMG, UFLA, UFV e outras). O programa escolhe o bolsista.",
   "observacao": "A bolsa FAPEMIG paga mais que a CAPES/CNPq. Pergunte ao programa quantas cotas FAPEMIG ele tem e como são distribuídas.",
   "url": "https://fapemig.br/auxilios-e-bolsas/valores-de-auxilios-e-bolsas/valores-de-bolsas-no-pais",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fapesp_mestrado_dd",
@@ -5098,7 +5098,7 @@
   "requisitos": "Estar matriculado (ou com matrícula prevista) em pós-graduação de instituição do estado de São Paulo. O pedido é feito com o orientador, com projeto de pesquisa; prioridade para recém-formados com histórico excelente e iniciação científica.",
   "observacao": "Dá para submeter antes de terminar a graduação; o diploma e a matrícula são entregues no aceite. É a bolsa mais alta do país para pós, mas exige achar orientador em SP antes.",
   "url": "https://fapesp.br/bolsas/ms",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cnpq_mai_dai",
@@ -5126,7 +5126,7 @@
   "requisitos": "O aluno não se inscreve no CNPq: precisa entrar num mestrado ou doutorado cujo professor tenha projeto MAI/DAI aprovado com empresa parceira.",
   "observacao": "Vale perguntar aos programas de pós, em 2027, se têm projetos MAI/DAI aprovados com vagas de bolsa.",
   "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufmg_ppgest",
@@ -5154,7 +5154,7 @@
   "requisitos": "Graduação concluída até a matrícula (formandos podem se inscrever). Mestrado: prova de Probabilidade e Inferência. Doutorado: análise de currículo e histórico, carta e arguição; o doutorado aceita quem só tem graduação.",
   "observacao": "35 vagas de mestrado e 22 de doutorado em 2027. Se sobrarem vagas, o colegiado pode abrir nova seleção com inscrições de pelo menos 15 dias; acompanhe o site.",
   "url": "https://www.est.ufmg.br/portal/pos-graduacao-processo-seletivo/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufmg_pgmat",
@@ -5182,7 +5182,7 @@
   "requisitos": "Graduação concluída (formandos podem se inscrever). Seleção por análise de histórico e currículo Lattes; o doutorado aceita candidatos sem mestrado.",
   "observacao": "20 vagas de mestrado e 20 de doutorado para 2027. Novas chamadas ficam abertas por pelo menos 15 dias e saem na página do programa (mat.ufmg.br/posgrad).",
   "url": "https://www.ufmg.br/prpg/wp-content/uploads/2021/08/Matematica-Edital-Regular-2027.pdf",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_ppgmat",
@@ -5209,7 +5209,7 @@
   "requisitos": "Graduação em Matemática ou área afim concluída até a matrícula. No 2º período: análise de histórico, currículo e prova escrita presencial de Álgebra Linear.",
   "observacao": "25 vagas regulares (15 no 1º período e 10 no 2º, mais as que sobrarem). Há Curso de Verão de Álgebra Linear em jan/fev de 2027 que prepara para a seleção. O doutorado em Matemática na UFU é feito pelo PPGMM-MG (multicêntrico, coordenado pela UFMG), cuja seleção 2027/1 foi de 01/10 a 13/11/2026.",
   "url": "https://ppmat.ime.ufu.br/editais/edital-ppgmat-no-102026",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_ppgco",
@@ -5236,7 +5236,7 @@
   "requisitos": "Graduação concluída até a matrícula, em Computação ou área afim. Detalhes no edital de cada semestre.",
   "observacao": "Opção na própria UFU para quem quer seguir em ciência de dados e aprendizado de máquina. O edital 11/2026 tem 29 vagas de mestrado regular, 29 de mestrado especial e 16 de doutorado, nas linhas de Ciência de Dados, Engenharia de Software, Inteligência Artificial e Sistemas de Computação. O colegiado publicou em 2026 resolução com critérios de distribuição de bolsas.",
   "url": "https://comunica.ufu.br/noticias/2026/11/divulgado-edital-para-pos-graduacao-em-ciencia-da-computacao",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufla_ppgeea",
@@ -5263,7 +5263,7 @@
   "requisitos": "Graduação concluída até a matrícula. Inscrição pelo SIGAA da UFLA; critérios no edital de cada ano.",
   "observacao": "Programa em Minas com mestrado e doutorado. Em 2026 houve edital extra só de doutorado em março (20/03 a 09/04/2026).",
   "url": "https://sigaa.ufla.br/sigaa/public/programa/processo_seletivo.jsf?lc=pt_BR&id=1702",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufv_ppestbio",
@@ -5290,7 +5290,7 @@
   "requisitos": "Graduação concluída até a matrícula. Seleção por análise de currículo e histórico, conforme edital.",
   "observacao": "O projeto pedagógico de 2025 cita 18 bolsas de mestrado e 19 de doutorado no programa. Vagas dependem de bolsas e de orientadores.",
   "url": "https://ppestbio.ufv.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "imeusp_estatistica",
@@ -5318,7 +5318,7 @@
   "requisitos": "Graduação concluída. Cerca de 20 vagas por nível; o doutorado direto pede boa base em matemática e estatística. Carta de recomendação; não é preciso indicar orientador.",
   "observacao": "Bolsas CNPq e CAPES são pedidas na inscrição e seguem a classificação. Bolsa FAPESP exige projeto com o futuro orientador.",
   "url": "https://www.ime.usp.br/pos-estatistica/ingresso/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pipges_ufscar_icmc",
@@ -5346,7 +5346,7 @@
   "requisitos": "Graduação concluída. Formulários separados para mestrado, doutorado e doutorado direto (este para quem não tem mestrado).",
   "observacao": "Há listas de espera com 1ª e 2ª chamadas. Orientadores são atribuídos pela coordenação (previsão 16/01/2027).",
   "url": "https://icmc.usp.br/pos-graduacao/pipges/ingresso",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "unicamp_estatistica",
@@ -5373,7 +5373,7 @@
   "requisitos": "Graduação em qualquer área. Seleção por currículo e cartas de recomendação.",
   "observacao": "Aprovados são classificados em: aceitos com bolsa, aceitos sem bolsa e aceitos em lista de espera para bolsa.",
   "url": "https://www.ime.unicamp.br/pos-graduacao/estatistica/admissao",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "esalq_estatistica",
@@ -5401,7 +5401,7 @@
   "requisitos": "Graduação concluída para o doutorado direto. Seleção por defesa de projeto de pesquisa, entrevista e análise do Lattes.",
   "observacao": "O programa (PPGEEA, nota 5 na CAPES) oferece mestrado, doutorado e doutorado direto. Confirme no site se há seleção para o 2º semestre.",
   "url": "https://www.esalq.usp.br/pg/programas/estatistica/ps/inscricao",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufrj_ppge",
@@ -5428,7 +5428,7 @@
   "requisitos": "Graduação concluída. Em 2026/1 eram 20 vagas de mestrado e 10 de doutorado; seleção em etapas (documentos, avaliação e entrevista).",
   "observacao": "Em 2027 há também turma Minter UFRJ/UFJF de mestrado (10 vagas), voltada à UFJF.",
   "url": "https://ppge.im.ufrj.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "unb_ppgest",
@@ -5455,7 +5455,7 @@
   "requisitos": "Graduação concluída. Em 2026/1 eram 15 vagas (12 ampla concorrência, 3 para pessoas negras, mais vagas adicionais).",
   "observacao": "O programa publica critérios próprios de concessão de bolsas de mestrado no site.",
   "url": "https://pgest.unb.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufpe_ppge",
@@ -5482,7 +5482,7 @@
   "requisitos": "Graduação concluída. Inscrição online pelo SIGAA; edital no Boletim Oficial da UFPE.",
   "observacao": "Programa nota 5 na CAPES com duas entradas por ano, o que dá uma segunda chance a quem se forma no meio do ano.",
   "url": "https://pgest-ufpe.org/processo-seletivo",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufrn_ppgmae",
@@ -5509,7 +5509,7 @@
   "requisitos": "Graduação concluída; seleção com prova escrita (Edital 01/2026).",
   "observacao": "Contato: contato@ppgmae.ufrn.br.",
   "url": "https://posgraduacao.ufrn.br/ppgmae",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufrgs_ppgest",
@@ -5536,7 +5536,7 @@
   "requisitos": "Graduação concluída. Sem prova escrita: análise de histórico e currículo, carta de recomendação e entrevista. Taxa de R$ 60 (com pedido de isenção).",
   "observacao": "30% das vagas são de ações afirmativas. Aulas a partir de março de 2027.",
   "url": "https://www.ufrgs.br/ppgest/processo-seletivo/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "impa_mestrado",
@@ -5564,7 +5564,7 @@
   "requisitos": "Histórico escolar (pode estar em curso), carta de intenções, lista de livros de matemática estudados e duas cartas de recomendação. Na inscrição marca-se interesse em bolsa.",
   "observacao": "O mestrado do IMPA é pensado para acesso rápido ao doutorado. Quem fez PICME ou o Verão do IMPA tem boa base para a candidatura.",
   "url": "https://impa.br/ensino/programas-de-formacao/como-ingressar/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fgv_emap_mestrado",
@@ -5591,7 +5591,7 @@
   "requisitos": "Graduação em Matemática, Estatística, Computação, Engenharia, Física, Economia ou áreas afins. Análise curricular eliminatória e proposta de pesquisa opcional.",
   "observacao": "A bolsa é renovada a cada semestre pelo desempenho e exige dedicação integral. A EMAp também tem doutorado, e os créditos do mestrado podem ser aproveitados.",
   "url": "https://mestrado-doutorado.fgv.br/curso/mestrado-academico/rio-de-janeiro/matematica-aplicada-e-ciencia-de-dados",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "lncc_modelagem",
@@ -5618,7 +5618,7 @@
   "requisitos": "Graduação em Matemática, Física, Computação, Engenharias, Economia ou áreas afins (pode entregar declaração de previsão de conclusão). Análise de documentos e prova oral.",
   "observacao": "12 vagas de mestrado no último edital; matrícula em janeiro ou março de 2027.",
   "url": "https://posgrad.lncc.br/pt-br/processo-de-selecao",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "inpe_cap",
@@ -5645,7 +5645,7 @@
   "requisitos": "Graduação concluída. Inscrição online; o doutorado exige mestrado.",
   "observacao": "O CAP recebe cota de bolsas CAPES e CNPq distribuída aos alunos matriculados. Contato: pgcap@inpe.br.",
   "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/inscricoes",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "uniposrio_cbpf",
@@ -5672,7 +5672,7 @@
   "requisitos": "Graduação em Física, Engenharias ou áreas afins. Uma única inscrição; o candidato escolhe em quais instituições quer ser entrevistado.",
   "observacao": "Interessa a quem vem da Matemática e quer física-matemática ou métodos computacionais.",
   "url": "https://uniposrio-fisica.cbpf.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "chevening",
@@ -5699,7 +5699,7 @@
   "requisitos": "Pelo menos 2.800 horas (cerca de 2 anos) de experiência de trabalho depois de concluir a graduação; estágio e trabalho voluntário contam. Candidatura a três mestrados no Reino Unido.",
   "observacao": "Não serve para quem acabou de se formar; vale para ex-alunos com dois anos de trabalho. Há também a parceria Chevening-Lemann para brasileiros.",
   "url": "https://www.chevening.org/scholarship/brazil/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "daad_epos",
@@ -5726,7 +5726,7 @@
   "requisitos": "Pelo menos dois anos de experiência profissional na área do curso depois da graduação, e diploma com no máximo seis anos no início do curso.",
   "observacao": "A inscrição é feita direto na universidade alemã, não no DAAD. Poucos cursos são de estatística ou dados; vale olhar a lista.",
   "url": "https://www.daad-brasil.org/epos",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "holland_scholarship",
@@ -5753,7 +5753,7 @@
   "requisitos": "Ser de fora do Espaço Econômico Europeu, ser admitido em mestrado integral numa instituição participante e não ter diploma holandês.",
   "observacao": "Bolsa parcial; combina bem com outra fonte de recursos. A lista de universidades participantes muda todo ano.",
   "url": "https://www.studyinnl.org/finances/nl-scholarship",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "si_global_professionals",
@@ -5780,7 +5780,7 @@
   "requisitos": "Pelo menos 3.000 horas de trabalho e experiência de liderança antes de fevereiro de 2027.",
   "observacao": "Brasil está entre os 34 países elegíveis. Em 2026 o Brasil teve 110 candidaturas e 6 bolsas.",
   "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "invest_your_talent_italy",
@@ -5807,7 +5807,7 @@
   "requisitos": "Brasileiro residente no Brasil, já formado no dia do fechamento (formando não pode), nascido a partir de 1/1/2000 (regra de 2026) e inglês B2.",
   "observacao": "É preciso fazer antes a pré-admissão num dos cursos do programa. Bolsa renovável no segundo ano.",
   "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "maeci_italia",
@@ -5835,7 +5835,7 @@
   "requisitos": "Inscrição exclusiva pelo portal Study in Italy; os países elegíveis são definidos a cada edital.",
   "observacao": "Quem estiver interessado deve acompanhar studyinitaly.esteri.it no começo de 2027.",
   "url": "https://www.esteri.it/it/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fundacion_carolina",
@@ -5862,7 +5862,7 @@
   "requisitos": "Ser de país latino-americano ou da Comunidade Ibero-americana e ter currículo acadêmico ou profissional destacado; muitos programas pedem experiência.",
   "observacao": "Inscrição on-line no portal da fundação, sem envio de papel. A Embaixada da Espanha em Brasília divulga a chamada.",
   "url": "https://www.fundacioncarolina.es/formacion/postgrado/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "oea_bolsas_academicas",
@@ -5890,7 +5890,7 @@
   "requisitos": "Cidadão ou residente permanente de país membro, com graduação concluída na data da candidatura e admissão em curso de outro país membro; compromisso de voltar e ficar 24 meses no Brasil.",
   "observacao": "A candidatura passa pelo órgão de ligação nacional (ONE) do Brasil. Destinos: países membros da OEA (EUA, Canadá, América Latina).",
   "url": "https://www.oas.org/en/scholarships/Academic_Program_OAS_2026.asp",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gks_pos",
@@ -5918,7 +5918,7 @@
   "requisitos": "Menos de 40 anos, média de pelo menos 80% (ou top 20%) na graduação; formandos que concluem até julho podem se inscrever.",
   "observacao": "Em 2026 o Brasil tinha 9 vagas pela embaixada e 6 pela via da universidade. A embaixada em Brasília costuma fixar prazo antes do nacional.",
   "url": "https://www.studyinkorea.go.kr/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaist_pos_internacional",
@@ -5946,7 +5946,7 @@
   "requisitos": "Estrangeiro com graduação concluída até o ingresso; marcar a opção KAIST Scholarship na inscrição.",
   "observacao": "Há mestrado-doutorado integrado para quem tem só a graduação. Os melhores admitidos são indicados para a KGPS sem inscrição separada.",
   "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "mbzuai_pos",
@@ -5974,7 +5974,7 @@
   "requisitos": "Graduação em área de exatas ou computação com bom desempenho; o mestrado aplicado (MAAI) não tem bolsa.",
   "observacao": "A bolsa vem com a admissão. Prazo em 10 dias.",
   "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "schwarzman_scholars",
@@ -6001,7 +6001,7 @@
   "requisitos": "Graduação concluída até 1º de agosto do ano de ingresso, idade entre 18 e 28 anos e inglês comprovado.",
   "observacao": "Seleção forte em liderança; mestrado de 1 ano em Pequim, em inglês.",
   "url": "https://www.schwarzmanscholars.org/admissions/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "clarendon_oxford",
@@ -6029,7 +6029,7 @@
   "requisitos": "Candidatura ao mestrado ou DPhil dentro do prazo de financiamento do curso; não há formulário separado.",
   "observacao": "A seleção é automática a partir da candidatura ao curso. Confira o prazo de cada curso no site de Oxford.",
   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gates_cambridge",
@@ -6057,7 +6057,7 @@
   "requisitos": "Cidadão de fora do Reino Unido; marcar a bolsa na candidatura ao curso em Cambridge, com texto e cartas.",
   "observacao": "Resultado da pré-seleção até 08/03/2027 e ofertas no início de abril.",
   "url": "https://www.gatescambridge.org/apply/timeline/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "knight_hennessy",
@@ -6085,7 +6085,7 @@
   "requisitos": "Primeira graduação concluída a partir de janeiro de 2020 (regra da turma de 2027); candidatura separada à pós de Stanford.",
   "observacao": "Sem restrição de nacionalidade ou área. Muito concorrida.",
   "url": "https://knight-hennessy.stanford.edu/admission/eligibility",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "lemann_fellowship",
@@ -6112,7 +6112,7 @@
   "requisitos": "Ser do Brasil, ser admitido no mestrado em tempo integral e mostrar plano de impacto social no Brasil.",
   "observacao": "A Fundação Lemann não recebe inscrições; cada universidade parceira seleciona. No MIT a bolsa sai pelos departamentos.",
   "url": "https://scholarships.harvard.edu/?p=710",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "paris_saclay_mestrado",
@@ -6139,7 +6139,7 @@
   "requisitos": "Estrangeiro, menos de 30 anos, primeira matrícula na França e admissão num mestrado de Paris-Saclay.",
   "observacao": "O coordenador do mestrado indica o candidato, que então recebe o formulário. Não acumula com Eiffel nem Erasmus Mundus.",
   "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "epfl_excellence_master",
@@ -6166,7 +6166,7 @@
   "requisitos": "Candidatura ao mestrado da EPFL marcando a bolsa; não pode já ter mestrado.",
   "observacao": "Prazo em 10 dias. Para renovar, 50 ECTS e média 5,0/6 no primeiro ano.",
   "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "science_at_leuven",
@@ -6193,7 +6193,7 @@
   "requisitos": "Graduação fora da Bélgica com notas excelentes, sem mestrado ou doutorado e sem passagem anterior pela KU Leuven; duas cartas de recomendação.",
   "observacao": "Só entra quem for admitido no mestrado. Ordenação principalmente pelas notas.",
   "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bocconi_merit",
@@ -6220,7 +6220,7 @@
   "requisitos": "Candidatura ao primeiro ano de um MSc; seleção pelo histórico acadêmico, sem formulário separado.",
   "observacao": "Concorrer nas primeiras rodadas aumenta a chance. Há também prêmios específicos para IA e para mulheres.",
   "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bse_data_science",
@@ -6247,7 +6247,7 @@
   "requisitos": "Histórico acadêmico excelente; avaliação automática na candidatura.",
   "observacao": "Cerca de 24% de cada turma recebe algum financiamento. Quem pretende doutorado deve dizer isso na carta.",
   "url": "https://bse.eu/masters-degrees/admissions",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "uva_merit_scholarship",
@@ -6274,7 +6274,7 @@
   "requisitos": "Fora da UE/EEE/Suíça, entre os 10% melhores da turma, graduação concluída há no máximo 3 anos.",
   "observacao": "Marcar a bolsa no formulário do mestrado. Em alguns cursos há só uma bolsa por ano.",
   "url": "https://www.uva.nl/en/masters/masters-programmes/computational-science/scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "tudelft_van_effen",
@@ -6301,7 +6301,7 @@
   "requisitos": "Admissão num MSc regular de 2 anos, cerca de 10% melhores da turma; documentos junto com a candidatura ao mestrado.",
   "observacao": "Pelo menos 16 bolsas por ano, duas por faculdade.",
   "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "uppsala_global",
@@ -6328,7 +6328,7 @@
   "requisitos": "Cidadão de fora da UE/EEE/Suíça; o mestrado precisa ser a primeira opção na inscrição.",
   "observacao": "Taxa de inscrição de SEK 900 no universityadmissions.se.",
   "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "copenhagen_danish_gov",
@@ -6355,7 +6355,7 @@
   "requisitos": "Cidadão de fora da UE/EEE/Suíça admitido num mestrado; as faculdades usam nota alta da graduação como critério.",
   "observacao": "Não há formulário separado; os admitidos são considerados automaticamente.",
   "url": "https://www.ku.dk/studies/masters/science-scholarships",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "aalto_excellence",
@@ -6374,15 +6374,15 @@
   "valor_max": null,
   "moeda": "EUR",
   "prazo": "2027-01-05",
-  "prazo_texto": "07/12/2026 a 05/01/2027 (pedido da bolsa no próprio formulário do mestrado)",
-  "situacao": "Aguardando chamada",
+  "prazo_texto": "07/12/2026 a 05/01/2027, 23h59 (horário da Finlândia); documentos até 12/01/2027 (pedido da bolsa no próprio formulário do mestrado)",
+  "situacao": "Aberta",
   "graduacao": "Sim",
   "prioridade": "Média",
   "areas": "Mestrados da Aalto (matemática e pesquisa operacional, computação, ciência de dados)",
   "requisitos": "Candidato de fora da UE/EEE que paga anuidade; seleção por mérito.",
-  "observacao": "Inscrições abrem em 07/12/2026. É preciso comprovar recursos para viver (cerca de € 9.600 no primeiro ano).",
+  "observacao": "Inscrições abertas desde 07/12/2026 pelo Studyinfo.fi, com até duas opções de curso. É preciso comprovar recursos para viver (cerca de € 9.600 no primeiro ano).",
   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "oist_phd",
@@ -6409,7 +6409,7 @@
   "requisitos": "Graduação ou mestrado concluídos até a data de ingresso. Não há restrição de nacionalidade; ensino em inglês.",
   "observacao": "Doutorado de 5 anos em inglês, sem departamentos. Entrevistas on-line entre janeiro e fevereiro; ingresso em maio, setembro ou janeiro. Taxa de inscrição de ¥ 5.000.",
   "url": "https://www.oist.jp/admissions/phd-program/apply-phd",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ista_phd",
@@ -6436,7 +6436,7 @@
   "requisitos": "Graduação ou mestrado em área afim. Documentos em inglês e cartas de recomendação.",
   "observacao": "Primeiro ano com rodízios em grupos de pesquisa antes de escolher orientador. Nem todo professor aceita alunos em todo ciclo; veja a lista no portal.",
   "url": "https://phd.ista.ac.at/phd-application-admission/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "kaust_phd",
@@ -6463,7 +6463,7 @@
   "requisitos": "Graduação concluída até o início do curso para o caminho MS/Ph.D. (5,5 a 6 anos). Nem todos os programas oferecem esse caminho.",
   "observacao": "Quem tem só graduação entra no MS/Ph.D. e recebe a bolsa de mestrado (US$ 20 mil por ano) até passar ao doutorado. Há programa de doutorado em Estatística.",
   "url": "https://admissions.kaust.edu.sa/study/ms-phd-degree",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "hkpfs",
@@ -6490,7 +6490,7 @@
   "requisitos": "Candidatar-se como novo aluno de doutorado em tempo integral em uma das oito universidades de Hong Kong. Aberto a qualquer nacionalidade.",
   "observacao": "Primeiro se obtém o número HKPFS no portal do RGC e depois se faz a inscrição na universidade (HKU, CUHK, HKUST e outras). Até dois programas.",
   "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "max_planck_fast_track",
@@ -6518,7 +6518,7 @@
   "requisitos": "Graduação com desempenho excelente. Só algumas IMPRS oferecem o fast track; as Max Planck Schools têm trilhas direta (5 anos) e rápida (4 anos).",
   "observacao": "Não há inscrição central: o aluno se candidata a cada IMPRS ou Max Planck School. A Max Planck School of Biomedical AI e a de Cognition são as mais próximas de estatística e ciência de dados.",
   "url": "https://www.mpg.de/en/bachelors",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "swiss_excellence_doutorado",
@@ -6545,7 +6545,7 @@
   "requisitos": "Mestrado concluído até 31/07/2027, nascimento após 31/12/1991 e carta de apoio de um orientador na Suíça.",
   "observacao": "Inscrição pela swissnex Brasil (bolsas.brasil@swissnex.org). Para o Brasil há as modalidades Research Fellowship (até 12 meses) e PhD.",
   "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "daad_doutorado_alemanha",
@@ -6572,7 +6572,7 @@
   "requisitos": "Em regra, mestrado; em casos excepcionais aceita graduação. Diploma com até 6 anos e não morar na Alemanha há mais de 15 meses.",
   "observacao": "O DAAD também tem as modalidades cotutela e sanduíche. Resultado em março; é preciso contato prévio com orientador ou programa na Alemanha.",
   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=&origin=48&subjectGrps=&daad=&intention=&q=&page=2&detail=57135739",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "msca_doctoral_networks",
@@ -6599,7 +6599,7 @@
   "requisitos": "Qualquer nacionalidade, sem doutorado e sem ter morado ou trabalhado no país da instituição por mais de 12 meses nos 36 meses anteriores.",
   "observacao": "A exigência de mestrado depende do país e da universidade; algumas vagas aceitam graduação. Procure por 'MSCA Doctoral Network' na EURAXESS.",
   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eua_doutorado_estatistica",
@@ -6626,7 +6626,7 @@
   "requisitos": "Graduação com boa base em cálculo, álgebra linear e probabilidade; TOEFL ou IELTS e cartas de recomendação. O GRE é opcional em muitos programas.",
   "observacao": "Não é uma bolsa única: o financiamento vem do próprio departamento ao admitir o aluno. Muitos programas aceitam bacharéis direto (ex.: Stanford). A lista de programas está no diretório da ASA (amstat.org/education/statistics-and-biostatistics-degree-data). A inscrição costuma ter taxa (cerca de US$ 90 a 135), às vezes com isenção.",
   "url": "https://statistics.stanford.edu/admissions/statistics-phd-admissions/phd-admissions-frequently-asked-questions",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "statml_cdt",
@@ -6651,9 +6651,9 @@
   "prioridade": "Alta",
   "areas": "Estatística, aprendizado de máquina estatístico",
   "requisitos": "Graduação com nota de primeira classe ou equivalente em matemática, estatística, física, computação ou engenharia. Os candidatos mais fortes costumam ter mestrado ou experiência de pesquisa.",
-  "observacao": "Doutorado de 4 anos. A maioria das vagas é para quem tem status 'Home'; há um número limitado de bolsas para estrangeiros.",
+  "observacao": "Doutorado de 4 anos. A maioria das vagas é para quem tem status 'Home'; há um número limitado de bolsas para estrangeiros. Em 2027, pelo programa TechFirst, alunos 'Home' devem receber cerca de £ 30.000 por ano.",
   "url": "https://statml.io/apply/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "cgrs_doutorado_canada",
@@ -6680,7 +6680,7 @@
   "requisitos": "Estrangeiros precisam estar matriculados em doutorado numa universidade canadense e ser indicados por ela. Até 15% das bolsas de cada agência vão para estrangeiros.",
   "observacao": "Substituiu a Vanier, que não recebe mais inscrições. Serve como complemento depois de admitido; não para quem ainda está no Brasil.",
   "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "eth_doutorado",
@@ -6707,7 +6707,7 @@
   "requisitos": "Doutorado regular exige mestrado. O Direct Doctorate aceita graduação com desempenho excelente, pela inscrição de mestrado e com orientador que aceite por escrito.",
   "observacao": "Direct Doctorate existe em alguns departamentos (ex.: computação e engenharia elétrica). Cerca de 2 anos de mestrado e 4 de pesquisa.",
   "url": "https://ethz.ch/en/doctorate.html",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "epfl_doutorado",
@@ -6734,7 +6734,7 @@
   "requisitos": "EDIC aceita graduação de 4 ou 5 anos ou mestrado. EDMA exige mestrado e aceita, em caráter excepcional, graduação de 4 anos com notas excelentes.",
   "observacao": "A rodada de abril do EDIC é menor e voltada sobretudo a candidatos locais; a principal é a de 1º de dezembro.",
   "url": "https://www.epfl.ch/education/admission/admission-2/phd-admission-criteria-and-application/application-deadlines/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "impa_doutorado",
@@ -6761,7 +6761,7 @@
   "requisitos": "Histórico da graduação (parcial, se ainda cursando), duas indicações de professores, carta de planos e lista de livros de matemática lidos.",
   "observacao": "Ingressos em março e agosto. Alunos fortes vindos da graduação, em geral com Verão do IMPA ou iniciação científica, podem ser aceitos no doutorado.",
   "url": "https://impa.br/mestrado-e-doutorado/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "lacaixa_inphinit",
@@ -6788,7 +6788,7 @@
   "requisitos": "Qualquer nacionalidade; doutorado em área STEM; até 4 anos de experiência em pesquisa; não ter morado ou trabalhado na Espanha ou em Portugal por mais de 12 meses nos últimos 3 anos; na contratação, ter estudos que deem acesso ao doutorado no país de destino; certificado de inglês.",
   "observacao": "Doutorado em centros de pesquisa da Espanha ou de Portugal. Inscrição em inglês, com três cartas de recomendação.",
   "url": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ellis_phd",
@@ -6815,7 +6815,7 @@
   "requisitos": "Qualquer nacionalidade; graduação no mínimo (aceitar só graduação depende da instituição de cada orientador). Carta de motivação, currículo, históricos e 2 ou 3 cartas de recomendação. A contratação final segue as regras locais.",
   "observacao": "Coorientação em dois países europeus e intercâmbio de 6 meses. A ELLIS não contrata nem paga alunos; o orientador escolhido é quem financia.",
   "url": "https://ellis.eu/research/phd-postdoc/guidelines-phd-central-recruiting",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "weizmann_feinberg",
@@ -6843,7 +6843,7 @@
   "requisitos": "Mestrado: graduação em matemática, computação ou área afim. Doutorado: mestrado com tese (ou MD) e orientador combinado antes da inscrição.",
   "observacao": "Quem vai bem no 1º ano do mestrado pode passar direto ao doutorado (trilha interna). Ensino em inglês.",
   "url": "https://www.weizmann.ac.il/wsos/admissions/how-apply-0",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "bms_berlin",
@@ -6871,7 +6871,7 @@
   "requisitos": "Graduação concluída até o meio de 2027 e inglês comprovado (TOEFL 95, IELTS 7,0 ou equivalente). Alguns diplomas estrangeiros exigem um ano a mais de estudo.",
   "observacao": "A fase I tem disciplinas de nível de mestrado e leva ao doutorado. Sem taxa de inscrição e sem exigência de alemão.",
   "url": "https://www.math-berlin.de/academics/application",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "fct_doutoramento",
@@ -6898,7 +6898,7 @@
   "requisitos": "Inscrição ou aceite num doutorado em Portugal. Muitas universidades aceitam licenciatura com currículo relevante; exige reconhecimento do diploma.",
   "observacao": "Em 2026 foram 1.000 bolsas na linha geral e 600 em ambiente não acadêmico; brasileiros foram o maior grupo de estrangeiros selecionados.",
   "url": "https://www.fct.pt/financiamento/bolsas-de-investigacao-para-doutoramento/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "gatsby_ucl_phd",
@@ -6925,7 +6925,7 @@
   "requisitos": "Graduação forte em área quantitativa e requisitos gerais de admissão da UCL. Até 6 alunos por ano.",
   "observacao": "Doutorado de 4 anos com formação nas duas áreas; há também programa conjunto com o Sainsbury Wellcome Centre. Liga-se à linha de neuroestatística do Lab MESTRE.",
   "url": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/gatsby-unit-phd-programme",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "sinica_tigp_phd",
@@ -6944,7 +6944,7 @@
   "valor_max": 40000,
   "moeda": "TWD",
   "prazo": "2027-02-01",
-  "prazo_texto": "01/02/2027 (ingresso no outono de 2027), segundo o padrão dos anos anteriores",
+  "prazo_texto": "01/02/2027 (ingresso no outono de 2027); inscrição on-line aberta desde 01/11/2026",
   "situacao": "Aberta",
   "graduacao": "Sim",
   "prioridade": "Média",
@@ -6952,7 +6952,7 @@
   "requisitos": "Graduação e/ou mestrado em ciências ou áreas afins. Só se pode concorrer a um programa TIGP.",
   "observacao": "Inscrição on-line abre em novembro; depois da pré-seleção, enviam-se históricos e notas de idioma pelo correio.",
   "url": "https://tigp.sinica.edu.tw/posts/142215",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "pet_estatistica_ufu",
@@ -6979,7 +6979,7 @@
   "requisitos": "Estar do 2º ao 6º período de Ciência de Dados e Estatística, com pelo menos 240 horas de componentes obrigatórios. Ao entrar, não pode ter outra bolsa acadêmica (auxílios assistenciais, como alimentação e transporte, são permitidos).",
   "observacao": "A seleção de 2026 abriu 4 vagas com bolsa (2 de ampla concorrência, 1 para PPI e 1 para PcD), com análise de currículo, entrevista e apresentação oral. O resultado vale por 6 meses e quem entra como não bolsista tem prioridade nas substituições. Novos editais saem na página de editais do IME.",
   "url": "https://ime.ufu.br/editais/2026-10-edital-de-selecao-de-estudantes-para-ingresso-no-pet-estatistica",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufu_monitoria",
@@ -7006,7 +7006,7 @@
   "requisitos": "Ter sido aprovado na disciplina em que vai atuar, ou cumprir o edital da DACIN no caso de monitoria para estudantes com deficiência. É preciso ter conta corrente em nome próprio.",
   "observacao": "Cada coordenação escolhe as disciplinas e faz a própria seleção, em geral com 1 bolsa por turma. Em 2026/2 as atividades foram de 01/10 a 19/12/2026. Alguns editais pagam proporcionalmente aos dias de atividade. O certificado sai depois que o professor aprova o relatório final.",
   "url": "https://prograd.ufu.br/monitorias",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "icmc_verao",
@@ -7033,7 +7033,7 @@
   "requisitos": "Ser aluno do fim da graduação ou da pós e se matricular em um dos dois cursos principais (Cálculo Avançado ou Funções de uma Variável Complexa). O auxílio é seletivo, pelo histórico, e exige frequência mínima e um pôster no Workshop de Verão.",
   "observacao": "Inscrição gratuita, com 100 vagas por ordem de inscrição; as inscrições abriram em 08/10/2026. Quem faz só minicursos não recebe auxílio. O auxílio é pago na última semana do programa.",
   "url": "https://verao.icmc.usp.br/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ipea_pipa",
@@ -7060,7 +7060,7 @@
   "requisitos": "Na modalidade iniciante, estar matriculado em curso de graduação. Cada chamada define o perfil do projeto (formação, R ou Python, temas).",
   "observacao": "Inscrição pelo SISBOLSAS (bolsas.ipea.gov.br), escolhendo o projeto. Entre outubro e novembro de 2026 saíram as chamadas 033 a 038/2026, todas já fechadas. Confira em cada edital a modalidade oferecida e se a atividade é presencial (Brasília ou Rio) ou remota.",
   "url": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ibge_estagio",
@@ -7114,7 +7114,7 @@
   "requisitos": "Ter de 18 a 25 anos, estar na graduação com pelo menos um semestre a cursar depois da volta, inglês fluente, bom rendimento e perfil de liderança. A preferência é para quem tem pouca ou nenhuma experiência no exterior.",
   "observacao": "O consulado convida a universidade, que indica candidatos para uma seleção nacional; no SUSI de inverno de 2026 foram 5 vagas para o Brasil todo. Pergunte à DRI da UFU se a universidade recebeu convite.",
   "url": "https://exchanges.state.gov/non-us/program/study-us-institutes-student-leaders",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "lse_trajetorias",
@@ -7141,7 +7141,7 @@
   "requisitos": "Brasileiros admitidos em mestrado taught de 9 a 12 meses da LSE (ou no MPA). Pede-se oferta incondicional da LSE antes do prazo do programa.",
   "observacao": "Pelo menos 25 bolsistas por ano. Parte do apoio é empréstimo, não bolsa, e algumas bolsas de parceiros valem só para residentes ou servidores de certos estados. LSE tem MSc em Statistics e em Data Science.",
   "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/instituto-trajetorias-graduate-funding-programme",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufg_ppgmat",
@@ -7168,7 +7168,7 @@
   "requisitos": "Graduação em Matemática ou área afim (Estatística conta como afim); concluintes podem concorrer se comprovarem a conclusão até a matrícula. Sem taxa de inscrição.",
   "observacao": "Programa nota 5 na CAPES, com linha de Probabilidade. Também tem doutorado em edital separado. Fica perto de Uberlândia.",
   "url": "https://posgraduacao.ime.ufg.br/n/204398-processo-seletivo-ppgmat-2027-1",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ufam_ppgm",
@@ -7195,7 +7195,7 @@
   "requisitos": "Graduados em Matemática, Estatística ou áreas afins. 30 vagas regulares (4 na área de Estatística) e 6 suplementares (2 em Estatística).",
   "observacao": "Uma das poucas opções de mestrado com área de concentração em Estatística no Norte. Acompanhar o próximo edital, que costuma sair no meio do ano.",
   "url": "http://posmatematica.ufam.edu.br",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
  },
  {
   "id": "ieee_embs_travel",
@@ -7222,6 +7222,117 @@
   "requisitos": "Membro estudante da EMBS com artigo aceito no EMBC, apresentação presencial, carta de motivação e carta de recomendação.",
   "observacao": "Exige filiação ao IEEE e à EMBS (anuidade de estudante). Útil para quem trabalha com sinais de EEG ou dados biomédicos.",
   "url": "https://www.embs.org/student-travel-grants/",
-  "verificado_em": "2026-12-06"
+  "verificado_em": "2026-12-07"
+ },
+ {
+  "id": "imeusp_matematica",
+  "sigla": "IME-USP Matemática",
+  "programa": "Programa de Pós-Graduação em Matemática, mestrado, doutorado e doutorado direto",
+  "instituicao": "Universidade de São Paulo (USP), Instituto de Matemática e Estatística (IME)",
+  "tipo": "Universidade ou instituto",
+  "niveis": [
+   "Mestrado",
+   "Doutorado"
+  ],
+  "finalidade": "Bolsa de mestrado e doutorado",
+  "doutorado_direto": "Sim",
+  "regiao": "Brasil",
+  "pais": "Brasil",
+  "valor_texto": "Bolsas de mestrado, doutorado e doutorado direto conforme as cotas das agências (CAPES, CNPq, FAPESP); a aprovação não garante bolsa e há repescagem durante o semestre",
+  "valor_max": null,
+  "moeda": "BRL",
+  "prazo": "2027-05-31",
+  "prazo_texto": "Inscrições em dois períodos fixos por ano: 15/04 a 31/05 (ingresso no 2º semestre) e 15/09 a 31/10 (ingresso no 1º semestre do ano seguinte). Próxima janela: 15/04 a 31/05/2027",
+  "situacao": "Aguardando chamada",
+  "graduacao": "Sim",
+  "prioridade": "Muito alta",
+  "areas": "Matemática pura e aplicada",
+  "requisitos": "Graduação concluída antes do início das aulas. Seleção por análise de histórico, currículo, carta de apresentação e duas cartas de recomendação; indicar um possível orientador conta pontos.",
+  "observacao": "Até 25 vagas de mestrado e 25 de doutorado por semestre (4 reservadas para PPI e PCD). Candidatos de mestrado com desempenho excepcional podem ser indicados ao doutorado direto. Inscrições abrem em 15/04/2027.",
+  "url": "https://ime.usp.br/media/posmat/ingresso/edital_ingresso_MAT.pdf",
+  "verificado_em": "2026-12-07"
+ },
+ {
+  "id": "unicamp_matematica",
+  "sigla": "Unicamp Matemática",
+  "programa": "Programa de Pós-Graduação em Matemática (IMECC), mestrado e doutorado",
+  "instituicao": "Universidade Estadual de Campinas (Unicamp), IMECC",
+  "tipo": "Universidade ou instituto",
+  "niveis": [
+   "Mestrado",
+   "Doutorado"
+  ],
+  "finalidade": "Bolsa de mestrado e doutorado",
+  "doutorado_direto": "Depende",
+  "regiao": "Brasil",
+  "pais": "Brasil",
+  "valor_texto": "Bolsas do programa (CAPES, CNPq) e do PICME distribuídas pela classificação na seleção; parte dos aprovados entra sem bolsa",
+  "valor_max": null,
+  "moeda": "BRL",
+  "prazo": "2026-11-03",
+  "prazo_texto": "Edital 02/2026 (ingresso no 1º semestre de 2027): inscrições de 01/09 a 03/11/2026; resultado até 14/12/2026. A seleção para o 2º semestre costuma abrir no meio do ano",
+  "situacao": "Aguardando chamada",
+  "graduacao": "Sim",
+  "prioridade": "Muito alta",
+  "areas": "Matemática pura e aplicada",
+  "requisitos": "Mestrado: graduação em Matemática ou área afim (formandos podem se inscrever). Doutorado: mestrado; em casos excepcionais aceita só graduação, com consulta prévia à coordenação e cartas que justifiquem o doutorado direto.",
+  "observacao": "40 vagas de mestrado e 40 de doutorado para 2027/1, com 8 de cada reservadas a PPI. Seleção por histórico, currículo e cartas de recomendação.",
+  "url": "https://www.ime.unicamp.br/sites/default/files/inline/216/edital_cppg-m-1s2027-version-ingles_0.pdf",
+  "verificado_em": "2026-12-07"
+ },
+ {
+  "id": "icmc_ppgccmc",
+  "sigla": "ICMC-USP CCMC",
+  "programa": "Programa de Pós-Graduação em Ciências de Computação e Matemática Computacional (PPG-CCMC), mestrado, doutorado e doutorado direto",
+  "instituicao": "Universidade de São Paulo (USP), ICMC, São Carlos",
+  "tipo": "Universidade ou instituto",
+  "niveis": [
+   "Mestrado",
+   "Doutorado"
+  ],
+  "finalidade": "Bolsa de mestrado e doutorado",
+  "doutorado_direto": "Sim",
+  "regiao": "Brasil",
+  "pais": "Brasil",
+  "valor_texto": "Bolsas CAPES, CNPq ou FAPESP conforme as cotas do programa; não garantidas",
+  "valor_max": null,
+  "moeda": "BRL",
+  "prazo": "2027-02-04",
+  "prazo_texto": "Ingresso 2027/1: mestrado com inscrições até 05/11/2026 (resultado em 05/01/2027); doutorado em dois fluxos, o 2º com inscrições de 05/01 a 04/02/2027 (exige mestrado)",
+  "situacao": "Aguardando chamada",
+  "graduacao": "Sim",
+  "prioridade": "Alta",
+  "areas": "Ciência de Dados, Aprendizado de Máquina, Computação, Matemática Computacional, Estatística",
+  "requisitos": "Mestrado: graduados em Computação, Matemática, Estatística ou áreas afins (formatura até a matrícula). Doutorado: mestrado concluído até a matrícula; há edital próprio de doutorado direto para quem só tem graduação.",
+  "observacao": "79 vagas de mestrado em 18 linhas e 68 de doutorado em 17 linhas para 2027. Candidatos PPI têm nota multiplicada por 1,2. O 2º fluxo de doutorado (05/01 a 04/02/2027) serve a quem já tem mestrado; recém-formados devem acompanhar a seleção de mestrado e doutorado direto do meio de 2027.",
+  "url": "https://www.icmc.usp.br/pos-graduacao/ppgccmc/ingresso",
+  "verificado_em": "2026-12-07"
+ },
+ {
+  "id": "imperial_trajetorias",
+  "sigla": "Imperial Trajetórias",
+  "programa": "Trajetórias Imperial Funding Programme Scholarship (mestrados do Imperial College)",
+  "instituicao": "Imperial College London e Instituto Trajetórias",
+  "tipo": "Universidade ou instituto",
+  "niveis": [
+   "Mestrado"
+  ],
+  "finalidade": "Bolsa de mestrado",
+  "doutorado_direto": "",
+  "regiao": "Europa",
+  "pais": "Reino Unido",
+  "valor_texto": "Imperial paga 20% da anuidade para até 8 brasileiros selecionados; o restante do apoio vem do Instituto Trajetórias (detalhes publicados em fevereiro)",
+  "valor_max": null,
+  "moeda": "GBP",
+  "prazo": "2027-01-06",
+  "prazo_texto": "Candidatura ao mestrado do Imperial até 06/01/2027 (round 2) e oferta de admissão até 03/03/2027; inscrição no Instituto Trajetórias a partir de fevereiro de 2027; resultado até o fim de junho de 2027",
+  "situacao": "Aguardando chamada",
+  "graduacao": "Depende",
+  "prioridade": "Média",
+  "areas": "Mestrados de um ano do Imperial (inclui Statistics, Machine Learning e Data Science)",
+  "requisitos": "Cidadãos brasileiros que se candidatem a mestrado presencial de um ano, em tempo integral, no Imperial para 2027-28. Pode pedir antes da oferta, desde que tenha começado a candidatura ao mestrado.",
+  "observacao": "Parecido com o programa da LSE (lse_trajetorias). A cobertura do Imperial é parcial; o pacote do Instituto Trajetórias pode incluir crédito, não só bolsa. Página oficial recusa acesso automático; dados conferidos em trechos do site do Imperial.",
+  "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/the-trajetorias-imperial-funding-program-scholarship-20272028.php",
+  "verificado_em": "2026-12-07"
  }
 ]
