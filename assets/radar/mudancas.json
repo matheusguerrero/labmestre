@@ -1414,5 +1414,45 @@
   "oportunidade": "Imperial Trajetórias",
   "tipo": "Novo programa",
   "descricao": "Bolsa parcial do Imperial College com o Instituto Trajetórias para até 8 brasileiros em mestrados de 2027-28; candidatura ao mestrado até 06/01/2027."
+ },
+ {
+  "id": "2026-12-08-01",
+  "data": "2026-12-08",
+  "oportunidade_id": "spie",
+  "oportunidade": "SPIE",
+  "tipo": "Abriu",
+  "descricao": "Janela do SPIE Smart Structures + NDE 2027 aberta de 07/12/2026 a 06/01/2027."
+ },
+ {
+  "id": "2026-12-08-02",
+  "data": "2026-12-08",
+  "oportunidade_id": "pycon_us",
+  "oportunidade": "PyCon US Travel Grant",
+  "tipo": "Abriu",
+  "descricao": "Pedidos de auxílio de viagem do PyCon US 2027 abertos de 08/12/2026 a 19/02/2027."
+ },
+ {
+  "id": "2026-12-08-03",
+  "data": "2026-12-08",
+  "oportunidade_id": "ufrgs_ppgmap",
+  "oportunidade": "UFRGS Mat. Aplicada",
+  "tipo": "Novo programa",
+  "descricao": "Mestrado e doutorado em Matemática Aplicada da UFRGS, doutorado aceita quem só tem graduação; seleção de 2027/1 já encerrada, semestral."
+ },
+ {
+  "id": "2026-12-08-04",
+  "data": "2026-12-08",
+  "oportunidade_id": "unb_ppgmat",
+  "oportunidade": "UnB Matemática",
+  "tipo": "Novo programa",
+  "descricao": "Mestrado em Matemática da UnB com 20 vagas no edital 03/2026; seleção de 2027/1 já encerrada."
+ },
+ {
+  "id": "2026-12-09-01",
+  "data": "2026-12-09",
+  "oportunidade_id": "ucl_res",
+  "oportunidade": "UCL Research Excellence",
+  "tipo": "Novo programa",
+  "descricao": "Bolsa de doutorado do UCL aberta a qualquer nacionalidade, com inscrições até 08/01/2027."
  }
 ]

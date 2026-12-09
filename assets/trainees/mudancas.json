@@ -54,5 +54,13 @@
   "nome": "Samarco Trainee",
   "tipo": "Novo",
   "descricao": "Trainee Samarco 2027 com inscrições de 03/12/2026 a 18/01/2027, salário de R$ 10.860"
+ },
+ {
+  "id": "2026-12-08-01",
+  "data": "2026-12-08",
+  "item_id": "samarco_trainee",
+  "nome": "Samarco Trainee",
+  "tipo": "Valor alterado",
+  "descricao": "Salário na página oficial é R$ 10.859 por mês (estava R$ 10.860)."
  }
 ]
