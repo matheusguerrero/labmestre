@@ -1454,5 +1454,29 @@
   "oportunidade": "UCL Research Excellence",
   "tipo": "Novo programa",
   "descricao": "Bolsa de doutorado do UCL aberta a qualquer nacionalidade, com inscrições até 08/01/2027."
+ },
+ {
+  "id": "2026-12-10-01",
+  "data": "2026-12-10",
+  "oportunidade_id": "bernoulli_yrm",
+  "oportunidade": "Bernoulli YRM (EPFL)",
+  "tipo": "Prazo alterado",
+  "descricao": "A página oficial informa que não haverá edição em 2027; a próxima será no verão de 2028."
+ },
+ {
+  "id": "2026-12-10-02",
+  "data": "2026-12-10",
+  "oportunidade_id": "grips_china",
+  "oportunidade": "GRIPS China",
+  "tipo": "Prazo alterado",
+  "descricao": "GRIPS 2027 divulgou inscrições de 05/01 a 01/03/2027."
+ },
+ {
+  "id": "2026-12-10-03",
+  "data": "2026-12-10",
+  "oportunidade_id": "ieee_vts_travel",
+  "oportunidade": "IEEE VTS (VTC)",
+  "tipo": "Prazo alterado",
+  "descricao": "A página do VTC2027-Spring passou a informar prazo de 28/03/2027 para o auxílio, com resultado em 11/04/2027."
  }
 ]
