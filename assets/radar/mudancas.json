@@ -1478,5 +1478,53 @@
   "oportunidade": "IEEE VTS (VTC)",
   "tipo": "Prazo alterado",
   "descricao": "A página do VTC2027-Spring passou a informar prazo de 28/03/2027 para o auxílio, com resultado em 11/04/2027."
+ },
+ {
+  "id": "2026-12-11-01",
+  "data": "2026-12-11",
+  "oportunidade_id": "gsoc",
+  "oportunidade": "Google Summer of Code",
+  "tipo": "Prazo alterado",
+  "descricao": "Calendário do GSoC 2027 publicado: inscrições de 15/03 a 30/03/2027."
+ },
+ {
+  "id": "2026-12-11-02",
+  "data": "2026-12-11",
+  "oportunidade_id": "polytechnique_rpit",
+  "oportunidade": "Polytechnique Research",
+  "tipo": "Abriu",
+  "descricao": "Inscrições abertas desde o início de dezembro de 2026, até 20/01/2027."
+ },
+ {
+  "id": "2026-12-11-03",
+  "data": "2026-12-11",
+  "oportunidade_id": "desy_summer",
+  "oportunidade": "DESY Summer Student",
+  "tipo": "Abriu",
+  "descricao": "Inscrições do DESY Summer Student 2027 abertas desde 10/12/2026, até 31/01/2027."
+ },
+ {
+  "id": "2026-12-11-04",
+  "data": "2026-12-11",
+  "oportunidade_id": "nus_iris",
+  "oportunidade": "IRIS@NUS",
+  "tipo": "Prazo alterado",
+  "descricao": "A chamada do IRIS@NUS para maio de 2027 fecha em 08/01/2027; resultado na semana de 05/04/2027."
+ },
+ {
+  "id": "2026-12-11-05",
+  "data": "2026-12-11",
+  "oportunidade_id": "ufu_ppgco",
+  "oportunidade": "UFU Computação",
+  "tipo": "Encerrou",
+  "descricao": "Inscrições terminaram em 10/12/2026; resultado final sai em 28/12/2026."
+ },
+ {
+  "id": "2026-12-11-06",
+  "data": "2026-12-11",
+  "oportunidade_id": "bms_berlin",
+  "oportunidade": "Berlin Math School",
+  "tipo": "Valor alterado",
+  "descricao": "Valor da bolsa da fase I incluído: € 1.000 por mês."
  }
 ]

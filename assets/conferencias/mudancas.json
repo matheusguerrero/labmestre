@@ -30,5 +30,21 @@
   "nome": "ERMAC MG 2027",
   "tipo": "Data alterada",
   "descricao": "ERMAC de Minas (Regional 7) marcado para 09 a 11/06/2027, em Uberlândia (calendário da SBMAC)."
+ },
+ {
+  "id": "2026-12-11-01",
+  "data": "2026-12-11",
+  "item_id": "ciaem_2027",
+  "nome": "XVII CIAEM 2027",
+  "tipo": "Valor alterado",
+  "descricao": "A inscrição tardia tem duas faixas: 175 e 200 dólares."
+ },
+ {
+  "id": "2026-12-11-02",
+  "data": "2026-12-11",
+  "item_id": "ccm_2027",
+  "nome": "Congr. Col. Mat. 2027",
+  "tipo": "Valor alterado",
+  "descricao": "Taxas de inscrição publicadas em pesos colombianos, sem categoria para graduandos."
  }
 ]

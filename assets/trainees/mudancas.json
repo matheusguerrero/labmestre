@@ -62,5 +62,13 @@
   "nome": "Samarco Trainee",
   "tipo": "Valor alterado",
   "descricao": "Salário na página oficial é R$ 10.859 por mês (estava R$ 10.860)."
+ },
+ {
+  "id": "2026-12-11-01",
+  "data": "2026-12-11",
+  "item_id": "vibra_estagio",
+  "nome": "Vibra Estágio",
+  "tipo": "Encerrou",
+  "descricao": "Inscrições do estágio Vibra 2027 encerraram em 10 de dezembro, sem prorrogação."
  }
 ]
