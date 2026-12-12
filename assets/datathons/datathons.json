@@ -32,7 +32,7 @@
   "requisitos": "Equipe de até 3 alunos da mesma instituição, com um orientador da instituição (docente, servidor ou aluno). Relatório em inglês entregue no prazo da prova.",
   "observacao": "Competição de modelagem mais conhecida do mundo; o certificado (Meritorious, Finalist etc.) pesa no currículo. Bom para treinar a turma em janeiro.",
   "url": "https://www.contest.comap.com/undergraduate/contests/",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "nfl_big_data_bowl_2027",
@@ -102,7 +102,7 @@
   "requisitos": "Aberta a todos os níveis de experiência; a regra usual exige equipes com pelo menos metade de mulheres. Tema 2027: água, saneamento e higiene.",
   "observacao": "Bom para incentivar alunas; existe também a University Edition, que a UFU poderia oferecer como atividade de disciplina.",
   "url": "https://www.widsworldwide.org/learn/datathon/",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "imc_prosperity_2027",
@@ -137,7 +137,7 @@
   "requisitos": "Para ranking e prêmios, comprovar matrícula em universidade e ter 18 anos ou mais. Prêmios só para residentes de EMEA, América do Norte, América do Sul, Índia, Austrália ou Hong Kong (o Brasil entra). Quem trabalha em empresas de trading fica de fora; quem já ficou no top 10 de edição anterior sai do ranking.",
   "observacao": "Simulação de trading algorítmico em Python, em rodadas; universidades fora da lista entram como Other. Boa porta para estágio em mercado financeiro.",
   "url": "https://prosperity.imc.com/",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "nasa_space_apps_2027",
@@ -242,7 +242,7 @@
   "requisitos": "Residir no Brasil. Até 30 equipes aprovadas por desafio; temas: agentes de IA sobre os dados das OSCs e inteligência territorial.",
   "observacao": "Usa dados públicos do Mapa das OSC; bom tema para portfólio em políticas públicas.",
   "url": "https://www.ipea.gov.br/portal/categorias/320-datathon",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "climatonbrasil_tcu_2027",
@@ -277,7 +277,7 @@
   "requisitos": "Ter 18 anos ou mais; não precisa saber programar nem ter equipe formada.",
   "observacao": "Bom contato com controle externo e dados de política climática; viagem a Brasília por conta do aluno.",
   "url": "https://sites.tcu.gov.br/climatonbrasil/",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "datathon_fgv_moedas_digitais",
@@ -312,7 +312,7 @@
   "requisitos": "Todos os membros matriculados em graduação no Brasil; equipes de 3 a 5 ou inscrição individual; até 20 equipes selecionadas.",
   "observacao": "Só para graduandos, on-line e curto; sete edições desde 2020.",
   "url": "https://eesp.fgv.br/evento/7o-desafio-de-dados-datathon-de-moedas-digitais-da-fgv-eesp",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "facom_techweek_hackathon_2027",
@@ -346,7 +346,7 @@
   "requisitos": "Inscrição na TechWeek e seleção para o hackathon, que tem vagas limitadas.",
   "observacao": "Fica no campus; bom primeiro hackathon para quem nunca participou.",
   "url": "https://techweek.facom.ufu.br",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "shell_ai_hackathon",
@@ -439,7 +439,7 @@
   "premio_max": null,
   "moeda": "USD",
   "prazo": "",
-  "prazo_texto": "Contínuo; as competições com prêmio ativas fecham em 19/01/2027 (Speaking Fast and Slow) e 08/02/2027 (Where the Wild Features Are)",
+  "prazo_texto": "Contínuo; as competições com prêmio ativas aceitam submissões até 19/01/2027 (Speaking Fast and Slow e Where the Wild Features Are; nesta, as 15 melhores equipes enviam relatório até 08/02/2027)",
   "data_inicio": "",
   "data_fim": "",
   "data_texto": "Competições de impacto social ao longo do ano, mais áreas de prática sem prêmio",
@@ -451,7 +451,7 @@
   "requisitos": "Conta gratuita; elegibilidade definida em cada competição. Na competição ativa, aberta a maiores de 18 anos de qualquer país fora das sanções dos EUA (residentes da Rússia não recebem prêmio).",
   "observacao": "As competições de prática (DengAI, Flu Shot Learning, Pump it Up) são ótimas para aula de estatística e aprendizado de máquina.",
   "url": "https://www.drivendata.org/competitions/",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  },
  {
   "id": "zindi",
@@ -520,6 +520,6 @@
   "requisitos": "Conta gratuita; termos de participação próprios de cada desafio.",
   "observacao": "Desafios mais avançados (agentes, LLMs, aprendizado por reforço); melhor para alunos já experientes.",
   "url": "https://www.aicrowd.com/challenges",
-  "verificado_em": "2026-12-11"
+  "verificado_em": "2026-12-12"
  }
 ]

@@ -1526,5 +1526,37 @@
   "oportunidade": "Berlin Math School",
   "tipo": "Valor alterado",
   "descricao": "Valor da bolsa da fase I incluído: € 1.000 por mês."
+ },
+ {
+  "id": "2026-12-12-01",
+  "data": "2026-12-12",
+  "oportunidade_id": "cern_technical",
+  "oportunidade": "CERN Technical Student",
+  "tipo": "Abriu",
+  "descricao": "Rodada 2027-2 (TI, Matemática e Robótica) aberta até 03/03/2027"
+ },
+ {
+  "id": "2026-12-12-02",
+  "data": "2026-12-12",
+  "oportunidade_id": "imperial_trajetorias",
+  "oportunidade": "Imperial Trajetórias",
+  "tipo": "Valor alterado",
+  "descricao": "Página do Imperial informa apoio dos parceiros do Instituto Trajetórias de até US$ 20 mil mais US$ 10 mil"
+ },
+ {
+  "id": "2026-12-12-03",
+  "data": "2026-12-12",
+  "oportunidade_id": "ppgmm_mg",
+  "oportunidade": "PPGMM-MG (UFU)",
+  "tipo": "Novo programa",
+  "descricao": "Programa incluído: Doutorado Acadêmico Multicêntrico em Matemática de Minas Gerais (PPGMM-MG) (UFMG (coordenadora), com UFU, UFJF, UFV e UNIFEI como instituições associadas)."
+ },
+ {
+  "id": "2026-12-12-04",
+  "data": "2026-12-12",
+  "oportunidade_id": "ufjf_mestrado_matematica",
+  "oportunidade": "UFJF Matemática",
+  "tipo": "Novo programa",
+  "descricao": "Programa incluído: Mestrado Acadêmico em Matemática, com vagas na área de Estatística, Processo Seletivo 2027/1 (Universidade Federal de Juiz de Fora (UFJF))."
  }
 ]
