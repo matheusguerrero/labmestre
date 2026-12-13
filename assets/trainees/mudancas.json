@@ -70,5 +70,13 @@
   "nome": "Vibra Estágio",
   "tipo": "Encerrou",
   "descricao": "Inscrições do estágio Vibra 2027 encerraram em 10 de dezembro, sem prorrogação."
+ },
+ {
+  "id": "2026-12-13-01",
+  "data": "2026-12-13",
+  "item_id": "suzano_estagio",
+  "nome": "Suzano Estágio",
+  "tipo": "Valor alterado",
+  "descricao": "A página do processo seletivo da Suzano informa bolsa de R$ 2.100 (30 h) ou R$ 2.800 (40 h) e inscrições até 9 de novembro de 2026."
  }
 ]

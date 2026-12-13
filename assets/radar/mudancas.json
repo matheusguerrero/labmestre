@@ -1558,5 +1558,21 @@
   "oportunidade": "UFJF Matemática",
   "tipo": "Novo programa",
   "descricao": "Programa incluído: Mestrado Acadêmico em Matemática, com vagas na área de Estatística, Processo Seletivo 2027/1 (Universidade Federal de Juiz de Fora (UFJF))."
+ },
+ {
+  "id": "2026-12-13-01",
+  "data": "2026-12-13",
+  "oportunidade_id": "washu_isrip",
+  "oportunidade": "WashU Intern. Research",
+  "tipo": "Abriu",
+  "descricao": "A WashU publicou a chamada do verão de 2027, com inscrições até 18/01/2027."
+ },
+ {
+  "id": "2026-12-13-02",
+  "data": "2026-12-13",
+  "oportunidade_id": "stipendium_hungaricum",
+  "oportunidade": "Stipendium Hungaricum",
+  "tipo": "Prazo alterado",
+  "descricao": "O edital 2027/2028 foi publicado com prazo em 15/01/2027; as inscrições ainda não abriram."
  }
 ]
