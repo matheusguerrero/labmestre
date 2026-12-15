@@ -1574,5 +1574,37 @@
   "oportunidade": "Stipendium Hungaricum",
   "tipo": "Prazo alterado",
   "descricao": "O edital 2027/2028 foi publicado com prazo em 15/01/2027; as inscrições ainda não abriram."
+ },
+ {
+  "id": "2026-12-15-01",
+  "data": "2026-12-15",
+  "oportunidade_id": "lemann_fellowship",
+  "oportunidade": "Lemann Fellowship",
+  "tipo": "Abriu",
+  "descricao": "Harvard abriu as inscrições da Lemann Fellowship para 2027/28; prazo em 01/03/2027."
+ },
+ {
+  "id": "2026-12-15-02",
+  "data": "2026-12-15",
+  "oportunidade_id": "lpi_summer_intern",
+  "oportunidade": "LPI Summer Intern",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições do LPI Summer Intern 2027 fecharam em 14/12/2026."
+ },
+ {
+  "id": "2026-12-15-03",
+  "data": "2026-12-15",
+  "oportunidade_id": "sinica_tigp_iip",
+  "oportunidade": "Academia Sinica TIGP",
+  "tipo": "Prazo alterado",
+  "descricao": "A abertura foi antecipada: inscrições de 28/12/2026 a 15/01/2027."
+ },
+ {
+  "id": "2026-12-15-04",
+  "data": "2026-12-15",
+  "oportunidade_id": "ustc_fusep",
+  "oportunidade": "USTC FuSEP",
+  "tipo": "Prazo alterado",
+  "descricao": "A página já traz a edição 2027, com prazo em 20/03/2027; inscrições ainda sem data de abertura."
  }
 ]

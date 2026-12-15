@@ -46,5 +46,13 @@
   "nome": "Congr. Col. Mat. 2027",
   "tipo": "Valor alterado",
   "descricao": "Taxas de inscrição publicadas em pesos colombianos, sem categoria para graduandos."
+ },
+ {
+  "id": "2026-12-15-01",
+  "data": "2026-12-15",
+  "item_id": "iciam_2027",
+  "nome": "ICIAM 2027",
+  "tipo": "Encerrou",
+  "descricao": "O prazo prorrogado de submissão do ICIAM 2027 venceu em 14/12/2026; a página marca as submissões como fechadas."
  }
 ]
