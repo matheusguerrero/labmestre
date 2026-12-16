@@ -1606,5 +1606,77 @@
   "oportunidade": "USTC FuSEP",
   "tipo": "Prazo alterado",
   "descricao": "A página já traz a edição 2027, com prazo em 20/03/2027; inscrições ainda sem data de abertura."
+ },
+ {
+  "id": "2026-12-16-01",
+  "data": "2026-12-16",
+  "oportunidade_id": "picme",
+  "oportunidade": "PICME",
+  "tipo": "Abriu",
+  "descricao": "As inscrições do PICME 2027 abriram em 15/12/2026 e vão até 30/03/2027."
+ },
+ {
+  "id": "2026-12-16-02",
+  "data": "2026-12-16",
+  "oportunidade_id": "huji_reu_matematica",
+  "oportunidade": "HUJI REU Matemática",
+  "tipo": "Abriu",
+  "descricao": "A página aceita inscrições para o verão de 2027 (13/06 a 30/07), sem prazo final; a análise começa em 15/02."
+ },
+ {
+  "id": "2026-12-16-03",
+  "data": "2026-12-16",
+  "oportunidade_id": "acmw",
+  "oportunidade": "ACM-W",
+  "tipo": "Prazo alterado",
+  "descricao": "Novo prazo em 15/02/2027, para eventos de abril e maio de 2027."
+ },
+ {
+  "id": "2026-12-16-04",
+  "data": "2026-12-16",
+  "oportunidade_id": "mbzuai_pos",
+  "oportunidade": "MBZUAI MSc/PhD",
+  "tipo": "Prazo alterado",
+  "descricao": "A maioria dos programas encerrou em 15/12/2026; Computational Biology segue aberto até 22/01/2027."
+ },
+ {
+  "id": "2026-12-16-05",
+  "data": "2026-12-16",
+  "oportunidade_id": "pycon_us",
+  "oportunidade": "PyCon US Travel Grant",
+  "tipo": "Prazo alterado",
+  "descricao": "A página informa abertura dos pedidos em 15/12/2026; o prazo final continua 19/02/2027."
+ },
+ {
+  "id": "2026-12-16-06",
+  "data": "2026-12-16",
+  "oportunidade_id": "epfl_excellence_master",
+  "oportunidade": "EPFL Excellence",
+  "tipo": "Encerrou",
+  "descricao": "O prazo da bolsa venceu em 15/12/2026, sem segunda rodada."
+ },
+ {
+  "id": "2026-12-16-07",
+  "data": "2026-12-16",
+  "oportunidade_id": "ens_selection",
+  "oportunidade": "ENS Seleção Intern.",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições encerraram em 15/12/2026."
+ },
+ {
+  "id": "2026-12-16-08",
+  "data": "2026-12-16",
+  "oportunidade_id": "icts_srp",
+  "oportunidade": "ICTS Summer Research",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições encerraram em 15/12/2026."
+ },
+ {
+  "id": "2026-12-16-09",
+  "data": "2026-12-16",
+  "oportunidade_id": "icts_bio_computacional",
+  "oportunidade": "ICTS Biologia Comput.",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições encerraram em 15/12/2026."
  }
 ]

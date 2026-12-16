@@ -54,5 +54,13 @@
   "nome": "ICIAM 2027",
   "tipo": "Encerrou",
   "descricao": "O prazo prorrogado de submissão do ICIAM 2027 venceu em 14/12/2026; a página marca as submissões como fechadas."
+ },
+ {
+  "id": "2026-12-16-01",
+  "data": "2026-12-16",
+  "item_id": "user_2027",
+  "nome": "useR! 2027",
+  "tipo": "Abriu",
+  "descricao": "A chamada de trabalhos abriu em 15/12/2026 e vai até 30/01/2027; aceita pôsteres."
  }
 ]
