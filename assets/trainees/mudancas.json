@@ -78,5 +78,29 @@
   "nome": "Suzano Estágio",
   "tipo": "Valor alterado",
   "descricao": "A página do processo seletivo da Suzano informa bolsa de R$ 2.100 (30 h) ou R$ 2.800 (40 h) e inscrições até 9 de novembro de 2026."
+ },
+ {
+  "id": "2026-12-17-01",
+  "data": "2026-12-17",
+  "item_id": "vivo_estagio_start",
+  "nome": "Vivo Estágio Start",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições do estágio Vivo Start 2027 terminaram em 16 de dezembro."
+ },
+ {
+  "id": "2026-12-17-02",
+  "data": "2026-12-17",
+  "item_id": "vivo_estagio_summer",
+  "nome": "Vivo Summer",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições do Vivo Summer 2027 terminaram em 16 de dezembro."
+ },
+ {
+  "id": "2026-12-17-03",
+  "data": "2026-12-17",
+  "item_id": "ifood_estagio",
+  "nome": "iFood iFuture",
+  "tipo": "Prazo alterado",
+  "descricao": "A página oficial mostra que a edição iFuture 2027 fechou em 15/09/2026, e não em 11/09."
  }
 ]

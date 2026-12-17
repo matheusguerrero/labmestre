@@ -1678,5 +1678,69 @@
   "oportunidade": "ICTS Biologia Comput.",
   "tipo": "Encerrou",
   "descricao": "As inscrições encerraram em 15/12/2026."
+ },
+ {
+  "id": "2026-12-17-01",
+  "data": "2026-12-17",
+  "oportunidade_id": "cosyne",
+  "oportunidade": "COSYNE",
+  "tipo": "Prazo alterado",
+  "descricao": "A bolsa para quem vai ao COSYNE pela primeira vez aceita graduandos e recebe pedidos até 20/12/2026; só a bolsa exclusiva de graduação já fechou."
+ },
+ {
+  "id": "2026-12-17-02",
+  "data": "2026-12-17",
+  "oportunidade_id": "russia_cota_governo",
+  "oportunidade": "Cota do Governo Russo",
+  "tipo": "Prazo alterado",
+  "descricao": "O portal de inscrição parou em 01/12/2026 por troca de plataforma. O novo endereço e as datas de 2027/2028 ainda não saíram."
+ },
+ {
+  "id": "2026-12-17-03",
+  "data": "2026-12-17",
+  "oportunidade_id": "eth_ssrf",
+  "oportunidade": "ETH Summer Fellowship",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições para o verão de 2027 fecharam em 16/12/2026."
+ },
+ {
+  "id": "2026-12-17-04",
+  "data": "2026-12-17",
+  "oportunidade_id": "stipendium_hungaricum",
+  "oportunidade": "Stipendium Hungaricum",
+  "tipo": "Abriu",
+  "descricao": "As inscrições para 2027/2028 abriram e vão até 15/01/2027."
+ },
+ {
+  "id": "2026-12-17-05",
+  "data": "2026-12-17",
+  "oportunidade_id": "hku_srp",
+  "oportunidade": "HKU Summer Research",
+  "tipo": "Prazo alterado",
+  "descricao": "A edição 2027 foi publicada, com inscrições de 04/01 a 03/02/2027."
+ },
+ {
+  "id": "2026-12-17-06",
+  "data": "2026-12-17",
+  "oportunidade_id": "purdue_surf",
+  "oportunidade": "Purdue SURF",
+  "tipo": "Encerrou",
+  "descricao": "O prazo para candidatos internacionais que precisam de visto J-1 terminou em 15/12/2026."
+ },
+ {
+  "id": "2026-12-17-07",
+  "data": "2026-12-17",
+  "oportunidade_id": "postech_summer",
+  "oportunidade": "POSTECH Summer",
+  "tipo": "Abriu",
+  "descricao": "O formulário de inscrição para o verão de 2027 está disponível; o período vai de dezembro a fevereiro."
+ },
+ {
+  "id": "2026-12-17-08",
+  "data": "2026-12-17",
+  "oportunidade_id": "icmc_ppgccmc",
+  "oportunidade": "ICMC-USP CCMC",
+  "tipo": "Elegibilidade alterada",
+  "descricao": "O 2º fluxo, de 05/01 a 04/02/2027, também recebe inscrições para o doutorado direto, que não exige mestrado."
  }
 ]
