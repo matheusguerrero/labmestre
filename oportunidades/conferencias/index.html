@@ -46,27 +46,47 @@ scripts:
      "calendario": "datas",
      "quarto": "eventos6m",
      "ordemInicial": "data",
+     "abas": {
+      "campo": "ambito",
+      "parametro": "onde",
+      "opcoes": [
+       {
+        "valor": "Regional",
+        "endereco": "regionais",
+        "titulo": "Regionais",
+        "detalhe": "Uberlândia e região"
+       },
+       {
+        "valor": "Mineira",
+        "endereco": "mineiras",
+        "titulo": "Mineiras",
+        "detalhe": "outras cidades de Minas"
+       },
+       {
+        "valor": "Nacional",
+        "endereco": "nacionais",
+        "titulo": "Nacionais",
+        "detalhe": "outros estados"
+       },
+       {
+        "valor": "Internacional",
+        "endereco": "internacionais",
+        "titulo": "Internacionais",
+        "detalhe": "exterior e on-line"
+       }
+      ]
+     },
      "grupo": {
       "campo": "ambito",
       "ordem": [
-       "UFU",
        "Regional",
+       "Mineira",
        "Nacional",
        "Internacional"
       ],
-      "titulo": "Eventos por abrangência"
+      "titulo": "Eventos por lugar"
      },
      "filtros": [
-      {
-       "campo": "ambito",
-       "todos": "Da UFU ao exterior",
-       "ordem": [
-        "UFU",
-        "Regional",
-        "Nacional",
-        "Internacional"
-       ]
-      },
       {
        "campo": "areas",
        "todos": "Todas as áreas"
@@ -149,6 +169,31 @@ scripts:
       </p>
       <noscript><p class="section-intro">Esta página precisa de JavaScript para mostrar a lista.</p></noscript>
       {% include oportunidades-aviso.html lista="conferências" %}
+      <div class="rb-niveis rb-niveis--cinco" role="group" aria-label="Escolha o lugar do evento">
+        <button type="button" class="rb-nivel" data-aba="" aria-pressed="true">
+          <span class="rb-nivel-tit">Todas</span>
+          <span class="rb-nivel-nota"><span data-c="aba-">—</span></span>
+        </button>
+        <button type="button" class="rb-nivel" data-aba="Regional" aria-pressed="false">
+          <span class="rb-nivel-tit">Regionais</span>
+          <span class="rb-nivel-nota">Uberlândia e região<br><span data-c="aba-Regional">—</span></span>
+        </button>
+        <button type="button" class="rb-nivel" data-aba="Mineira" aria-pressed="false">
+          <span class="rb-nivel-tit">Mineiras</span>
+          <span class="rb-nivel-nota">Outras cidades de Minas<br><span data-c="aba-Mineira">—</span></span>
+        </button>
+        <button type="button" class="rb-nivel" data-aba="Nacional" aria-pressed="false">
+          <span class="rb-nivel-tit">Nacionais</span>
+          <span class="rb-nivel-nota">Outros estados<br><span data-c="aba-Nacional">—</span></span>
+        </button>
+        <button type="button" class="rb-nivel" data-aba="Internacional" aria-pressed="false">
+          <span class="rb-nivel-tit">Internacionais</span>
+          <span class="rb-nivel-nota">Exterior e on-line<br><span data-c="aba-Internacional">—</span></span>
+        </button>
+      </div>
+      <div class="rb-nivel-texto">
+        <p>A separação é pelo lugar do evento. O PopMat, por exemplo, é um encontro nacional, mas está entre as mineiras porque será em Juiz de Fora. Evento nacional que ainda não anunciou a sede fica entre as nacionais.</p>
+      </div>
       <div class="rb-numeros">
         <div class="rb-num">
           <span class="rb-num-rot">Submissões abertas</span>
@@ -230,8 +275,8 @@ scripts:
 
       <div class="rb-duas">
         <section class="rb-painel rb-cartao" id="grupos">
-          <h3>Da UFU ao exterior</h3>
-          <p class="rb-cartao-nota">Eventos por abrangência. Clique numa barra para filtrar a tabela.</p>
+          <h3>De Uberlândia ao exterior</h3>
+          <p class="rb-cartao-nota">Eventos por lugar. Clique numa barra para ver só aquele grupo.</p>
           <div class="rb-legenda" aria-hidden="true">
             <span><i class="rb-sw rb-sw-p1"></i>Submissão aberta</span>
             <span><i class="rb-sw rb-sw-p3"></i>Fechado no momento</span>

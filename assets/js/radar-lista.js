@@ -68,15 +68,23 @@ const abreEmBreve = (o, meses) => {
 let ITENS = [];
 let MUDANCAS = [];
 
+// Abas (opcional, CFG.abas): separam a página inteira por um campo, e a escolha fica no endereço (?onde=mineiras)
+const ABAS = CFG.abas || null;
+const OPCOES = ABAS ? ABAS.opcoes : [];
+const opcao = (valor) => OPCOES.find((a) => a.valor === valor);
+let aba = ABAS ? (OPCOES.find((a) => a.endereco === new URLSearchParams(location.search).get(ABAS.parametro)) || { valor: '' }).valor : '';
+const daAba = () => (aba ? ITENS.filter((o) => o[ABAS.campo] === aba) : ITENS);
+
 // Números da capa
 const numeros = () => {
-  const abertas = ITENS.filter(aberta);
+  const itens = daAba();
+  const abertas = itens.filter(aberta);
   const datadas = abertas.filter((o) => o.dias !== null && o.dias >= 0).sort((a, b) => a.dias - b.dias);
   const prox = datadas[0];
   const verif = ITENS.map((o) => o.verificado_em).filter(Boolean).sort().pop() || '';
   const quarto = CFG.quarto === 'abremEmBreve'
-    ? ITENS.filter((o) => !aberta(o) && abreEmBreve(o, 3)).length
-    : ITENS.filter((o) => o.data_inicio && o.data_inicio >= hoje && o.data_inicio <= dentroDe(183)).length;
+    ? itens.filter((o) => !aberta(o) && abreEmBreve(o, 3)).length
+    : itens.filter((o) => o.data_inicio && o.data_inicio >= hoje && o.data_inicio <= dentroDe(183)).length;
   const escreve = (k, v) => {
     for (const e of raiz.querySelectorAll(`[data-c="${k}"]`)) { e.textContent = v; e.classList.remove('dash-skeleton'); }
   };
@@ -87,6 +95,12 @@ const numeros = () => {
   escreve('n-quarto', String(quarto));
   escreve('verificado', verif ? `${dm(verif)}/${verif.slice(0, 4)}` : '—');
   escreve('total', String(ITENS.length));
+  if (ABAS) {
+    for (const v of ['', ...OPCOES.map((a) => a.valor)]) {
+      const n = v ? ITENS.filter((o) => o[ABAS.campo] === v).length : ITENS.length;
+      escreve(`aba-${v}`, `${n} ${n === 1 ? 'evento' : 'eventos'}`);
+    }
+  }
 };
 
 // Dica (tooltip) dentro do gráfico
@@ -121,9 +135,10 @@ const graficoPrazos = () => {
   const caixa = id('grafico-prazos');
   if (!caixa) return;
   caixa.replaceChildren();
-  const linhas = ITENS.filter((o) => o.sit !== S.passado && o.dias !== null && o.dias >= 0)
+  const linhas = daAba().filter((o) => o.sit !== S.passado && o.dias !== null && o.dias >= 0)
     .sort((a, b) => a.dias - b.dias || (ORDEM_PRIO[a.prioridade] ?? 9) - (ORDEM_PRIO[b.prioridade] ?? 9)).slice(0, MAX_PRAZOS);
   id('prazos-vazio').hidden = linhas.length > 0;
+  caixa.hidden = !linhas.length;
   if (!linhas.length) return;
   const W = Math.max(280, caixa.clientWidth - 24);
   const passo = 34, topo = 6, base = 26, alt = 16;
@@ -169,8 +184,9 @@ const graficoPrazos = () => {
 const cartoes = () => {
   const caixa = id('cards-abertas');
   caixa.replaceChildren();
-  const linhas = ITENS.filter(aberta).sort((a, b) => (a.dias ?? 1e6) - (b.dias ?? 1e6) || (ORDEM_PRIO[a.prioridade] ?? 9) - (ORDEM_PRIO[b.prioridade] ?? 9));
+  const linhas = daAba().filter(aberta).sort((a, b) => (a.dias ?? 1e6) - (b.dias ?? 1e6) || (ORDEM_PRIO[a.prioridade] ?? 9) - (ORDEM_PRIO[b.prioridade] ?? 9));
   id('abertas-vazio').hidden = linhas.length > 0;
+  caixa.hidden = !linhas.length;
   for (const o of linhas) {
     const card = el('article', 'rb-card' + (o.dias !== null && o.dias <= URGENTE ? ' rb-urgente' : ''));
     const data = el('div', 'rb-data' + (o.prazo ? '' : ' rb-continuo'));
@@ -203,7 +219,7 @@ const cartoes = () => {
 // Calendário por datas (conferências, datathons)
 const calendarioDatas = (caixa) => {
   const inicioMes = hoje.slice(0, 7);
-  const futuros = ITENS.filter((o) => o.data_inicio && (o.data_fim || o.data_inicio).slice(0, 7) >= inicioMes)
+  const futuros = daAba().filter((o) => o.data_inicio && (o.data_fim || o.data_inicio).slice(0, 7) >= inicioMes)
     .sort((a, b) => a.data_inicio.localeCompare(b.data_inicio) || a.sigla.localeCompare(b.sigla, 'pt-BR'));
   for (const [mes, evs] of d3.groups(futuros, (o) => o.data_inicio.slice(0, 7))) {
     const bloco = el('section', 'cf-mes');
@@ -222,7 +238,7 @@ const calendarioDatas = (caixa) => {
     bloco.append(ul);
     caixa.append(bloco);
   }
-  const semData = ITENS.filter((o) => !o.data_inicio && o.sit !== S.passado);
+  const semData = daAba().filter((o) => !o.data_inicio && o.sit !== S.passado);
   if (semData.length) {
     const bloco = el('section', 'cf-mes cf-sem-data');
     bloco.append(el('h3', 'cf-mes-tit', CFG.semDataTitulo || 'Data ainda não divulgada'));
@@ -300,7 +316,7 @@ const CAMPOS = CFG.filtros.map((f) => f.campo);
 for (const c of CAMPOS) filtro[c] = '';
 const filtrar = () => {
   const q = filtro.busca.trim().toLowerCase();
-  return ITENS.filter((o) => CAMPOS.every((k) => !filtro[k] || lista(o[k]).includes(filtro[k]))
+  return daAba().filter((o) => CAMPOS.every((k) => !filtro[k] || lista(o[k]).includes(filtro[k]))
     && (!q || CFG.busca.map((k) => lista(o[k]).join(' ')).join(' ').toLowerCase().includes(q)));
 };
 const ordenar = (linhas) => {
@@ -351,11 +367,26 @@ const tabela = () => {
   const tbody = document.querySelector('#tabela tbody');
   tbody.replaceChildren();
   const linhas = ordenar(filtrar());
-  for (const o of linhas) {
+  const poe = (o) => {
     const tr = el('tr', o.sit === S.passado || o.sit === S.fechada ? 'rb-fora' : '');
     for (const c of CFG.colunas) tr.append(celula(o, c));
     tbody.append(tr);
-  }
+  };
+  if (ABAS && !aba) {
+    // Todas juntas: a tabela vem em blocos, um por aba, cada um com o seu título
+    const blocos = OPCOES.map((a) => [`${a.titulo} (${a.detalhe})`, linhas.filter((o) => o[ABAS.campo] === a.valor)]);
+    blocos.push(['Outras', linhas.filter((o) => !opcao(o[ABAS.campo]))]);
+    for (const [titulo, evs] of blocos) {
+      if (!evs.length) continue;
+      const tr = el('tr', 'rb-bloco');
+      const th = el('th', null, titulo);
+      th.colSpan = CFG.colunas.length;
+      th.scope = 'rowgroup';
+      tr.append(th);
+      tbody.append(tr);
+      evs.forEach(poe);
+    }
+  } else linhas.forEach(poe);
   id('tabela-vazio').hidden = linhas.length > 0;
   for (const sel of raiz.querySelectorAll('.rb-sel[data-campo]')) {
     sel.value = filtro[sel.dataset.campo] || '';
@@ -401,7 +432,8 @@ const controles = () => {
   });
 };
 
-// Gráfico por grupo (abrangência, setor); um clique filtra a tabela
+// Gráfico por grupo (lugar, setor); um clique filtra a tabela ou troca de aba
+const nomeGrupo = (g) => (ABAS && ABAS.campo === CFG.grupo.campo && opcao(g) ? opcao(g).titulo : g);
 const graficoGrupos = () => {
   const caixa = id('grafico-grupos');
   if (!caixa) return;
@@ -421,19 +453,24 @@ const graficoGrupos = () => {
   const H = linhas.length * passo + 4;
   const svg = d3.select(caixa).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', CFG.grupo.titulo || 'Por grupo');
   const fimTxt = (r) => (r.abertos ? `${r.abertos} de ${r.total}` : String(r.total));
-  const esq = Math.min(W * 0.5, mede(svg, 'rb-rotulo', linhas.map((r) => r.g)) + 12);
+  const esq = Math.min(W * 0.5, mede(svg, 'rb-rotulo', linhas.map((r) => nomeGrupo(r.g))) + 12);
   const dir = mede(svg, 'rb-fim', linhas.map(fimTxt)) + 10;
   const x = d3.scaleLinear([0, d3.max(linhas, (r) => r.total)], [esq, W - dir]);
   const g = svg.append('g').selectAll('g').data(linhas).join('g').attr('class', 'rb-alvo')
     .attr('transform', (r, i) => `translate(0, ${i * passo})`)
     .on('click', (ev, r) => {
+      if (ABAS && ABAS.campo === campo) {
+        trocaAba(r.g);
+        id('todas').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
       if (!CAMPOS.includes(campo)) return;
       filtro[campo] = filtro[campo] === r.g ? '' : r.g;
       tabela();
       if (filtro[campo]) id('todas').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   g.append('rect').attr('x', 0).attr('width', W).attr('y', 0).attr('height', passo).attr('fill', 'transparent');
-  g.append('text').attr('class', 'rb-rotulo').attr('x', esq - 12).attr('y', passo / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((r) => r.g);
+  g.append('text').attr('class', 'rb-rotulo').attr('x', esq - 12).attr('y', passo / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((r) => nomeGrupo(r.g));
   g.append('rect').attr('x', esq).attr('y', (passo - alt) / 2).attr('height', alt).attr('rx', 4)
     .attr('width', (r) => Math.max(3, x(r.total) - esq)).attr('fill', 'var(--rb-p3)');
   g.filter((r) => r.abertos > 0).append('rect').attr('x', esq).attr('y', (passo - alt) / 2).attr('height', alt).attr('rx', 4)
@@ -454,6 +491,25 @@ const mudancas = () => {
   }
   id('mudancas-vazio').hidden = linhas.length > 0;
 };
+
+// Troca de aba: botões, endereço e todos os desenhos
+const mostraAba = () => {
+  for (const b of raiz.querySelectorAll('.rb-nivel[data-aba]')) b.setAttribute('aria-pressed', String(b.dataset.aba === aba));
+};
+const trocaAba = (valor) => {
+  if (valor === aba) return;
+  aba = valor;
+  const u = new URL(location.href);
+  if (aba) u.searchParams.set(ABAS.parametro, opcao(aba).endereco);
+  else u.searchParams.delete(ABAS.parametro);
+  history.replaceState(null, '', u);
+  mostraAba();
+  numeros(); graficoPrazos(); cartoes(); calendario(); tabela();
+};
+if (ABAS) {
+  for (const b of raiz.querySelectorAll('.rb-nivel[data-aba]')) b.addEventListener('click', () => trocaAba(b.dataset.aba));
+  mostraAba();
+}
 
 const tudo = () => { numeros(); graficoPrazos(); cartoes(); calendario(); tabela(); graficoGrupos(); mudancas(); };
 
