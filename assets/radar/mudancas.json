@@ -1742,5 +1742,53 @@
   "oportunidade": "ICMC-USP CCMC",
   "tipo": "Elegibilidade alterada",
   "descricao": "O 2º fluxo, de 05/01 a 04/02/2027, também recebe inscrições para o doutorado direto, que não exige mestrado."
+ },
+ {
+  "id": "2026-12-18-01",
+  "data": "2026-12-18",
+  "oportunidade_id": "siam",
+  "oportunidade": "SIAM",
+  "tipo": "Prazo alterado",
+  "descricao": "Entrou a chamada do MS27, com pedido de apoio de viagem até 01/02/2027; a do LA27 continua até 22/02/2027."
+ },
+ {
+  "id": "2026-12-18-02",
+  "data": "2026-12-18",
+  "oportunidade_id": "nus_iris",
+  "oportunidade": "IRIS@NUS",
+  "tipo": "Abriu",
+  "descricao": "Inscrições abertas para a turma de maio de 2027, até 08/01/2027."
+ },
+ {
+  "id": "2026-12-18-03",
+  "data": "2026-12-18",
+  "oportunidade_id": "ustc_fusep",
+  "oportunidade": "USTC FuSEP",
+  "tipo": "Abriu",
+  "descricao": "Formulário de inscrição do FuSEP 2027 está no ar; prazo em 20/03/2027."
+ },
+ {
+  "id": "2026-12-18-04",
+  "data": "2026-12-18",
+  "oportunidade_id": "inpe_cap",
+  "oportunidade": "INPE Computação Aplicada",
+  "tipo": "Prazo alterado",
+  "descricao": "Calendário 2027 do INPE abre inscrições de doutorado em CAP de 08/03 a 09/04/2027 e de 14/06 a 09/07/2027."
+ },
+ {
+  "id": "2026-12-18-05",
+  "data": "2026-12-18",
+  "oportunidade_id": "samba_bath",
+  "oportunidade": "SAMBa Bath",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista o doutorado SAMBa em Estatística e Matemática Aplicada de Bath, que aceita quem só tem graduação; bolsa de £21.805 por ano, inscrições abertas sem data final."
+ },
+ {
+  "id": "2026-12-18-06",
+  "data": "2026-12-18",
+  "oportunidade_id": "bocconi_phd_estatistica",
+  "oportunidade": "Bocconi PhD Stat/Mat",
+  "tipo": "Novo programa",
+  "descricao": "Entrou na lista o doutorado em Estatística e Machine Learning e em Matemática da Bocconi, com bolsa de € 27.000 por ano; exige mestrado e fecha em 18/01 e 08/02/2027."
  }
 ]

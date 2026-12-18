@@ -62,5 +62,21 @@
   "nome": "useR! 2027",
   "tipo": "Abriu",
   "descricao": "A chamada de trabalhos abriu em 15/12/2026 e vai até 30/01/2027; aceita pôsteres."
+ },
+ {
+  "id": "2026-12-18-01",
+  "data": "2026-12-18",
+  "item_id": "coloquio_centro_oeste_2027",
+  "nome": "Colóquio CO 2027",
+  "tipo": "Data alterada",
+  "descricao": "O 8º Colóquio do Centro-Oeste, na UFG, passou a constar de 27/09 a 01/10/2027"
+ },
+ {
+  "id": "2026-12-18-02",
+  "data": "2026-12-18",
+  "item_id": "eusr_usproc_2027",
+  "nome": "eUSR / USPROC 2027",
+  "tipo": "Encerrou",
+  "descricao": "O 1º ciclo de submissões fechou em 17/12/2026; o 2º ciclo fecha em junho de 2027, dia ainda não anunciado."
  }
 ]
