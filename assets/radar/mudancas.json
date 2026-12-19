@@ -1790,5 +1790,13 @@
   "oportunidade": "Bocconi PhD Stat/Mat",
   "tipo": "Novo programa",
   "descricao": "Entrou na lista o doutorado em Estatística e Machine Learning e em Matemática da Bocconi, com bolsa de € 27.000 por ano; exige mestrado e fecha em 18/01 e 08/02/2027."
+ },
+ {
+  "id": "2026-12-19-01",
+  "data": "2026-12-19",
+  "oportunidade_id": "warwick_stats_sre",
+  "oportunidade": "Warwick Stats SRE",
+  "tipo": "Abriu",
+  "descricao": "Inscrições para o verão de 2027 abertas até 08/02/2027."
  }
 ]
