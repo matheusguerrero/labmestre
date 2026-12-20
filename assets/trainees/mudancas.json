@@ -102,5 +102,13 @@
   "nome": "iFood iFuture",
   "tipo": "Prazo alterado",
   "descricao": "A página oficial mostra que a edição iFuture 2027 fechou em 15/09/2026, e não em 11/09."
+ },
+ {
+  "id": "2026-12-20-01",
+  "data": "2026-12-20",
+  "item_id": "pagbank_trainee_ia",
+  "nome": "PagBank Trainee IA",
+  "tipo": "Encerrou",
+  "descricao": "A página oficial diz que as inscrições foram encerradas, antes do prazo anunciado de 05/01/2027."
  }
 ]
