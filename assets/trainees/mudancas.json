@@ -110,5 +110,13 @@
   "nome": "PagBank Trainee IA",
   "tipo": "Encerrou",
   "descricao": "A página oficial diz que as inscrições foram encerradas, antes do prazo anunciado de 05/01/2027."
+ },
+ {
+  "id": "2026-12-21-01",
+  "data": "2026-12-21",
+  "item_id": "claro_estagio",
+  "nome": "Claro Estágio",
+  "tipo": "Novo",
+  "descricao": "Programa de Estágio Claro 2027 entrou na lista, com inscrições abertas até 14 de janeiro de 2027 (trilha de dados cita Matemática e Estatística)"
  }
 ]
