@@ -1814,5 +1814,21 @@
   "oportunidade": "Pé-de-Meia Licenciaturas",
   "tipo": "Encerrou",
   "descricao": "O pré-cadastro fechou em 19/12/2026, sem prorrogação; ainda não há cronograma de 2027."
+ },
+ {
+  "id": "2026-12-22-01",
+  "data": "2026-12-22",
+  "oportunidade_id": "cosyne",
+  "oportunidade": "COSYNE",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições de auxílio de viagem do COSYNE 2027 fecharam em 20/12/2026; resultado no início de janeiro de 2027."
+ },
+ {
+  "id": "2026-12-22-02",
+  "data": "2026-12-22",
+  "oportunidade_id": "ista_internship",
+  "oportunidade": "ISTA Internship",
+  "tipo": "Valor alterado",
+  "descricao": "O salário mínimo do estágio passou a 1.643 euros brutos por mês (antes 1.583) e a antecedência mínima da candidatura caiu para 3 meses."
  }
 ]
