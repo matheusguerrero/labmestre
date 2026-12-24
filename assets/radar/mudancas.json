@@ -1830,5 +1830,29 @@
   "oportunidade": "ISTA Internship",
   "tipo": "Valor alterado",
   "descricao": "O salário mínimo do estágio passou a 1.643 euros brutos por mês (antes 1.583) e a antecedência mínima da candidatura caiu para 3 meses."
+ },
+ {
+  "id": "2026-12-24-01",
+  "data": "2026-12-24",
+  "oportunidade_id": "stipendium_hungaricum",
+  "oportunidade": "Stipendium Hungaricum",
+  "tipo": "Prazo alterado",
+  "descricao": "Prazo de inscrição para 2027/2028 prorrogado de 15/01 para 01/02/2027, às 14h (horário da Europa Central)."
+ },
+ {
+  "id": "2026-12-24-02",
+  "data": "2026-12-24",
+  "oportunidade_id": "postech_summer",
+  "oportunidade": "POSTECH Summer",
+  "tipo": "Prazo alterado",
+  "descricao": "A página passou a informar o fim das inscrições do programa de verão de 2027: 15/02/2027."
+ },
+ {
+  "id": "2026-12-24-03",
+  "data": "2026-12-24",
+  "oportunidade_id": "oea_bolsas_academicas",
+  "oportunidade": "Bolsas OEA",
+  "tipo": "Abriu",
+  "descricao": "Chamada 2027 de bolsas de pós-graduação da OEA aberta de 13/12/2026 a 02/04/2027; o prazo no Brasil pode ser anterior."
  }
 ]
