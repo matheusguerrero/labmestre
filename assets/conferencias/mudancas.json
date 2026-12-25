@@ -78,5 +78,13 @@
   "nome": "eUSR / USPROC 2027",
   "tipo": "Encerrou",
   "descricao": "O 1º ciclo de submissões fechou em 17/12/2026; o 2º ciclo fecha em junho de 2027, dia ainda não anunciado."
+ },
+ {
+  "id": "2026-12-25-01",
+  "data": "2026-12-25",
+  "item_id": "ciaem_2027",
+  "nome": "XVII CIAEM 2027",
+  "tipo": "Valor alterado",
+  "descricao": "A taxa de 125 dólares vale de 15/01 a 15/03/2027, e não desde 01/12/2026."
  }
 ]

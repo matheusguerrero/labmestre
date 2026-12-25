@@ -1854,5 +1854,45 @@
   "oportunidade": "Bolsas OEA",
   "tipo": "Abriu",
   "descricao": "Chamada 2027 de bolsas de pós-graduação da OEA aberta de 13/12/2026 a 02/04/2027; o prazo no Brasil pode ser anterior."
+ },
+ {
+  "id": "2026-12-25-01",
+  "data": "2026-12-25",
+  "oportunidade_id": "brunei_bdgs",
+  "oportunidade": "Bolsa Governo de Brunei",
+  "tipo": "Abriu",
+  "descricao": "Inscrições para 2027/2028 abertas de 15/12/2026 a 15/02/2027."
+ },
+ {
+  "id": "2026-12-25-02",
+  "data": "2026-12-25",
+  "oportunidade_id": "utokyo_utrip",
+  "oportunidade": "UTokyo UTRIP",
+  "tipo": "Encerrou",
+  "descricao": "As inscrições para 2027 fecharam em 25/12/2026, às 17h de Tóquio."
+ },
+ {
+  "id": "2026-12-25-03",
+  "data": "2026-12-25",
+  "oportunidade_id": "statml_cdt",
+  "oportunidade": "StatML CDT",
+  "tipo": "Elegibilidade alterada",
+  "descricao": "A página informa que também aceita graduação com nota de segunda classe superior forte, não só primeira classe."
+ },
+ {
+  "id": "2026-12-25-04",
+  "data": "2026-12-25",
+  "oportunidade_id": "eso_summer",
+  "oportunidade": "ESO Summer Research",
+  "tipo": "Elegibilidade alterada",
+  "descricao": "A página exige curso da área STEM e dois anos de graduação concluídos até 30/06/2027."
+ },
+ {
+  "id": "2026-12-25-05",
+  "data": "2026-12-25",
+  "oportunidade_id": "kfupm_graduacao",
+  "oportunidade": "KFUPM Graduação",
+  "tipo": "Elegibilidade alterada",
+  "descricao": "Aceita quem concluiu o ensino médio no ano corrente ou nos dois anteriores."
  }
 ]
