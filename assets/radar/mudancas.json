@@ -1894,5 +1894,29 @@
   "oportunidade": "KFUPM Graduação",
   "tipo": "Elegibilidade alterada",
   "descricao": "Aceita quem concluiu o ensino médio no ano corrente ou nos dois anteriores."
+ },
+ {
+  "id": "2026-12-26-01",
+  "data": "2026-12-26",
+  "oportunidade_id": "iasc_data_competition",
+  "oportunidade": "IASC Data Competition",
+  "tipo": "Novo programa",
+  "descricao": "Competição de pôsteres da IASC, aberta a qualquer pessoa, com auxílio de viagem de até 1.500 euros. Envio até 12/03/2027."
+ },
+ {
+  "id": "2026-12-26-02",
+  "data": "2026-12-26",
+  "oportunidade_id": "nstc_iipp",
+  "oportunidade": "NSTC IIPP Taiwan",
+  "tipo": "Prazo alterado",
+  "descricao": "Saíram os prazos de 2027: cadastro no Open Matching até 15/02/2027, para estágios entre junho e dezembro."
+ },
+ {
+  "id": "2026-12-26-03",
+  "data": "2026-12-26",
+  "oportunidade_id": "nstc_iipp",
+  "oportunidade": "NSTC IIPP Taiwan",
+  "tipo": "Elegibilidade alterada",
+  "descricao": "Na graduação, a página aceita só alunos do 3º ano em diante, e o estágio agora tem de 60 a 90 dias."
  }
 ]

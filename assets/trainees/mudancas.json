@@ -118,5 +118,29 @@
   "nome": "Claro Estágio",
   "tipo": "Novo",
   "descricao": "Programa de Estágio Claro 2027 entrou na lista, com inscrições abertas até 14 de janeiro de 2027 (trilha de dados cita Matemática e Estatística)"
+ },
+ {
+  "id": "2026-12-26-01",
+  "data": "2026-12-26",
+  "item_id": "boticario_estagio",
+  "nome": "Boticário Estágio",
+  "tipo": "Valor alterado",
+  "descricao": "A empresa informa bolsa de R$ 2.300 por mês no estágio 2027. Inscrições até 06/01/2027."
+ },
+ {
+  "id": "2026-12-26-02",
+  "data": "2026-12-26",
+  "item_id": "boticario_trainee",
+  "nome": "Boticário Trainee",
+  "tipo": "Valor alterado",
+  "descricao": "A empresa informa salário de R$ 10.350 no trainee 2027. Inscrições até 12/01/2027."
+ },
+ {
+  "id": "2026-12-26-03",
+  "data": "2026-12-26",
+  "item_id": "raizen_estagio",
+  "nome": "Raízen Talentos",
+  "tipo": "Encerrou",
+  "descricao": "A edição 2027 recebeu inscrições de outubro até 27/11/2026."
  }
 ]
