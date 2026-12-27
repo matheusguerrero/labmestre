@@ -17,6 +17,7 @@ _data/autores.yml     ← autores do blog (nome, papel, foto)
 _data/inovacao.yml    ← propostas e projetos da página Inovação (status, edital, equipe)
 _data/eventos.yml     ← eventos e trabalhos apresentados (página Eventos e faixa na inicial)
 inovacao/            ← página Inovação; servicos/ só redireciona para a página inicial (serviço encerrado em dez/2026)
+ensino/               ← página Ensino e atendimento/ (horário e agendamento); textos, datas e material em _data/ensino.yml
 eventos/              ← página Eventos; fotos e PDFs em assets/eventos/<pasta-do-evento>/
 _layouts/             ← modelos: default (página) e post (texto do blog)
 _includes/            ← cabeçalho, rodapé e peças reaproveitadas
@@ -40,6 +41,12 @@ assets/img/           ← logos, fotos da equipe e imagens do blog (assets/img/b
 
 - **Novo evento:** crie a pasta `assets/eventos/AAAA-nome/` com as fotos (JPG, até 1000 px) e os PDFs, e
   acrescente o evento no topo de `_data/eventos.yml`. A página inicial mostra sempre o primeiro da lista.
+
+## Como publicar material de aula
+
+1. Envie o arquivo para `assets/ensino/<id-da-disciplina>/` (*Add file → Upload files*), com nome curto, sem acentos.
+2. Em `_data/ensino.yml`, acrescente um item em `material` da disciplina. O modelo está comentado no próprio arquivo.
+3. A cada semestre, atualize no mesmo arquivo o semestre, as disciplinas e as datas de atendimento.
 
 ## Ver no próprio computador
 

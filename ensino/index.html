@@ -1,0 +1,52 @@
+---
+layout: default
+title: Ensino
+description: Disciplinas do Prof. Matheus Guerrero na UFU, com material de aula e horário de atendimento aos alunos.
+estilos: [/assets/css/ensino.css]
+---
+{%- assign en = site.data.ensino -%}
+{%- assign at = en.atendimento -%}
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Ensino</p>
+    <h1>Disciplinas e material de aula</h1>
+    <p class="section-intro">
+      Disciplinas do professor Matheus Guerrero na UFU em {{ en.semestre }}. O material é aberto a todos
+      os estudantes, do laboratório ou não.
+    </p>
+  </div>
+</section>
+
+<section class="section section--compact">
+  <div class="container">
+    <div class="cards cards--2">
+      {%- for d in en.disciplinas %}
+      <article class="card disciplina" id="{{ d.id }}">
+        <p class="mono disciplina-codigo">{{ d.codigo }}{% if d.sigla %} · {{ d.sigla }}{% endif %}</p>
+        <h2>{{ d.nome }}</h2>
+        <p>{{ d.texto }}</p>
+        <h3>Material</h3>
+        {%- if d.material.size > 0 %}
+        <ul class="material">
+          {%- for m in d.material %}
+          {%- if m.url %}{% assign destino = m.url %}{% else %}{% capture destino %}{{ '/assets/ensino/' | append: d.id | append: '/' | append: m.arquivo | relative_url }}{% endcapture %}{% endif %}
+          <li><span class="tag">{{ m.tipo }}</span> <a href="{{ destino }}" target="_blank" rel="noopener">{{ m.titulo }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- else %}
+        <p>Será publicado aqui ao longo do semestre.</p>
+        {%- endif %}
+        <p class="disciplina-ficha"><a href="{{ d.ficha }}" target="_blank" rel="noopener">Ementa e bibliografia (PDF) ↗</a></p>
+      </article>
+      {%- endfor %}
+    </div>
+
+    <div class="atende-faixa">
+      <div>
+        <h2>Atendimento aos alunos</h2>
+        <p>{{ at.dias_texto }}, {{ at.horario }}, on-line e com hora marcada.</p>
+      </div>
+      <a class="btn btn--primary" href="{{ '/ensino/atendimento/' | relative_url }}">Ver datas e agendar</a>
+    </div>
+  </div>
+</section>

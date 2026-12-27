@@ -1,0 +1,39 @@
+/* Páginas Ensino e Atendimento aos alunos */
+.disciplina h2 { font-size: 1.5rem; margin-bottom: .5rem; }
+.disciplina h3 { margin: 1.5rem 0 .4rem; }
+.disciplina-codigo { color: var(--petrol) !important; margin-bottom: .6rem !important; }
+.disciplina-ficha { margin-top: auto !important; padding-top: 1.5rem; font-weight: 600; }
+.material { list-style: none; margin: 0; padding: 0; width: 100%; }
+.material li { padding: .55rem 0; border-top: 1px solid var(--line); }
+.material .tag { margin-right: .5rem; }
+
+.atende-faixa {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px;
+  margin-top: 24px; padding: clamp(24px, 4vw, 40px); border-radius: var(--radius);
+  background: var(--deep); color: rgba(255, 255, 255, .8);
+}
+.atende-faixa h2 { color: #fff; font-size: 1.5rem; margin-bottom: .3rem; }
+.atende-faixa p { margin: 0; }
+
+.hero--atende { min-height: 0; padding-bottom: clamp(48px, 7vw, 88px); }
+.atende-hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 7vw, 96px); align-items: center; }
+.atende-hero img { width: 100%; max-width: 360px; height: auto; margin-inline: auto; }
+.hero--atende h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); }
+.atende-quando { font-family: var(--font-head); font-weight: 600; font-size: clamp(1.2rem, 2.2vw, 1.5rem); line-height: 1.35; color: var(--cyan); margin: 1.5rem 0; }
+.atende-aviso { margin: 1.1rem 0 0; }
+@media (max-width: 700px) { .atende-hero { grid-template-columns: minmax(0, 1fr); gap: 24px; } .atende-hero img { width: 130px; margin: 0; } }
+
+.atende-passos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 48px; }
+.atende-passos p { color: var(--muted); }
+.atende-regras { margin: 1.5rem 0 0; padding: 1.5rem 0 0 1.2rem; border-top: 1px solid var(--line); }
+@media (max-width: 700px) { .atende-passos { grid-template-columns: minmax(0, 1fr); } }
+
+.atende-meses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px clamp(20px, 3vw, 40px); margin-bottom: 1.75rem; }
+.atende-meses h3 { text-transform: capitalize; }
+.atende-dias { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; font-size: .95rem; color: var(--muted); }
+.atende-dias span { aspect-ratio: 1; display: grid; place-items: center; border-radius: 6px; }
+.atende-dias .sem { font-weight: 600; }
+.atende-dias .tem { background: var(--petrol); color: #fff; font-weight: 600; }
+.atende-dias .nao { border: 1.5px dashed var(--muted); }
+@media (max-width: 960px) { .atende-meses { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .atende-meses { grid-template-columns: minmax(0, 1fr); } }

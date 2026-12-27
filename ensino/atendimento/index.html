@@ -1,0 +1,59 @@
+---
+layout: default
+title: Atendimento aos alunos
+description: Horário de atendimento on-line do Prof. Matheus Guerrero (UFU), com datas, regras e agendamento.
+estilos: [/assets/css/ensino.css]
+scripts: [/assets/js/atendimento.js]
+---
+{%- assign en = site.data.ensino -%}
+{%- assign at = en.atendimento -%}
+<section class="hero hero--atende">
+  <div class="container atende-hero">
+    <img src="{{ '/assets/img/labmestre-logomarca-negativo.svg' | relative_url }}" alt="Logomarca do Lab MESTRE UFU" width="400" height="483">
+    <div>
+      <p class="eyebrow eyebrow--light">Ensino · {{ en.semestre }}</p>
+      <h1>Atendimento aos alunos</h1>
+      <p class="lead">
+        Prof. Matheus Guerrero, on-line pelo Google Meet. Para estudantes de
+        {% for d in en.disciplinas %}{{ d.sigla | default: d.nome }}{% if forloop.rindex == 2 %} e {% elsif forloop.last == false %}, {% endif %}{% endfor %}
+        e para orientandos da UFU, do laboratório ou não.
+      </p>
+      <p class="atende-quando">{{ at.dias_texto }},<br>{{ at.horario }}</p>
+      <a class="btn btn--primary" href="{{ at.link }}" target="_blank" rel="noopener">Agendar</a>
+      <p class="atende-aviso" id="proxima">As reservas abrem {{ at.antecedencia_max_dias }} dias antes de cada data.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--compact">
+  <div class="container">
+    <h2>Como funciona</h2>
+    <ol class="atende-passos">
+      <li><h3>Escolha o horário</h3><p>São três por dia, de 20 minutos: 17h30, 17h50 e 18h10. Se precisar de mais tempo, reserve dois seguidos.</p></li>
+      <li><h3>Conte o assunto</h3><p>Use o seu e-mail @ufu.br e informe a disciplina, a dúvida e quantas pessoas vêm.</p></li>
+      <li><h3>Entre pelo Meet</h3><p>O link chega por e-mail com a confirmação. Um lembrete é enviado um dia antes.</p></li>
+    </ol>
+    <ul class="atende-regras">
+      <li>Só para estudantes da UFU: use o seu e-mail <strong>@ufu.br</strong>. Reservas feitas com outro e-mail são canceladas.</li>
+      <li>Agende com pelo menos <strong>{{ at.antecedencia_min_horas }} horas</strong> e no máximo <strong>{{ at.antecedencia_max_dias }} dias</strong> de antecedência.</li>
+      <li><strong>Não há atendimento sem agendamento.</strong></li>
+      <li>Se não puder vir, cancele pelo e-mail de confirmação e libere a vaga.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--tint section--compact">
+  <div class="container">
+    <h2>Datas de {{ en.semestre }}</h2>
+    <div class="atende-meses" id="meses"></div>
+    <p class="muted">
+      Dias preenchidos têm atendimento. Não haverá em
+      {% for s in at.sem_atendimento %}{% assign p = s.data | split: '-' %}{% assign m = p[1] | minus: 1 %}{{ p[2] | plus: 0 }} de {{ site.meses[m] }} ({{ s.motivo }}){% if forloop.rindex == 2 %} nem em {% elsif forloop.last %}.{% else %}, {% endif %}{% endfor %}
+      As vagas ainda livres estão na página de reservas.
+    </p>
+    <p><a class="btn btn--dark" href="{{ at.link }}" target="_blank" rel="noopener">Agendar</a></p>
+    <p class="post-back"><a href="{{ '/ensino/' | relative_url }}">← Disciplinas e material de aula</a></p>
+  </div>
+</section>
+
+<script type="application/json" id="dados-atendimento">{{ at | jsonify }}</script>
