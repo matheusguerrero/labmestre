@@ -142,5 +142,13 @@
   "nome": "Raízen Talentos",
   "tipo": "Encerrou",
   "descricao": "A edição 2027 recebeu inscrições de outubro até 27/11/2026."
+ },
+ {
+  "id": "2026-12-27-01",
+  "data": "2026-12-27",
+  "item_id": "raizen_estagio",
+  "nome": "Raízen Talentos",
+  "tipo": "Valor alterado",
+  "descricao": "A página da edição 2027 informa bolsa de R$ 2.300 por mês. As inscrições fecharam em 27/11/2026."
  }
 ]
