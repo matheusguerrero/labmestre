@@ -6,5 +6,13 @@
   "nome": "DrivenData",
   "tipo": "Abriu",
   "descricao": "Nova competição na DrivenData: AI & Social Science Prediction League, com US$ 500 mil em prêmios. Inscrição aberta em dezembro de 2026 e primeiras previsões até 01/03/2027."
+ },
+ {
+  "id": "2026-12-28-01",
+  "data": "2026-12-28",
+  "item_id": "hsil_hackathon_2027",
+  "nome": "Harvard HSIL 2027",
+  "tipo": "Novo",
+  "descricao": "Hackathon de IA em saúde de Harvard, gratuito, em 16 e 17/04/2027, com polos em Brasília, São Paulo, Curitiba e Rio Grande do Norte. Inscrições até 30/01/2027."
  }
 ]

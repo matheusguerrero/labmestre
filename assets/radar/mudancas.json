@@ -1918,5 +1918,37 @@
   "oportunidade": "NSTC IIPP Taiwan",
   "tipo": "Elegibilidade alterada",
   "descricao": "Na graduação, a página aceita só alunos do 3º ano em diante, e o estágio agora tem de 60 a 90 dias."
+ },
+ {
+  "id": "2026-12-28-01",
+  "data": "2026-12-28",
+  "oportunidade_id": "sinica_tigp_iip",
+  "oportunidade": "Academia Sinica TIGP",
+  "tipo": "Abriu",
+  "descricao": "Inscrições abertas de 28/12/2026 a 15/01/2027, 23h59 no horário de Taiwan."
+ },
+ {
+  "id": "2026-12-28-02",
+  "data": "2026-12-28",
+  "oportunidade_id": "ufu_ppgmat",
+  "oportunidade": "UFU Matemática",
+  "tipo": "Encerrou",
+  "descricao": "O 2º período de inscrição do Edital 10/2026 terminou em 27/12/2026, sem prorrogação publicada."
+ },
+ {
+  "id": "2026-12-28-03",
+  "data": "2026-12-28",
+  "oportunidade_id": "riken_cbs_summer",
+  "oportunidade": "RIKEN CBS Summer",
+  "tipo": "Novo programa",
+  "descricao": "Estágio e curso de verão em neurociência no Japão, com possível apoio para passagem e hospedagem. Inscrições até 07/01/2027, 21h de Brasília."
+ },
+ {
+  "id": "2026-12-28-04",
+  "data": "2026-12-28",
+  "oportunidade_id": "crm_bimr",
+  "oportunidade": "BIMR (CRM Barcelona)",
+  "tipo": "Novo programa",
+  "descricao": "Escola e projeto de pesquisa em Matemática em Barcelona, de 05 a 30/07/2027, com bolsa de alojamento. Prazo ainda não anunciado."
  }
 ]
