@@ -1950,5 +1950,21 @@
   "oportunidade": "BIMR (CRM Barcelona)",
   "tipo": "Novo programa",
   "descricao": "Escola e projeto de pesquisa em Matemática em Barcelona, de 05 a 30/07/2027, com bolsa de alojamento. Prazo ainda não anunciado."
+ },
+ {
+  "id": "2026-12-29-01",
+  "data": "2026-12-29",
+  "oportunidade_id": "kaust_fellowship_ms",
+  "oportunidade": "KAUST Fellowship (MS)",
+  "tipo": "Prazo alterado",
+  "descricao": "A página oficial anuncia uma nova rodada, de 04/01 a 21/03/2027. A rodada atual fecha em 03/01/2027."
+ },
+ {
+  "id": "2026-12-29-02",
+  "data": "2026-12-29",
+  "oportunidade_id": "kaust_phd",
+  "oportunidade": "KAUST PhD",
+  "tipo": "Prazo alterado",
+  "descricao": "A página oficial anuncia uma nova rodada, de 04/01 a 21/03/2027. A rodada atual fecha em 03/01/2027."
  }
 ]
