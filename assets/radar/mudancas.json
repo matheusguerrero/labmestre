@@ -1966,5 +1966,21 @@
   "oportunidade": "KAUST PhD",
   "tipo": "Prazo alterado",
   "descricao": "A página oficial anuncia uma nova rodada, de 04/01 a 21/03/2027. A rodada atual fecha em 03/01/2027."
+ },
+ {
+  "id": "2026-12-31-01",
+  "data": "2026-12-31",
+  "oportunidade_id": "mbzuai_pos",
+  "oportunidade": "MBZUAI MSc/PhD",
+  "tipo": "Prazo alterado",
+  "descricao": "O mestrado em Human-Computer Interaction recebe inscrições até 28/02/2027. Computational Biology segue até 22/01/2027."
+ },
+ {
+  "id": "2026-12-31-02",
+  "data": "2026-12-31",
+  "oportunidade_id": "imperial_trajetorias",
+  "oportunidade": "Imperial Trajetórias",
+  "tipo": "Prazo alterado",
+  "descricao": "A página do Imperial prevê a inscrição no Instituto Trajetórias a partir de dezembro de 2026, e não de fevereiro de 2027. A candidatura ao mestrado vai até 06/01/2027."
  }
 ]
