@@ -1982,5 +1982,29 @@
   "oportunidade": "Imperial Trajetórias",
   "tipo": "Prazo alterado",
   "descricao": "A página do Imperial prevê a inscrição no Instituto Trajetórias a partir de dezembro de 2026, e não de fevereiro de 2027. A candidatura ao mestrado vai até 06/01/2027."
+ },
+ {
+  "id": "2027-01-01-01",
+  "data": "2027-01-01",
+  "oportunidade_id": "mbzuai_ugrip",
+  "oportunidade": "MBZUAI UGRIP",
+  "tipo": "Abriu",
+  "descricao": "As inscrições abriram em 01/01/2027 e vão até 28/02/2027."
+ },
+ {
+  "id": "2027-01-01-02",
+  "data": "2027-01-01",
+  "oportunidade_id": "fapemig_coletiva",
+  "oportunidade": "FAPEMIG coletiva",
+  "tipo": "Encerrou",
+  "descricao": "A 3ª e última entrada da Chamada 004 fechou em 31/12/2026."
+ },
+ {
+  "id": "2027-01-01-03",
+  "data": "2027-01-01",
+  "oportunidade_id": "ipea_pipa",
+  "oportunidade": "Ipea PIPA",
+  "tipo": "Prazo alterado",
+  "descricao": "A Chamada 040/2026 recebe inscrições de 04/01 a 18/01/2027, com 2 bolsas de iniciante de R$ 1.582 em Brasília. Não inclui Estatística nem Matemática."
  }
 ]

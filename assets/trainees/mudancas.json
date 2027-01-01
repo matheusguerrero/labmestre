@@ -150,5 +150,13 @@
   "nome": "Raízen Talentos",
   "tipo": "Valor alterado",
   "descricao": "A página da edição 2027 informa bolsa de R$ 2.300 por mês. As inscrições fecharam em 27/11/2026."
+ },
+ {
+  "id": "2027-01-01-01",
+  "data": "2027-01-01",
+  "item_id": "cemig_estagio",
+  "nome": "Cemig Estágio",
+  "tipo": "Encerrou",
+  "descricao": "A seleção continuada de 2026 terminou em 31/12/2026 e a página já mostra as candidaturas encerradas."
  }
 ]
