@@ -2006,5 +2006,21 @@
   "oportunidade": "Ipea PIPA",
   "tipo": "Prazo alterado",
   "descricao": "A Chamada 040/2026 recebe inscrições de 04/01 a 18/01/2027, com 2 bolsas de iniciante de R$ 1.582 em Brasília. Não inclui Estatística nem Matemática."
+ },
+ {
+  "id": "2027-01-02-01",
+  "data": "2027-01-02",
+  "oportunidade_id": "sfpe",
+  "oportunidade": "SFPE",
+  "tipo": "Prazo alterado",
+  "descricao": "O prazo prioritário de 01/01/2027 passou. O próximo é 01/07/2027, para a Annual Conference & Expo."
+ },
+ {
+  "id": "2027-01-02-02",
+  "data": "2027-01-02",
+  "oportunidade_id": "maeci_italia",
+  "oportunidade": "Bolsas Gov. Itália",
+  "tipo": "Valor alterado",
+  "descricao": "O edital 2026/27 paga € 10.800 por 9 meses, cerca de € 1.200 por mês (antes constava € 900)."
  }
 ]
